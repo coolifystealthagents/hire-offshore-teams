@@ -11,12 +11,13 @@ const primaryNav = [
   { href: '/contact-us', label: 'Contact Us' },
 ];
 
-const footerNav = [
-  { href: '/', label: 'Home' },
-  { href: '/services', label: 'Services' },
+const footerExplore = [
   { href: '/blog', label: 'Blog' },
   { href: '/research', label: 'Research' },
   { href: '/contact-us', label: 'Contact Us' },
+  { href: '/about', label: 'About' },
+  { href: '/privacy', label: 'Privacy' },
+  { href: '/terms', label: 'Terms' },
 ];
 
 export function Header() {
@@ -51,5 +52,31 @@ export function Header() {
 }
 
 export function Footer() {
-  return <footer data-site-footer="true"><div><Link className="brand inverse" href="/"><Image src="/logo.svg" alt="" width={44} height={44} /><span>{site.name}</span></Link><p>Distributed specialists connected through visible ownership, documented handoffs, and accountable review.</p><div className="powered footer-powered"><Image src="/brand/stealth-agents-logo-black.png" alt="StealthAgents" width={100} height={29} /><span>Powered by StealthAgents</span></div></div><div data-footer-menu="true" className="footer-links">{footerNav.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}<Link href="/about">About</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div><section className="site-parent-company" aria-label="Powered by StealthAgents"><a className="site-parent-logo" href="https://stealthagents.com/" aria-label="Visit StealthAgents"><img src="/stealthagents-parent-logo.png" alt="StealthAgents" width="158" height="53" loading="lazy" /></a><div><h2>Powered by StealthAgents</h2><p>StealthAgents recruits and supports the remote professionals behind our services, from matching and onboarding to ongoing team support.</p><a className="site-parent-link" href="https://stealthagents.com/">Explore StealthAgents ↗</a></div></section><p className="copyright">© {new Date().getFullYear()} {site.name}</p></footer>;
+  return <footer data-site-footer="true">
+    <div className="footer-main">
+      <div className="footer-about">
+        <Link className="brand inverse" href="/"><Image src="/logo.svg" alt="" width={44} height={44} /><span>{site.name}</span></Link>
+        <p>Offshore specialists for operations, customer care, sales support, finance, executive support, and back office workflows.</p>
+        <span className="footer-powered-label">Powered by StealthAgents</span>
+      </div>
+      <nav className="footer-column" aria-label="Services">
+        <h2>Services</h2>
+        {site.services.map((service) => <Link key={service.slug} href={`/services/${service.slug}`}>{service.name}</Link>)}
+      </nav>
+      <nav className="footer-column" aria-label="Explore">
+        <h2>Explore</h2>
+        {footerExplore.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
+      </nav>
+    </div>
+    <section className="site-parent-company" aria-label="StealthAgents relationship">
+      <a className="site-parent-logo" href="https://stealthagents.com/" aria-label="Visit StealthAgents">
+        <img src="/stealthagents-parent-logo.png" alt="StealthAgents" width="149" height="50" loading="lazy" />
+      </a>
+      <div>
+        <p>StealthAgents recruits and supports the remote professionals behind our services, from matching and onboarding to ongoing team support.</p>
+        <a className="site-parent-link" href="https://stealthagents.com/">Learn more about StealthAgents <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <div className="copyright"><span>© {new Date().getFullYear()} Hire Offshore Teams</span><a href="https://hireoffshoreteams.com/">HireOffshoreTeams.com</a></div>
+  </footer>;
 }

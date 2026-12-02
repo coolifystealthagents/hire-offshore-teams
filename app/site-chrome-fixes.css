@@ -16,3 +16,156 @@
 html, body { overflow-x: clip !important; }
 
 [data-site-footer] > div > .site-parent-company { width:100%; }
+
+/* Shared branded footer */
+[data-site-footer] {
+  display: block;
+  padding: 0;
+  background: #071f27;
+  color: #f5fbfa;
+}
+[data-site-footer] .footer-main,
+[data-site-footer] .site-parent-company,
+[data-site-footer] .copyright {
+  width: min(1240px, calc(100% - 64px));
+  margin-inline: auto;
+}
+[data-site-footer] .footer-main {
+  display: grid;
+  grid-template-columns: minmax(240px, 1.3fr) minmax(220px, 1fr) minmax(160px, .7fr);
+  gap: clamp(36px, 6vw, 96px);
+  padding-block: 64px 56px;
+}
+[data-site-footer] .footer-about { max-width: 360px; }
+[data-site-footer] .footer-about .brand { margin: 0 0 20px; white-space: normal; }
+[data-site-footer] .footer-about p,
+[data-site-footer] .site-parent-company p {
+  margin: 0;
+  color: #d5e3e5;
+  font-size: 14px;
+  line-height: 1.75;
+}
+[data-site-footer] .footer-powered-label {
+  display: inline-block;
+  margin-top: 18px;
+  color: #b9cdd1;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: .035em;
+}
+[data-site-footer] .footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+}
+[data-site-footer] .footer-column h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-family: var(--body), Inter, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .02em;
+  line-height: 1.4;
+}
+[data-site-footer] .footer-column a,
+[data-site-footer] .copyright a {
+  color: #d5e3e5;
+  font-size: 14px;
+  line-height: 1.55;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+  transition: color .15s ease, text-decoration-color .15s ease;
+}
+[data-site-footer] .footer-column a:hover,
+[data-site-footer] .copyright a:hover,
+[data-site-footer] .site-parent-link:hover {
+  color: #fff;
+  text-decoration-color: var(--secondary);
+}
+[data-site-footer] .site-parent-company {
+  display: grid;
+  grid-template-columns: minmax(170px, 240px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 6vw, 96px);
+  margin-block: 0;
+  padding-block: 28px;
+  border-top: 1px solid #36515a;
+}
+[data-site-footer] .site-parent-company .site-parent-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  max-width: 100%;
+  padding: 12px 16px;
+  background: #fff;
+  border-radius: 3px;
+}
+[data-site-footer] .site-parent-company img {
+  display: block;
+  width: 149px;
+  height: auto;
+  object-fit: contain;
+}
+[data-site-footer] .site-parent-company > div { max-width: 720px; }
+[data-site-footer] .site-parent-link {
+  display: inline-block;
+  margin-top: 9px;
+  color: #f5fbfa;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: var(--secondary);
+  text-underline-offset: 4px;
+}
+[data-site-footer] .copyright {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 54px;
+  margin-top: 0;
+  padding-block: 12px;
+  border-top: 1px solid #36515a;
+  color: #b9cdd1;
+  font-size: 12px;
+  line-height: 1.5;
+}
+[data-site-footer] a:focus-visible {
+  outline: 3px solid #ffb08e;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+@media (max-width: 820px) {
+  [data-site-footer] .footer-main,
+  [data-site-footer] .site-parent-company,
+  [data-site-footer] .copyright {
+    width: min(100% - 40px, 560px);
+  }
+  [data-site-footer] .footer-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding-block: 44px 38px;
+  }
+  [data-site-footer] .footer-about { max-width: 460px; }
+  [data-site-footer] .footer-column { gap: 12px; }
+  [data-site-footer] .footer-column a { min-height: 24px; }
+  [data-site-footer] .site-parent-company {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+    padding-block: 26px;
+  }
+  [data-site-footer] .copyright { min-height: 58px; }
+}
+@media (max-width: 420px) {
+  [data-site-footer] .footer-main,
+  [data-site-footer] .site-parent-company,
+  [data-site-footer] .copyright { width: calc(100% - 36px); }
+  [data-site-footer] .footer-main { gap: 32px 20px; }
+  [data-site-footer] .footer-column a { font-size: 13px; overflow-wrap: anywhere; }
+  [data-site-footer] .copyright { align-items: flex-start; flex-direction: column; justify-content: center; gap: 3px; }
+}
