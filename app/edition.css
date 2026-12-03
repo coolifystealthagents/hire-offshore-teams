@@ -122,7 +122,7 @@ body[data-edition] main > .field-example {
 .studio-catalog > header { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); align-items:end; gap:5%; margin-bottom:32px; }
 body[data-edition] .studio-catalog h2, body[data-edition] .field-example h2 { font-size:clamp(1.8rem,3.6vw,3.7rem); line-height:1.06; letter-spacing:-.045em; margin:0; color:var(--type); }
 body[data-edition] .studio-catalog p, body[data-edition] .field-example dd { margin:0; font-size:1rem; line-height:1.58; color:inherit; max-width:72ch; }
-body[data-edition] .studio-entry { display:block; color:var(--type); min-width:0; text-decoration:none; overflow:hidden; background:white; }
+.studio-catalog .studio-entry { display:block; color:var(--type); min-width:0; text-decoration:none; overflow:hidden; background:white; }
 .studio-entry img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
 .studio-copy { padding:clamp(18px,2vw,30px); }
 body[data-edition] .studio-copy h3 { margin:0 0 10px; font-size:clamp(1.25rem,1.65vw,1.65rem); line-height:1.14; color:inherit; letter-spacing:-.025em; }
