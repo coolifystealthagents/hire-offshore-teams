@@ -1,0 +1,88 @@
+body[data-edition="hireoffshoreteams"] {
+  --brand: #174aa0;
+  --paper: #f3f6fc;
+  --type: #142a49;
+  --wash: #e5edf9;
+  --foot: #102b53;
+  --edge: #a7d4ff;
+  --corner: 3px;
+  --headline: Arial, sans-serif;
+}
+body[data-edition] {
+  --primary: var(--brand) !important;
+  --canvas: var(--paper) !important;
+  --ink: var(--type) !important;
+  background-color: var(--paper);
+}
+body[data-edition] [data-site-header] {
+  background: var(--paper);
+  color: var(--type);
+  border-bottom: 1px solid color-mix(in srgb,var(--brand) 34%,transparent);
+}
+body[data-edition] [data-site-footer] {
+  background: var(--foot);
+  border-top: 5px solid var(--edge);
+  color: #faf9f5;
+}
+body[data-edition] [data-site-footer] :is(nav a,nav h2,nav h3,nav p) { color: #f3f3ee; }
+body[data-edition] [data-site-footer] nav a:hover { color: var(--edge); text-decoration: underline; }
+body[data-edition] .art-hero {
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  isolation: isolate;
+  position: relative;
+  color: var(--type);
+  background: var(--paper);
+  display: grid;
+  align-items: center;
+  gap: clamp(20px,4vw,64px);
+  padding: clamp(28px,5vw,78px) max(5vw,calc((100% - 1380px)/2));
+}
+body[data-edition] .art-hero > * { min-width: 0; }
+body[data-edition] .art-copy { position:relative; z-index:1; }
+body[data-edition] main[data-work-design] > .art-hero h1 {
+  color: inherit; margin: 12px 0 20px; font-size:clamp(2.4rem,4.9vw,4.9rem);
+  line-height: 1.025; font-weight: var(--headline-weight,600); font-family:var(--headline,inherit);
+  letter-spacing: -.048em; text-transform: none; max-width: 24ch; text-wrap:balance;
+}
+body[data-edition] .art-hero h1 em { font-family:inherit; color:var(--emphasis,var(--brand)); }
+body[data-edition] .art-copy > p:not(.eyebrow,.kicker) { max-width:62ch; margin: 0 0 22px; font-size:clamp(1rem,1.3vw,1.13rem); line-height:1.55; color:inherit; }
+body[data-edition] .art-copy :is(.eyebrow,.kicker){ color:inherit; font:650 .75rem/1.4 system-ui,sans-serif;letter-spacing:.115em;text-transform:uppercase;margin:0 }
+body[data-edition] .art-copy :is(.hero-actions,.principles,.hero-proof){margin:20px 0 0;max-width:100%}
+body[data-edition] .art-copy .principles :is(div,span),body[data-edition] .art-copy .principles {color:inherit}
+body[data-edition] .art-photo {position:relative;display:block;isolation:isolate;min-width:0;margin:0;overflow:hidden;background:var(--foot);height:clamp(290px,32vw,510px)}
+body[data-edition] .art-photo > img { width:100%;height:100%;object-fit:cover;display:block; }
+body[data-edition] .art-photo figcaption {position:absolute;inset:auto 0 0;padding:10px 16px;background:#102124ed;color:#fff;font:500 .85rem/1.4 system-ui,sans-serif;z-index:1}
+body[data-edition] .art-photo figcaption :is(strong,span){display:block;color:inherit}
+body[data-edition] main .button.primary {background:var(--brand);color:white;border:1px solid transparent;border-radius:var(--corner,5px)}
+body[data-edition] .art-copy :is(.quiet-link,.text-link){color:inherit}
+body[data-edition] .work-sample {background:var(--wash);color:var(--type);border-radius:var(--corner);--ink:var(--brand)}
+body[data-edition] .scope-index {background:var(--wash);--ink:var(--brand);border-block-color:var(--brand)}
+body[data-edition] .scope-index a:focus-visible,body[data-edition] a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+body[data-edition] main :is(.service-card,.service-row,.service-card-grid > a,.article-card) {border-radius:var(--corner);transition:border-color .18s ease,box-shadow .18s ease}
+body[data-edition] main :is(.service-card,.service-row,.service-card-grid > a,.article-card):hover {border-color:var(--brand);box-shadow:0 4px 18px color-mix(in srgb,var(--brand) 12%,transparent)}
+body[data-edition] .section-heading h2,body[data-edition] .work-sample h2,body[data-edition] .scope-index h2 {font-family:var(--headline,inherit);text-wrap:balance}
+@media(max-width:760px){
+ body[data-edition] main[data-work-design]>.art-hero{padding:26px 5vw;gap:20px}
+ body[data-edition] main[data-work-design]>.art-hero h1{font-size:clamp(2rem,8.6vw,3.2rem);letter-spacing:-.042em}
+ body[data-edition] .art-photo{height:clamp(190px,57vw,320px)}
+}
+
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-hero{display:grid;grid-template-columns:1fr;min-height:550px!important;background:#102845!important;color:white!important;overflow:hidden}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-photo{position:absolute!important;inset:0;width:100%;height:100%!important;z-index:-2}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c2038f5 5%,#102945d9 41%,#152d433a 84%)}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-photo figcaption{left:auto!important;max-width:34%;background:#0f2345eb!important}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-copy{max-width:64%;--emphasis:#acd8ff}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-copy .button.primary{background:#c5e2ff!important;color:#13355a!important}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .art-copy em{font-style:normal}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .work-sample{border-left:8px solid #2059aa}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .scope-index{border-top:6px solid #245eb6}
+body[data-edition="hireoffshoreteams"] main[data-work-design] .home-work-list>*, body[data-edition="hireoffshoreteams"] main[data-work-design] .service-directory a{border-top-color:#7097c7}
+@media(max-width:760px){body[data-edition="hireoffshoreteams"] main[data-work-design] .art-hero{min-height:0!important}body[data-edition="hireoffshoreteams"] main[data-work-design] .art-copy{max-width:100%}body[data-edition="hireoffshoreteams"] main[data-work-design] .art-photo{position:relative!important;inset:auto;z-index:auto;height:235px!important}body[data-edition="hireoffshoreteams"] main[data-work-design] .art-photo:after{display:none}body[data-edition="hireoffshoreteams"] main[data-work-design] .art-photo figcaption{max-width:100%}body[data-edition="hireoffshoreteams"] main[data-work-design] .art-copy{grid-row:1}}
+
+body[data-edition] .art-photo figcaption svg{width:16px;height:16px;vertical-align:middle;margin-right:6px}
+
+body[data-edition]{--secondary:var(--wash)!important;--accent:var(--edge)!important}
+body[data-edition] main .directory-list>a, body[data-edition] main .service-list>a {border-left:5px solid #375f96;border-bottom:1px solid #96a8bf;padding-left:clamp(14px,2vw,30px)}body[data-edition] main .home-process, body[data-edition] main .start-section {background-color:#e4edf8}body[data-edition] main .handoff-strip, body[data-edition] main .deep-band {background:#17395a;color:white}body[data-edition] main .home-work-intro h2, body[data-edition] main .directory-list h3 {letter-spacing:-.035em}

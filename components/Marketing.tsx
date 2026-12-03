@@ -69,9 +69,12 @@ function HomeFaq() {
 
 export function HomePage() {
   return <main data-work-design="hireoffshoreteams" id="main-content" tabIndex={-1} className="home">
-    <section className="hero">
-      <div className="hero-copy"><p className="eyebrow">For founders and operators</p><h1>Build an offshore team <em>for the work you need to hand off.</em></h1><p className="hero-body">Delegate recurring operations, customer care, sales administration, finance workflows, executive support, and back office tasks to a team built around clear ownership and review.</p><div className="hero-actions"><CTA id="cta-home-hero-bookcall">Plan your offshore team</CTA><Link className="quiet-link" href="/services">Explore team services</Link></div><Principles /></div>
-      <figure className="home-hero-image"><Image src="/images/home-hero-team.jpg" alt="Offshore operations specialists coordinating a distributed workflow with a remote teammate" width={1536} height={1024} sizes="(max-width: 980px) 92vw, 52vw" priority /><figcaption>One operating team, connected by a shared queue, review point, and exception route.</figcaption></figure>
+    <section className="art-hero">
+      <div className="art-copy"><p className="eyebrow">For founders and operators</p><h1>Build an offshore team <em>for the work you need to hand off.</em></h1><p className="hero-body">Delegate recurring operations, customer care, sales administration, finance workflows, executive support, and back office tasks to a team built around clear ownership and review.</p><div className="hero-actions"><CTA id="cta-home-hero-bookcall">Plan your offshore team</CTA><Link className="quiet-link" href="/services">Explore team services</Link></div><Principles /></div>
+      <figure className="art-photo">
+        <Image src="/brand-studio/cover.webp" alt="Offshore operations colleagues coordinating work in a Manila studio" width={1360} height={768} priority sizes="(max-width: 760px) 100vw, 100vw" />
+        <figcaption>One operating team, connected by a shared queue, review point, and exception route.</figcaption>
+      </figure>
     </section>
     <WorkSample />
 
