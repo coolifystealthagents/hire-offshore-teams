@@ -160,3 +160,19 @@ body[data-edition] main > .selection-guide { box-sizing:border-box; width:min(94
 .selection-guide h3 {color:inherit;font-size:1.2rem;margin:0 0 8px}
 .selection-guide p {color:inherit;font-size:1rem;line-height:1.55;margin:0}
 @media(max-width:760px){body[data-edition] main > .selection-guide{width:90%;grid-template-columns:1fr}}
+
+/* Keep neighboring content bands within one reading rhythm. */
+body[data-edition] main[data-service-guide] > :is(header,section,article,div.service-manual,div.content-wrap),
+body[data-edition] main[data-work-design] > :is(.section,.closing,.deep-band,.sheet-section,.service-decisions,.operating-guidance,.services-faq,.service-faq,.decision-guide,.services-guidance,.service-boundary,.decision-support,.services-closing,.inline-cta) {
+  padding-block:clamp(28px,3.8vw,56px);
+}
+body[data-edition] main[data-service-guide] > .field-example {
+  margin-block:clamp(16px,2vw,28px);
+  padding-block:clamp(20px,2.5vw,36px);
+}
+body[data-edition] main[data-service-guide] :is(.scenario-grid article,.scenario-grid > div) {min-height:0;height:auto}
+body[data-edition] main[data-service-guide] > .scenarios {padding-bottom:20px}
+body[data-edition] main[data-service-guide] > .faq-section {padding-top:28px}
+
+.article-versions {width:min(90%,1100px);margin:24px auto 36px;display:flex;align-items:baseline;gap:12px 20px;flex-wrap:wrap}
+.article-versions a {color:var(--brand);text-decoration:underline;text-underline-offset:3px}

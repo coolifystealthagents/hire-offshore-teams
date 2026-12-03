@@ -28,7 +28,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const heroImage = serviceHeroImages[slug];
   if (!service || !detail || !heroImage) notFound();
   const related = detail.related.map((item) => site.services.find((serviceItem) => serviceItem.slug === item)).filter(Boolean);
-  return <main id="main-content" tabIndex={-1} className="service-page">
+  return <main data-service-guide="" id="main-content" tabIndex={-1} className="service-page">
     <header className="service-hero">
       <div><p className="eyebrow">Offshore team service</p><h1>{service.name}</h1><p className="hero-body">{service.short}</p><p>{detail.problem}</p><Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this team</Link></div>
       <figure className="service-hero-photo">

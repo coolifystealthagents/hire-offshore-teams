@@ -1,3 +1,4 @@
+import editorial from './archive-editorial.json';
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
 import { november11BlogPosts } from './november11-blog';
@@ -770,8 +771,8 @@ const existingResearchPosts: ResearchPost[] = [
   }
 ];
 
-export const blogPosts: BlogPost[] = [...november24BlogPosts, ...november23BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november16BlogPosts, ...november17BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november20BlogPosts, ...november19BlogPosts, ...november18BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november01BlogPosts, ...november02BlogPosts, ...october28BlogBatch, ...october27BlogBatch, ...october26BlogBatch, ...october25BlogBatch, ...october22BlogBatch, ...october13BlogPosts, ...october12BlogPosts, ...existingBlogPosts];
-export const researchPosts: ResearchPost[] = [
+const allBlogPosts: BlogPost[] = [...november24BlogPosts, ...november23BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november16BlogPosts, ...november17BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november20BlogPosts, ...november19BlogPosts, ...november18BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november01BlogPosts, ...november02BlogPosts, ...october28BlogBatch, ...october27BlogBatch, ...october26BlogBatch, ...october25BlogBatch, ...october22BlogBatch, ...october13BlogPosts, ...october12BlogPosts, ...existingBlogPosts];
+const allResearchPosts: ResearchPost[] = [
   ...november24ResearchPosts,
   ...november11ResearchPosts,
   ...november10ResearchPosts,
@@ -803,6 +804,24 @@ export const nav = [
   { href: '/contact-us', label: 'Contact' }
 ];
 
+
+const articleEdits: Record<string, { title?: string; description?: string; summary?: string }> = editorial.edits;
+const hiddenEditions: Record<string, string> = { ...editorial.earlier, ...editorial.redirects };
+
+function archiveIndex<T extends { slug: string; title: string }>(posts: T[], section: string) {
+  const seen = new Set<string>();
+  return posts.filter(post => {
+    const path = '/' + section + '/' + post.slug;
+    Object.assign(post, articleEdits[path]);
+    if (seen.has(path) || hiddenEditions[path]) return false;
+    seen.add(path);
+    return true;
+  });
+}
+
+export const blogPosts = archiveIndex(allBlogPosts, 'blog');
+export const researchPosts = archiveIndex(allResearchPosts, 'research');
+
 export function serviceBySlug(slug: string) { return site.services.find((service) => service.slug === slug); }
-export function blogBySlug(slug: string) { return blogPosts.find((post) => post.slug === slug); }
-export function researchBySlug(slug: string) { return researchPosts.find((post) => post.slug === slug); }
+export function blogBySlug(slug: string) { return allBlogPosts.find((post) => post.slug === slug); }
+export function researchBySlug(slug: string) { return allResearchPosts.find((post) => post.slug === slug); }
