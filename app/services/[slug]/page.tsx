@@ -1,3 +1,4 @@
+import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -37,6 +38,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </picture>
       </figure>
     </header>
+      <ServiceExample slug={slug} />
 
     <section className="service-handoff-summary" aria-label={`${service.name} handoff overview`}>
       <div><span>Work enters</span><strong>{detail.visual.queue}</strong></div>

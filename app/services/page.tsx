@@ -1,5 +1,5 @@
 
-import { WorkSample } from '@/components/WorkSample';
+import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -22,9 +22,9 @@ export default function ServicesPage() {
         <figcaption><strong>Queue → Role → Review → Decision</strong><span>Every service uses accountable operating logic while its scope and controls stay specific to the function.</span></figcaption>
       </figure>
     </header>
-    <WorkSample directory />
+    <ServiceCatalog directory />
 
-    <section className="service-directory"><div className="section-heading"><p className="eyebrow">The complete service system</p><h2>Find the queue your leaders need to release.</h2><p>Open any service to review the audience, required inputs, exact scope, workflow, outputs, boundaries, quality controls, common scenarios, and questions.</p></div><div className="directory-list">{site.services.map((service) => <Link href={`/services/${service.slug}`} key={service.slug}><div><h3>{service.name}</h3><p>{service.short}</p></div><span>Review complete scope <ArrowIcon /></span></Link>)}</div></section>
+
 
     <section className="deep-band compare-band"><div><p className="eyebrow">Choose by handoff</p><h2>Similar tasks can carry different operating risk.</h2><p>A record update in customer support may create a customer commitment. A record update in finance may affect an approval packet. The right service depends on the source, consequence, reviewer, and authority involved.</p></div><dl><div><dt>Customer-facing queue</dt><dd>Start with customer support when approved knowledge and escalation are central.</dd></div><div><dt>Revenue preparation</dt><dd>Start with sales support when research, CRM, scheduling, and response routing are central.</dd></div><div><dt>Evidence-heavy records</dt><dd>Start with finance administration or back office based on approval and accounting proximity.</dd></div><div><dt>Cross-team coordination</dt><dd>Start with operations or executive support based on whether the queue serves a process or a leader.</dd></div></dl></section>
 

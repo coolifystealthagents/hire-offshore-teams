@@ -113,3 +113,50 @@ body[data-edition] main[data-work-design] .art-copy h1 em {
   font-style: normal;
   font-weight: inherit;
 }
+
+body[data-edition] main > .studio-catalog,
+body[data-edition] main > .field-example {
+  box-sizing: border-box; width: min(94%, 1500px); max-width: none;
+  margin: clamp(36px, 5vw, 80px) auto; padding: 0; color: var(--type);
+}
+.studio-catalog > header { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); align-items:end; gap:5%; margin-bottom:32px; }
+body[data-edition] .studio-catalog h2, body[data-edition] .field-example h2 { font-size:clamp(1.8rem,3.6vw,3.7rem); line-height:1.06; letter-spacing:-.045em; margin:0; color:var(--type); }
+body[data-edition] .studio-catalog p, body[data-edition] .field-example dd { margin:0; font-size:1rem; line-height:1.58; color:inherit; max-width:72ch; }
+body[data-edition] .studio-entry { display:block; color:var(--type); min-width:0; text-decoration:none; overflow:hidden; background:white; }
+.studio-entry img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
+.studio-copy { padding:clamp(18px,2vw,30px); }
+body[data-edition] .studio-copy h3 { margin:0 0 10px; font-size:clamp(1.25rem,1.65vw,1.65rem); line-height:1.14; color:inherit; letter-spacing:-.025em; }
+.studio-copy p + p { margin-top:12px !important; }
+.studio-copy b, .field-example dt, .field-example small { display:block; font-size:.79rem; font-weight:700; line-height:1.4; margin-bottom:4px; }
+.studio-link { display:inline-flex; align-items:center; gap:.65em; color:var(--brand); font-weight:700; margin-top:16px; }
+.studio-entry:hover .studio-link,.studio-entry:focus-visible .studio-link { text-decoration:underline; text-underline-offset:4px; }
+body[data-edition] main > .field-example { background:var(--wash); padding:clamp(22px,3.5vw,54px); border-top:3px solid var(--brand); }
+.field-example dl { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(18px,3vw,46px); margin:24px 0 0; }
+.field-example dt { color:var(--brand); }
+body[data-edition] .field-example h2 {font-size:clamp(1.55rem,2.8vw,2.7rem)}
+
+.team-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.team-gallery .studio-entry{grid-column:span 2;background:#102d54;color:white;position:relative;display:flex;align-items:end;min-height:420px;isolation:isolate}
+.team-gallery .studio-entry:nth-child(n+4){grid-column:span 2;min-height:350px}
+.team-gallery .studio-entry img{position:absolute;inset:0;height:100%;z-index:-2}
+.team-gallery .studio-entry:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,transparent 8%,#0a2037c7 50%,#071c32 100%)}
+.team-gallery .studio-copy{padding-top:130px}.team-gallery .studio-link{color:#b2ddff}
+
+@media(max-width:900px){
+ .team-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.team-gallery .studio-entry:nth-child(n){grid-column:auto}
+ .docket-files,.invoice-folios{grid-template-columns:1fr}.approval-route>section{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+ body[data-edition] main > .studio-catalog,body[data-edition] main > .field-example{width:90%;margin-block:34px}
+ .studio-catalog > header,.queue-board,.balance-cycle,.team-gallery,.approval-route>section>div,.field-example dl{grid-template-columns:1fr;gap:16px}
+ .studio-catalog > header{margin-bottom:20px}
+ .team-gallery .studio-entry:nth-child(n){min-height:290px}
+ .invoice-folios .studio-entry{grid-template-columns:minmax(80px,29%) 1fr}
+ .balance-cycle>section{padding:20px}
+}
+
+body[data-edition] main > .selection-guide { box-sizing:border-box; width:min(94%,1500px); max-width:none; margin:36px auto; padding:clamp(22px,3vw,48px); background:var(--wash); color:var(--type); display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:clamp(20px,4vw,60px); }
+.selection-guide h2 {color:inherit;font-size:clamp(1.55rem,2.5vw,2.5rem);line-height:1.1;letter-spacing:-.035em;margin:0 0 12px}
+.selection-guide h3 {color:inherit;font-size:1.2rem;margin:0 0 8px}
+.selection-guide p {color:inherit;font-size:1rem;line-height:1.55;margin:0}
+@media(max-width:760px){body[data-edition] main > .selection-guide{width:90%;grid-template-columns:1fr}}

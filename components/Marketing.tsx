@@ -1,3 +1,4 @@
+import { ServiceCatalog, SelectionGuide } from '@/components/ServiceCatalog';
 
 import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
@@ -8,9 +9,6 @@ import { ReviewMarquee } from './ReviewMarquee';
 
 const CTA = ({ id, children }: { id: string; children: React.ReactNode }) => <Link id={id} className="button primary" href="/contact-us">{children} <ArrowIcon /></Link>;
 
-function ServiceList() {
-  return <div className="service-list">{site.services.map((service) => <Link href={`/services/${service.slug}`} key={service.slug}><div><h3>{service.name}</h3><p>{service.short}</p></div><span>View operating scope <ArrowIcon /></span></Link>)}</div>;
-}
 function Principles() { return <div className="principles">{site.principles.map((item) => <div key={item}><CheckIcon /><span>{item}</span></div>)}</div>; }
 
 const workExamples = [
@@ -80,7 +78,8 @@ export function HomePage() {
 
     <section className="handoff-strip" aria-label="Operating model"><span>Controlled inputs</span><span>Defined role</span><span>Reviewable output</span><span>Human exception route</span></section>
 
-    <section className="section services" id="services"><div className="section-heading"><p className="eyebrow">Six focused team models</p><h2>Find the support your business needs.</h2><p>Choose a team for repeatable work, with scope and handoffs shaped around your actual queue.</p></div><ServiceList /></section>
+    <ServiceCatalog />
+    <SelectionGuide />
 
     <WorkExamples />
 
