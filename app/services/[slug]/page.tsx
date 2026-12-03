@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { site } from '@/lib/site';
 import { serviceBySlug } from '@/lib/content';
 import { serviceDetails } from '@/lib/service-details';
+import { serviceHeroImages } from '@/lib/service-hero-images';
 
 export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
 
@@ -18,37 +20,30 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   } : {};
 }
 
-function ServiceNetworkVisual({ labels, name }: { labels: { queue: string; work: string; review: string; exception: string }; name: string }) {
-  return <figure className="service-network" aria-labelledby="network-caption">
-    <svg viewBox="0 0 720 430" role="img" aria-label={`${name} role-to-handoff network map`}>
-      <path className="network-line" d="M142 94H328M390 94H576M360 126V252M142 284H328M390 284H576" />
-      <path className="network-exception" d="M607 115V350H420" />
-      <g><circle cx="110" cy="94" r="31" /><text x="110" y="99">IN</text></g>
-      <g className="node-primary"><rect x="328" y="62" width="64" height="64" /><text x="360" y="99">WORK</text></g>
-      <g><circle cx="608" cy="94" r="31" /><text x="608" y="99">OUT</text></g>
-      <g><circle cx="110" cy="284" r="31" /><text x="110" y="289">SOP</text></g>
-      <g><rect x="328" y="252" width="64" height="64" /><text x="360" y="289">CHECK</text></g>
-      <g className="node-accent"><circle cx="608" cy="284" r="31" /><text x="608" y="289">FLAG</text></g>
-      <text className="network-label" x="72" y="45">{labels.queue}</text>
-      <text className="network-label" x="310" y="45">{labels.work}</text>
-      <text className="network-label" x="548" y="45">{labels.review}</text>
-      <text className="network-label" x="522" y="382">{labels.exception}</text>
-    </svg>
-    <figcaption id="network-caption">A role begins with controlled inputs, follows an approved workflow, and returns work to a named reviewer. Exceptions take a separate route.</figcaption>
-  </figure>;
-}
-
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = serviceBySlug(slug);
   const detail = serviceDetails[slug];
-  if (!service || !detail) notFound();
+  const heroImage = serviceHeroImages[slug];
+  if (!service || !detail || !heroImage) notFound();
   const related = detail.related.map((item) => site.services.find((serviceItem) => serviceItem.slug === item)).filter(Boolean);
   return <main id="main-content" tabIndex={-1} className="service-page">
     <header className="service-hero">
       <div><p className="eyebrow">Offshore team service</p><h1>{service.name}</h1><p className="hero-body">{service.short}</p><p>{detail.problem}</p><Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this team</Link></div>
-      <ServiceNetworkVisual labels={detail.visual} name={service.name} />
+      <figure className="service-hero-photo">
+        <picture>
+          <source type="image/webp" srcSet={heroImage.srcSet} sizes="(max-width: 980px) 90vw, 44vw" />
+          <Image src={heroImage.src} alt={heroImage.alt} width={1536} height={1024} sizes="(max-width: 980px) 90vw, 44vw" quality={75} loading="eager" />
+        </picture>
+      </figure>
     </header>
+
+    <section className="service-handoff-summary" aria-label={`${service.name} handoff overview`}>
+      <div><span>Work enters</span><strong>{detail.visual.queue}</strong></div>
+      <div><span>Team processes</span><strong>{detail.visual.work}</strong></div>
+      <div><span>Owner reviews</span><strong>{detail.visual.review}</strong></div>
+      <div><span>Exceptions route to</span><strong>{detail.visual.exception}</strong></div>
+    </section>
 
     <nav className="service-jump" aria-label="On this page"><a href="#audience">Audience</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a><a href="#faq">Questions</a></nav>
 

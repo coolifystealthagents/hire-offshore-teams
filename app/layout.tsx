@@ -5,6 +5,7 @@ import { site } from '@/lib/site';
 import './globals.css';
 
 import "./site-chrome-fixes.css";
+import "./service-page.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${site.domain}`),

@@ -41,10 +41,20 @@ test('thank-you routes implement truthful funnel and are excluded from sitemap',
   assert.doesNotMatch(read('app/sitemap.ts'), /thank-you|thanks-whats-next/);
 });
 
-test('all six service details use the substantial shared operating page system', () => {
+test('all six service details use the shared operating page and distinct photographic hero system', () => {
   const page = read('app/services/[slug]/page.tsx');
+  const images = read('lib/service-hero-images.ts');
   for (const heading of ['Who this team is for', 'Inputs', 'Scope of work', 'Workflow', 'Outputs', 'Boundaries', 'Quality controls', 'Common starting scenarios', 'Frequently asked questions', 'Related services']) assert.match(page, new RegExp(heading, 'i'));
-  assert.match(page, /ServiceNetworkVisual/);
+  assert.match(page, /service-hero-photo/);
+  assert.match(page, /service-handoff-summary/);
+  assert.match(page, /<picture>/);
+  assert.match(page, /srcSet=\{heroImage\.srcSet\}/);
+  assert.match(page, /fetchPriority|loading="eager"/);
+  for (const slug of ['operations-team', 'customer-support-team', 'sales-support-team', 'finance-admin-team', 'executive-support-team', 'back-office-team']) {
+    assert.match(images, new RegExp(`'${slug}'`));
+    for (const width of [768, 1152]) assert.ok(existsSync(join(root, `public/images/service-heroes/${slug}-${width}.webp`)));
+    assert.ok(existsSync(join(root, `public/images/service-heroes/${slug}.webp`)));
+  }
 });
 
 test('article layouts have generated complete TOC, populated sticky sidebar, and active section behavior', () => {
