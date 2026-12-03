@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo/latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 body[data-edition="hireoffshoreteams"] {
   --brand: #174aa0;
   --paper: #f3f6fc;
@@ -6,7 +13,7 @@ body[data-edition="hireoffshoreteams"] {
   --foot: #102b53;
   --edge: #a7d4ff;
   --corner: 3px;
-  --headline: Arial, sans-serif;
+  --headline: "Archivo", Arial, sans-serif;
 }
 body[data-edition] {
   --primary: var(--brand) !important;
@@ -86,3 +93,23 @@ body[data-edition] .art-photo figcaption svg{width:16px;height:16px;vertical-ali
 
 body[data-edition]{--secondary:var(--wash)!important;--accent:var(--edge)!important}
 body[data-edition] main .directory-list>a, body[data-edition] main .service-list>a {border-left:5px solid #375f96;border-bottom:1px solid #96a8bf;padding-left:clamp(14px,2vw,30px)}body[data-edition] main .home-process, body[data-edition] main .start-section {background-color:#e4edf8}body[data-edition] main .handoff-strip, body[data-edition] main .deep-band {background:#17395a;color:white}body[data-edition] main .home-work-intro h2, body[data-edition] main .directory-list h3 {letter-spacing:-.035em}
+
+/* Use the editorial typeface throughout shared navigation and page content. */
+body[data-edition] {
+  --display: var(--headline) !important;
+  --body: var(--headline) !important;
+  font-family: var(--headline);
+}
+body[data-edition] :is(h1,h2,h3,h4,h5,h6,p,a,li,dt,dd,blockquote,figcaption,
+  label,input,button,select,textarea,summary,small,th,td,strong,em,nav span,
+  header span,footer span,.eyebrow,.kicker) {
+  font-family: var(--headline) !important;
+}
+body[data-edition] main[data-work-design] > .art-hero h1 {
+  font-weight: 600;
+  letter-spacing: -.041em;
+}
+body[data-edition] main[data-work-design] .art-copy h1 em {
+  font-style: normal;
+  font-weight: inherit;
+}
