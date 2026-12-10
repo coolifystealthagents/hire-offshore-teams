@@ -1,3 +1,4 @@
+import { PublishedServiceDirectory } from "./published-service-catalog";
 
 import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
@@ -33,5 +34,7 @@ export default function ServicesPage() {
     <section className="sheet-section faq-section"><div><p className="eyebrow">Service selection questions</p><h2>Clarify the operating need.</h2></div><div><details><summary>Can one team support more than one function?</summary><p>Adjacent workflows can connect, but each should retain a named owner, separate permissions, acceptance criteria, and escalation path. Begin with the most stable queue.</p></details><details><summary>How do we choose between operations and back office?</summary><p>Operations support often coordinates work across owners and status changes. Back office support often prepares high-volume records against field and evidence rules.</p></details><details><summary>What should remain with our internal team?</summary><p>Keep strategy, approvals, policy, regulated judgments, sensitive exceptions, security administration, financial release, employment decisions, and executive commitments with authorized owners.</p></details></div></section>
 
     <section className="closing"><p className="eyebrow">A clearer starting point</p><h2>Bring the queue. We will map the role and handoff.</h2><p>Discuss the work, systems, review capacity, access boundary, and exception path before selecting a team model.</p><Link className="button primary" href="/contact-us">Request a consultation</Link></section>
-  </main>;
+
+      <PublishedServiceDirectory />
+</main>;
 }

@@ -1,0 +1,1154 @@
+{
+  "customer-support-team": {
+    "title": "Offshore Customer Support Outsourcing",
+    "group": "service",
+    "existing": true,
+    "example": "A refund exception arrives just before shift change. The incoming lead gets the original message, the policy reference and the owner who can authorize the response.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Philippines and APAC delivery locations",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Pricing from $12/hr by role and hours",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "QA, coaching and reporting framework",
+        "description": "Prepare the completed handoff and any unresolved items together. A support queue map with response ownership and a shift handoff log."
+      }
+    ],
+    "deliverable": "A support queue map with response ownership and a shift handoff log.",
+    "photo": "/service-catalog/customer-support-team.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Customer Support Outsourcing?",
+        "answer": "A support queue map with response ownership and a shift handoff log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-support-team": {
+    "title": "Offshore Sales Support Team in the Philippines",
+    "group": "growth",
+    "existing": true,
+    "example": "A distributor asks for an updated quote after the rep changes territory. The sales desk attaches the latest approved version and confirms the new account owner.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Our Sales Support Outsourcing Services",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Sales Support Roles That US Clients Are Offshoring",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Why US Businesses Outsource Their Sales Team to the Philippines",
+        "description": "Prepare the completed handoff and any unresolved items together. A CRM handoff queue with stage evidence and owner decisions."
+      }
+    ],
+    "deliverable": "A CRM handoff queue with stage evidence and owner decisions.",
+    "photo": "/service-catalog/sales-support-team.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Sales Support Team in the Philippines?",
+        "answer": "A CRM handoff queue with stage evidence and owner decisions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "finance-admin-team": {
+    "title": "Offshore Accounting and Bookkeeping Team for Finance Operations",
+    "group": "finance",
+    "existing": true,
+    "example": "A vendor statement reflects a credit that has no ledger entry. The desk links the source and asks accounting to disposition the difference before close.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Accounting Functions Covered (AP, AR, reconciliations, month-end close)",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Systems, Security and Access Controls (software access, segregation of duties, data handling)",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Review Process and Reporting Cadence (supervisor review, deadlines, management reports)",
+        "description": "Prepare the completed handoff and any unresolved items together. A month-end workpaper index with owner-reviewed exceptions."
+      }
+    ],
+    "deliverable": "A month-end workpaper index with owner-reviewed exceptions.",
+    "photo": "/service-catalog/finance-admin-team.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Accounting and Bookkeeping Team for Finance Operations?",
+        "answer": "A month-end workpaper index with owner-reviewed exceptions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "executive-support-team": {
+    "title": "Dedicated Offshore Executive Assistant Support",
+    "group": "executive",
+    "existing": true,
+    "example": "A partner asks to move a meeting into reserved preparation time. The assistant shows the impact and obtains the executive's approval before updating the invite.",
+    "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Inbox Triage and Calendar Management",
+        "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Meeting Preparation and Weekly Executive Briefing",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Travel, Expenses and Task Follow-Up",
+        "description": "Prepare the completed handoff and any unresolved items together. A decision-ready executive brief and follow-up register."
+      }
+    ],
+    "deliverable": "A decision-ready executive brief and follow-up register.",
+    "photo": "/service-catalog/executive-support-team.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved request, executive preferences and named decision owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for dedicated Offshore Executive Assistant Support?",
+        "answer": "A decision-ready executive brief and follow-up register."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-payroll-processing-for-cpa-firms": {
+    "title": "Offshore Payroll Processing Services for U.S. Accounting Firms",
+    "group": "finance",
+    "existing": false,
+    "example": "A client submits a corrected time file after cutoff. The desk reconciles both versions and routes the exception to the firm's payroll approver.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Wage Calculation and Payment Processing",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Multi-Industry Client Customization",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Seasonal Scalability for CPA Firms",
+        "description": "Prepare the completed handoff and any unresolved items together. A pay-run intake register, comparison report and accounting firm sign-off checklist."
+      }
+    ],
+    "deliverable": "A pay-run intake register, comparison report and accounting firm sign-off checklist.",
+    "photo": "/service-catalog/offshore-payroll-processing-for-cpa-firms.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Payroll Processing Services for U.S. Accounting Firms?",
+        "answer": "A pay-run intake register, comparison report and accounting firm sign-off checklist."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "24-7-customer-support-coverage": {
+    "title": "24/7 Offshore Customer Support Coverage",
+    "group": "service",
+    "existing": false,
+    "example": "An overnight customer reports a failed account action. The shift documents the symptoms and follows the agreed escalation clock rather than assuming next-day ownership.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Shift and time zone coverage model",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Documented SOPs and handoffs",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Quality assurance across shifts",
+        "description": "Prepare the completed handoff and any unresolved items together. A staffed coverage schedule, overnight escalation map and shift handover."
+      }
+    ],
+    "deliverable": "A staffed coverage schedule, overnight escalation map and shift handover.",
+    "photo": "/service-catalog/24-7-customer-support-coverage.jpg",
+    "alt": "A practical bottleneck being resolved",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for 24/7 Offshore Customer Support Coverage?",
+        "answer": "A staffed coverage schedule, overnight escalation map and shift handover."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "philippines-customer-support-outsourcing": {
+    "title": "Philippines Contact Center Team Building",
+    "group": "service",
+    "existing": false,
+    "example": "A new support location uses a different return script. The team calibrates the approved language before expanding the queue.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Talent pool depth and sourcing",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Rapid team ramp and scaling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Management and coaching structure",
+        "description": "Prepare the completed handoff and any unresolved items together. A seat plan, call guides and a quality review checklist for a Philippine contact center team."
+      }
+    ],
+    "deliverable": "A seat plan, call guides and a quality review checklist for a Philippine contact center team.",
+    "photo": "/service-catalog/philippines-customer-support-outsourcing.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for philippines Contact Center Team Building?",
+        "answer": "A seat plan, call guides and a quality review checklist for a Philippine contact center team."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-hr-admin-support": {
+    "title": "Ongoing Performance Monitoring and HR Admin",
+    "group": "delivery",
+    "existing": false,
+    "example": "A coach spots repeated missed documentation in call reviews. The operations lead assigns the training follow-up and HR retains any formal performance decision.",
+    "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Performance monitoring and reporting",
+        "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "HR and administration handling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Scaling the team up or down",
+        "description": "Prepare the completed handoff and any unresolved items together. A performance review cadence and confidential HR administration tracker."
+      }
+    ],
+    "deliverable": "A performance review cadence and confidential HR administration tracker.",
+    "photo": "/service-catalog/offshore-hr-admin-support.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the queue owner, current record and expected handoff channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for ongoing Performance Monitoring and HR Admin?",
+        "answer": "A performance review cadence and confidential HR administration tracker."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "calendar-management-virtual-assistant": {
+    "title": "Calendar Management and Scheduling Support Across Time Zones",
+    "group": "executive",
+    "existing": false,
+    "example": "A UK attendee and a US participant switch daylight saving on different dates. The desk confirms both local times before issuing the revised invitation.",
+    "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scheduling Rules and Priority Setup",
+        "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Multi-Timezone Calendar Coordination",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reminders, Rescheduling and Conflict Resolution",
+        "description": "Prepare the completed handoff and any unresolved items together. A time-zone checked meeting schedule with buffers and change confirmations."
+      }
+    ],
+    "deliverable": "A time-zone checked meeting schedule with buffers and change confirmations.",
+    "photo": "/service-catalog/calendar-management-virtual-assistant.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved request, executive preferences and named decision owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for calendar Management and Scheduling Support Across Time Zones?",
+        "answer": "A time-zone checked meeting schedule with buffers and change confirmations."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sales-quoting-outsourcing": {
+    "title": "Outsourced Sales Quoting and Admin Support",
+    "group": "growth",
+    "existing": false,
+    "example": "A prospect requests a separate installation line. Sales confirms the authorized pricing and the desk prepares a clearly versioned draft.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Our Sales Support Outsourcing Services",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Sales Support Roles That US Clients Are Offshoring",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Sample Job Description",
+        "description": "Prepare the completed handoff and any unresolved items together. A quote register with scope, source pricing, version and approval status."
+      }
+    ],
+    "deliverable": "A quote register with scope, source pricing, version and approval status.",
+    "photo": "/service-catalog/sales-quoting-outsourcing.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Sales Quoting and Admin Support?",
+        "answer": "A quote register with scope, source pricing, version and approval status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-support-quality-assurance": {
+    "title": "Offshore Support QA, Coaching and Reporting",
+    "group": "service",
+    "existing": false,
+    "example": "Two reviewers score a transcript differently because handoff evidence is incomplete. The supervisor resolves the rubric before using it in coaching.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "QA scorecards and call monitoring",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Agent coaching program",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Management reporting cadence",
+        "description": "Prepare the completed handoff and any unresolved items together. A calibrated QA scorecard and coaching follow-up log."
+      }
+    ],
+    "deliverable": "A calibrated QA scorecard and coaching follow-up log.",
+    "photo": "/service-catalog/offshore-support-quality-assurance.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Support QA, Coaching and Reporting?",
+        "answer": "A calibrated QA scorecard and coaching follow-up log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "white-label-payroll-services-for-accountants": {
+    "title": "Customized Payroll Services Matched to Client Compliance Needs",
+    "group": "finance",
+    "existing": false,
+    "example": "Two accounting clients use different overtime approval flows. The team applies the correct client checklist and keeps approvals in separate registers.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Client Onboarding and Setup",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Industry and Employment Situation Handling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Compliance Requirement Mapping",
+        "description": "Prepare the completed handoff and any unresolved items together. A white-label payroll checklist and client-specific exception routing matrix."
+      }
+    ],
+    "deliverable": "A white-label payroll checklist and client-specific exception routing matrix.",
+    "photo": "/service-catalog/white-label-payroll-services-for-accountants.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for customized Payroll Services Matched to Client Compliance Needs?",
+        "answer": "A white-label payroll checklist and client-specific exception routing matrix."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-discovery-document-management-paralegal": {
+    "title": "Mid-Level Offshore Paralegal for Discovery and Client Coordination",
+    "group": "legal",
+    "existing": false,
+    "example": "Two documents appear to be versions of the same exhibit. The paralegal preserves both originals and asks counsel to confirm production treatment.",
+    "intro": "This workflow starts with the approved matter source, access controls and named supervising attorney. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Discovery Material Handling",
+        "description": "Confirm the approved matter source, access controls and named supervising attorney before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Attorney and Client Coordination",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Experience Level and Practice Area Fit",
+        "description": "Prepare the completed handoff and any unresolved items together. A discovery index with source, issue tags and an attorney review queue."
+      }
+    ],
+    "deliverable": "A discovery index with source, issue tags and an attorney review queue.",
+    "photo": "/service-catalog/offshore-discovery-document-management-paralegal.jpg",
+    "alt": "A check before sending something out",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved matter source, access controls and named supervising attorney. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for mid-Level Offshore Paralegal for Discovery and Client Coordination?",
+        "answer": "A discovery index with source, issue tags and an attorney review queue."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved matter source, access controls and named supervising attorney. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "social-media-management-virtual-assistant": {
+    "title": "Social Media Management Virtual Assistant Team",
+    "group": "growth",
+    "existing": false,
+    "example": "A planned post references an offer that the owner has paused. The team moves it to review and routes customer replies to the account owner.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Content Calendar and Scheduling",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Dedicated Offshore Social Media Assistants",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Scheduled-Post Log and Monthly Engagement Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. An editorial calendar, approved asset queue and comment escalation log."
+      }
+    ],
+    "deliverable": "An editorial calendar, approved asset queue and comment escalation log.",
+    "photo": "/service-catalog/social-media-management-virtual-assistant.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for social Media Management Virtual Assistant Team?",
+        "answer": "An editorial calendar, approved asset queue and comment escalation log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-email-marketing-specialist": {
+    "title": "Hire Offshore Email Marketing Experts",
+    "group": "growth",
+    "existing": false,
+    "example": "A contact import overlaps with an unsubscribe list. The campaign reviewer resolves the exclusion before any authorized send.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Email Specialist Vetting & Selection",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Automated Email Workflow Management",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Embedding Into Client Workflows",
+        "description": "Prepare the completed handoff and any unresolved items together. A campaign run sheet with audience, suppression, QA and response reports."
+      }
+    ],
+    "deliverable": "A campaign run sheet with audience, suppression, QA and response reports.",
+    "photo": "/service-catalog/offshore-email-marketing-specialist.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hire Offshore Email Marketing Experts?",
+        "answer": "A campaign run sheet with audience, suppression, QA and response reports."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-graphic-designers": {
+    "title": "Offshore Graphic Design Team",
+    "group": "growth",
+    "existing": false,
+    "example": "A sponsor replaces its logo after a social crop is in review. The designer verifies the rights and source file and regenerates only the affected exports.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Role scoping and brief alignment",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Designer shortlisting and client interview",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Workflow integration with in-house creative tools",
+        "description": "Prepare the completed handoff and any unresolved items together. A design brief, version history and approved export package."
+      }
+    ],
+    "deliverable": "A design brief, version history and approved export package.",
+    "photo": "/service-catalog/offshore-graphic-designers.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Graphic Design Team?",
+        "answer": "A design brief, version history and approved export package."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "logistics-bpo-services": {
+    "title": "Logistics Back Office BPO Support via Offshore Team",
+    "group": "delivery",
+    "existing": false,
+    "example": "A proof-of-delivery image lacks a receiving signature. The desk retains the shipment reference and routes the documentation gap to the carrier owner.",
+    "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Freight bill, invoice and bill of lading processing",
+        "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Back office documentation and data entry",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Offshore operations team setup and management",
+        "description": "Prepare the completed handoff and any unresolved items together. A shipment exception tracker with carrier milestones and dispatch handoffs."
+      }
+    ],
+    "deliverable": "A shipment exception tracker with carrier milestones and dispatch handoffs.",
+    "photo": "/service-catalog/logistics-bpo-services.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the queue owner, current record and expected handoff channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for logistics Back Office BPO Support via Offshore Team?",
+        "answer": "A shipment exception tracker with carrier milestones and dispatch handoffs."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "crm-data-management-outsourcing": {
+    "title": "Offshore CRM Cleanup and Database Management",
+    "group": "growth",
+    "existing": false,
+    "example": "Two accounts share a domain after an acquisition. The desk marks the probable match and asks sales operations to confirm the parent mapping.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Optimize Sales Data",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Sales Support Roles That US Clients Are Offshoring",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Our Sales Support Outsourcing Services",
+        "description": "Prepare the completed handoff and any unresolved items together. A CRM change file with source links, duplicate candidates and approval notes."
+      }
+    ],
+    "deliverable": "A CRM change file with source links, duplicate candidates and approval notes.",
+    "photo": "/service-catalog/crm-data-management-outsourcing.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore CRM Cleanup and Database Management?",
+        "answer": "A CRM change file with source links, duplicate candidates and approval notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-lead-follow-up": {
+    "title": "Offshore Lead Follow-Up Support",
+    "group": "growth",
+    "existing": false,
+    "example": "A buyer replies with an earliest available date outside the current sequence. The desk pauses the sequence and records the next owner and date.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Our Sales Support Outsourcing Services",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Focus on Sales",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Sales Support Roles That US Clients Are Offshoring",
+        "description": "Prepare the completed handoff and any unresolved items together. A lead follow-up register with agreed cadence and next action ownership."
+      }
+    ],
+    "deliverable": "A lead follow-up register with agreed cadence and next action ownership.",
+    "photo": "/service-catalog/outsourced-lead-follow-up.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Lead Follow-Up Support?",
+        "answer": "A lead follow-up register with agreed cadence and next action ownership."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-lead-generation-services": {
+    "title": "Offshore Sales Support Team: Outsourced Lead Generation",
+    "group": "growth",
+    "existing": false,
+    "example": "A branch operates in an approved territory but buys nationally. The researcher flags procurement ownership before routing the account to a rep.",
+    "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Prospect research and list building",
+        "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Outbound outreach and appointment setting",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Lead qualification and CRM handoff reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A fit-reviewed prospect list with source, exclusion criteria and routing status."
+      }
+    ],
+    "deliverable": "A fit-reviewed prospect list with source, exclusion criteria and routing status.",
+    "photo": "/service-catalog/outsourced-lead-generation-services.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved target, original source and campaign or account owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Sales Support Team: Outsourced Lead Generation?",
+        "answer": "A fit-reviewed prospect list with source, exclusion criteria and routing status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-customer-success-team": {
+    "title": "Offshore Customer Success Team for SaaS and Service Businesses",
+    "group": "service",
+    "existing": false,
+    "example": "An implementation stays open because the client's approver has not confirmed access. Customer success records the dependency and assigns the next check-in.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Account Onboarding and Adoption Support",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Renewal, Retention and Churn-Risk Follow-up",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Customer Health Reporting and Escalation Handling",
+        "description": "Prepare the completed handoff and any unresolved items together. An onboarding milestone tracker and customer health handoff brief."
+      }
+    ],
+    "deliverable": "An onboarding milestone tracker and customer health handoff brief.",
+    "photo": "/service-catalog/offshore-customer-success-team.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Customer Success Team for SaaS and Service Businesses?",
+        "answer": "An onboarding milestone tracker and customer health handoff brief."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-technical-support-team": {
+    "title": "Offshore Technical Support Specialists for Tier 1 and Tier 2 Support",
+    "group": "service",
+    "existing": false,
+    "example": "A user reports a recurring connectivity issue after standard checks. The desk includes the environment and prior attempts so engineering can investigate safely.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Support Tiers and Coverage Hours (ticket triage, escalation, follow-the-sun options)",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Specialist Skills and Tool Access (ticketing systems, knowledge base, remote support)",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Performance Management and Reporting (response times, resolution rates, QA reviews)",
+        "description": "Prepare the completed handoff and any unresolved items together. A Tier 1 and Tier 2 ticket playbook with severity and escalation criteria."
+      }
+    ],
+    "deliverable": "A Tier 1 and Tier 2 ticket playbook with severity and escalation criteria.",
+    "photo": "/service-catalog/offshore-technical-support-team.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Technical Support Specialists for Tier 1 and Tier 2 Support?",
+        "answer": "A Tier 1 and Tier 2 ticket playbook with severity and escalation criteria."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "invoicing-and-billing-outsourcing": {
+    "title": "Invoicing & Billing Automation and Processing",
+    "group": "finance",
+    "existing": false,
+    "example": "A renewal price differs from the approved order form. The assistant sends both sources to finance before posting a bill.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Billing Workflow Scope",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Invoice Accuracy and Reconciliation Controls",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Tools and System Integration",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing batch log with approved drafts and an invoice exception queue."
+      }
+    ],
+    "deliverable": "A billing batch log with approved drafts and an invoice exception queue.",
+    "photo": "/service-catalog/invoicing-and-billing-outsourcing.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for invoicing & Billing Automation and Processing?",
+        "answer": "A billing batch log with approved drafts and an invoice exception queue."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-and-recruitment-support-outsourcing": {
+    "title": "HR & Recruitment Support",
+    "group": "delivery",
+    "existing": false,
+    "example": "A start date moves before equipment has shipped. The coordinator updates the dependency with HR approval and informs the assigned onboarding owner.",
+    "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Interview Coordination",
+        "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Onboarding Documentation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Payroll Data Entry",
+        "description": "Prepare the completed handoff and any unresolved items together. A recruiting and onboarding calendar with a candidate or new-hire dependency log."
+      }
+    ],
+    "deliverable": "A recruiting and onboarding calendar with a candidate or new-hire dependency log.",
+    "photo": "/service-catalog/hr-and-recruitment-support-outsourcing.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the queue owner, current record and expected handoff channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hR & Recruitment Support?",
+        "answer": "A recruiting and onboarding calendar with a candidate or new-hire dependency log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offshore-payroll-processing-services": {
+    "title": "Managed Offshore Payroll Processing Desk",
+    "group": "finance",
+    "existing": false,
+    "example": "A deduction changes between the preview and the approved pay file. The payroll owner reviews the discrepancy before releasing the batch.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope of payroll tasks handled (salary calculation, tax compliance, reporting)",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Team structure, shift coverage and client handoff workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Accuracy controls, confidentiality safeguards and reporting cadence",
+        "description": "Prepare the completed handoff and any unresolved items together. A controlled payroll preparation pack and post-run reconciliation log."
+      }
+    ],
+    "deliverable": "A controlled payroll preparation pack and post-run reconciliation log.",
+    "photo": "/service-catalog/offshore-payroll-processing-services.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for managed Offshore Payroll Processing Desk?",
+        "answer": "A controlled payroll preparation pack and post-run reconciliation log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "inbox-management-virtual-assistant": {
+    "title": "Offshore Executive Inbox Management Support",
+    "group": "executive",
+    "existing": false,
+    "example": "A routine supplier thread becomes a request for a financial commitment. The assistant stops the standard reply and elevates it to the executive.",
+    "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Email Triage Rules and Escalation Criteria",
+        "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Daily Summary Digest and Draft Replies",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly Inbox Health and Response-Time Review",
+        "description": "Prepare the completed handoff and any unresolved items together. A categorized inbox digest with response drafts and escalation owners."
+      }
+    ],
+    "deliverable": "A categorized inbox digest with response drafts and escalation owners.",
+    "photo": "/service-catalog/inbox-management-virtual-assistant.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved request, executive preferences and named decision owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Executive Inbox Management Support?",
+        "answer": "A categorized inbox digest with response drafts and escalation owners."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-accounts-payable-services": {
+    "title": "Outsourced Accounts Payable Processing for Growing Businesses",
+    "group": "finance",
+    "existing": false,
+    "example": "A duplicate reference arrives from different billing addresses. The desk records both source invoices and requests a vendor master check.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Invoice Intake, Coding and Approval Routing",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Vendor Payment Scheduling and Aging Management",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Month-End AP Reconciliation and Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. An invoice intake, match, and approval queue with payment evidence."
+      }
+    ],
+    "deliverable": "An invoice intake, match, and approval queue with payment evidence.",
+    "photo": "/service-catalog/outsourced-accounts-payable-services.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Accounts Payable Processing for Growing Businesses?",
+        "answer": "An invoice intake, match, and approval queue with payment evidence."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-back-office-services": {
+    "title": "Outsourced Back Office Task Inventory and SLA Schedule",
+    "group": "delivery",
+    "existing": false,
+    "example": "Two teams assume the other owns a recurring report. The launch plan identifies the true source owner and assigns coverage before setting turnaround targets.",
+    "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Back-office task inventory by function",
+        "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "SLA schedule with response and turnaround targets",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly activity summary reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A backlog inventory with tasks, dependencies, queue limits and service targets."
+      }
+    ],
+    "deliverable": "A backlog inventory with tasks, dependencies, queue limits and service targets.",
+    "photo": "/service-catalog/outsourced-back-office-services.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the queue owner, current record and expected handoff channel. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Back Office Task Inventory and SLA Schedule?",
+        "answer": "A backlog inventory with tasks, dependencies, queue limits and service targets."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-deadline-tracking-and-filings": {
+    "title": "Offshore Legal Deadline Tracking and Court Filing Support",
+    "group": "legal",
+    "existing": false,
+    "example": "A court receipt does not match the docket identifier. The assistant preserves both records and asks counsel to confirm the deadline and filing status.",
+    "intro": "This workflow starts with the approved matter source, access controls and named supervising attorney. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Deadline Calendaring Process",
+        "description": "Confirm the approved matter source, access controls and named supervising attorney before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Court Filing Assistance Workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Matter Database Maintenance",
+        "description": "Prepare the completed handoff and any unresolved items together. An attorney-reviewed filing and deadline tracker with receipt references."
+      }
+    ],
+    "deliverable": "An attorney-reviewed filing and deadline tracker with receipt references.",
+    "photo": "/service-catalog/legal-deadline-tracking-and-filings.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved matter source, access controls and named supervising attorney. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offshore Legal Deadline Tracking and Court Filing Support?",
+        "answer": "An attorney-reviewed filing and deadline tracker with receipt references."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved matter source, access controls and named supervising attorney. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "mortgage-loan-service-released": {
+    "title": "Mortgage and Loan Processing Administration",
+    "group": "finance",
+    "existing": false,
+    "example": "A transfer packet contains a statement from the previous servicing period. The desk marks it superseded and asks the authorized servicer for the current evidence.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Document Intake, Data Entry and File Preparation",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Quality Checks and Compliance-Aware Workflow Controls",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reporting, Turnaround Tracking and Process Documentation",
+        "description": "Prepare the completed handoff and any unresolved items together. A loan administration checklist with missing-item and transfer status tracking."
+      }
+    ],
+    "deliverable": "A loan administration checklist with missing-item and transfer status tracking.",
+    "photo": "/service-catalog/mortgage-loan-service-released.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for mortgage and Loan Processing Administration?",
+        "answer": "A loan administration checklist with missing-item and transfer status tracking."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "virtual-assistant-services": {
+    "title": "Virtual Assistants for Founders and Healthcare Administrators",
+    "group": "executive",
+    "existing": false,
+    "example": "A practice administrator wants scheduling support and a founder needs inbox coverage. Each scope gets its own authorized records, review owner and escalation path.",
+    "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Common Founder and Admin Tasks",
+        "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Healthcare Administrative Support and HIPAA Handling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Matching and Onboarding Process",
+        "description": "Prepare the completed handoff and any unresolved items together. A role starter guide with approved queues, access and escalation rules."
+      }
+    ],
+    "deliverable": "A role starter guide with approved queues, access and escalation rules.",
+    "photo": "/service-catalog/virtual-assistant-services.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the approved request, executive preferences and named decision owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for virtual Assistants for Founders and Healthcare Administrators?",
+        "answer": "A role starter guide with approved queues, access and escalation rules."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-content-moderation-services": {
+    "title": "Outsourced Content Moderation Team",
+    "group": "service",
+    "existing": false,
+    "example": "A flagged post sits at the boundary between customer feedback and abuse. The reviewer records the source and sends it to the policy owner for a decision.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Moderation Policy and Decision Framework",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Dedicated Offshore Moderator Staffing and Shift Coverage",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Accuracy Audits and Escalation Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A moderation queue with policy categories, action logs and appeal routing."
+      }
+    ],
+    "deliverable": "A moderation queue with policy categories, action logs and appeal routing.",
+    "photo": "/service-catalog/outsourced-content-moderation-services.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "The operational owner controls staffing authority, access and scope. Payroll, legal and client commitments go to the designated qualified reviewer.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Content Moderation Team?",
+        "answer": "A moderation queue with policy categories, action logs and appeal routing."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  }
+}

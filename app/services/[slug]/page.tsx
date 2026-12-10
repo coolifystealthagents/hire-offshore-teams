@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedSlugs, serviceBriefs } from "../published-service-data";
 import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -8,10 +10,10 @@ import { serviceBySlug } from '@/lib/content';
 import { serviceDetails } from '@/lib/service-details';
 import { serviceHeroImages } from '@/lib/service-hero-images';
 
-export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...site.services.map(({ slug }) => ({ slug })), ...publishedSlugs.map((slug) => ({ slug }))]; }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params;
+  const { slug } = await params; const mapped = serviceBriefs[slug]; if (mapped) return {title:mapped.title, description:mapped.deliverable, alternates:{canonical:`https://hireoffshoreteams.com/services/${slug}`}, openGraph:{title:mapped.title, description:mapped.deliverable, images:[{url:`https://hireoffshoreteams.com${mapped.photo}`,alt:mapped.alt}]}};
   const service = serviceBySlug(slug);
   return service ? {
     title: service.name,
@@ -22,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main id="main-content" tabIndex={-1}><NewPublishedService service={brief} /></main>;
   const service = serviceBySlug(slug);
   const detail = serviceDetails[slug];
   const heroImage = serviceHeroImages[slug];
@@ -33,8 +35,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div><p className="eyebrow">Offshore team service</p><h1>{service.name}</h1><p className="hero-body">{service.short}</p><p>{detail.problem}</p><Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this team</Link></div>
       <figure className="service-hero-photo">
         <picture>
-          <source type="image/webp" srcSet={heroImage.srcSet} sizes="(max-width: 980px) 90vw, 44vw" />
-          <Image src={heroImage.src} alt={heroImage.alt} width={1536} height={1024} sizes="(max-width: 980px) 90vw, 44vw" quality={75} loading="eager" />
+          <source type="image/webp" srcSet={brief ? undefined : heroImage.srcSet} sizes="(max-width: 980px) 90vw, 44vw" />
+          <Image src={brief?.photo ?? heroImage.src} alt={brief?.alt ?? heroImage.alt} width={1536} height={1024} sizes="(max-width: 980px) 90vw, 44vw" quality={75} loading="eager" />
         </picture>
       </figure>
     </header>
@@ -66,5 +68,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <section className="related-services"><p className="eyebrow">Related services</p><h2>Connect adjacent handoffs.</h2><div>{related.map((item) => item && <Link href={`/services/${item.slug}`} key={item.slug}><h3>{item.name}</h3><p>{item.short}</p><span>Review this team</span></Link>)}</div></section>
 
     <section className="closing"><p className="eyebrow">Map a controlled first queue</p><h2>Turn recurring work into a clear role brief.</h2><p>Bring one workflow, its current owner, and an example of an accepted output. We will map the handoff and the decisions your team should keep.</p><Link id={`cta-services-${service.slug}-consultation`} className="button primary" href="/contact-us">Plan a consultation</Link></section>
-  </main>;
+
+      <MappedServiceBrief slug={slug} />
+</main>;
 }

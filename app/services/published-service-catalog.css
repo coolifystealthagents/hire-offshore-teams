@@ -1,0 +1,55 @@
+[data-service-catalog="hire"] {
+  --sp-dark: #1c2745;
+  --sp-light: #fff;
+  --sp-button: #254a62;
+  --sp-button-ink: #fff;
+  --sp-border: color-mix(in srgb, currentColor 30%, transparent);
+  width: min(92%, 83rem);
+  margin-inline: auto;
+  min-width: 0;
+  text-align: left;
+}
+.sp-directory { padding-block: clamp(2.5rem, 7vw, 6rem); scroll-margin-top: 7.5rem; }
+.sp-directory h2, .sp-service h2 { font-size: clamp(1.65rem, 3.1vw, 2.8rem); line-height: 1.13; text-wrap: balance; margin: 0 0 1rem; }
+.sp-directory-heading nav, .sp-jumps { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; border-block: 1px solid var(--sp-border); padding-block: .85rem; }
+.sp-directory-heading nav a, .sp-jumps a, .sp-hero div > a:first-child { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.sp-category { padding-block: clamp(1.7rem, 4.5vw, 4rem); border-bottom: 1px solid var(--sp-border); scroll-margin-top: 7.5rem; }
+.sp-category h3 { font-size: clamp(1.3rem, 2.2vw, 1.95rem); line-height: 1.2; margin: 0 0 1rem; }
+.sp-category ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); gap: .9rem; list-style: none; padding: 0; margin: 0; }
+.sp-category li { min-width: 0; margin: 0; }
+.sp-card { display: block; min-width: 0; height: 100%; color: inherit; border: 1px solid var(--sp-border); text-decoration: none; }
+.sp-card-photo { display: block; aspect-ratio: 16 / 9; overflow: hidden; }
+.sp-card img, .sp-hero img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+.sp-card-copy { display: block; padding: .9rem 1rem; }
+.sp-card-copy strong { display: block; font-size: clamp(1rem, 1.6vw, 1.28rem); line-height: 1.25; margin-bottom: .35rem; overflow-wrap: anywhere; }
+.sp-card-copy > span { display: block; font-size: .95rem; line-height: 1.5; }
+.sp-card:hover strong { text-decoration: underline; text-underline-offset: .15em; }
+.sp-card img { transition: transform .35s ease; }
+@media (prefers-reduced-motion: no-preference) { .sp-card:hover img { transform: scale(1.035); } }
+.sp-service { padding-block: clamp(1.75rem, 4vw, 4rem); }
+.sp-service figure { margin: 0; aspect-ratio: 3 / 2; overflow: hidden; }
+.sp-hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: clamp(1.25rem, 5vw, 4rem); margin-bottom: clamp(1.4rem, 5vw, 3.4rem); }
+.sp-hero h1 { font-size: clamp(2.25rem, 5vw, 4.4rem); line-height: 1.04; text-wrap: balance; overflow-wrap: anywhere; margin: .6rem 0; }
+.sp-hero p { font-size: clamp(1.05rem, 2vw, 1.32rem); margin: 0 0 1.15rem; line-height: 1.52; }
+.sp-band { padding-block: clamp(1.9rem, 5vw, 4.6rem); border-bottom: 1px solid var(--sp-border); scroll-margin-top: 7.5rem; }
+.sp-band p, .sp-band li { max-width: 72ch; line-height: 1.62; }
+.sp-band p { margin-block: .45rem 1rem; }
+.sp-band li + li { margin-top: .65rem; }
+.sp-band li p { margin-block: .18rem .5rem; }
+.sp-example { border-inline-start: .28rem solid var(--sp-border); padding-inline-start: clamp(.8rem, 4vw, 3rem); }
+.sp-faq { width: min(100%, 52rem); margin-inline: auto; }
+.sp-faq h2 { text-align: center; }
+.sp-faq details { border-top: 1px solid var(--sp-border); padding-block: .7rem; }
+.sp-faq summary { cursor: pointer; font-weight: 650; }
+.sp-close { margin-top: clamp(1.4rem, 4vw, 3rem); padding-inline: clamp(1.1rem, 4vw, 3.7rem); background: var(--sp-dark)!important; color: var(--sp-light)!important; }
+.sp-close :is(h2, p) { color: inherit; }
+.sp-action { display: inline-block; border-radius: .2rem; padding: .75rem 1.05rem; background: var(--sp-button); color: var(--sp-button-ink)!important; font-weight: 700; text-decoration: none; }
+:is(.sp-directory, .sp-service) :is(a, summary):focus-visible { outline: 2px solid currentColor; outline-offset: .24rem; }
+:is(.sp-directory, .sp-service) ::selection { background: var(--sp-button); color: var(--sp-button-ink); }
+.sp-category ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}.sp-category li:first-child .sp-card-photo{aspect-ratio:2/1}
+@media (max-width: 760px) {
+  .sp-hero { grid-template-columns: minmax(0, 1fr); }
+  .sp-hero h1 { font-size: clamp(1.95rem, 7.6vw, 3.2rem); }
+  .sp-category ul { grid-template-columns: minmax(0, 1fr); }
+  .sp-category { display: block; }
+}
