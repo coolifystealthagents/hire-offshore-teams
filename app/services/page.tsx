@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { PublishedServiceDirectory } from "./published-service-catalog";
 
 import { ServiceCatalog } from '@/components/ServiceCatalog';
@@ -23,7 +25,7 @@ export default function ServicesPage() {
         <figcaption><strong>Queue → Role → Review → Decision</strong><span>Every service uses accountable operating logic while its scope and controls stay specific to the function.</span></figcaption>
       </figure>
     </header>
-    <ServiceCatalog directory />
+    <UnifiedServicesDirectory/>
 
 
 
@@ -35,6 +37,6 @@ export default function ServicesPage() {
 
     <section className="closing"><p className="eyebrow">A clearer starting point</p><h2>Bring the queue. We will map the role and handoff.</h2><p>Discuss the work, systems, review capacity, access boundary, and exception path before selecting a team model.</p><Link className="button primary" href="/contact-us">Request a consultation</Link></section>
 
-      <PublishedServiceDirectory />
+      <></>
 </main>;
 }

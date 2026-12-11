@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/24-7-customer-support-coverage",
+        "title": "24/7 Offshore Customer Support Coverage",
+        "image": "/service-catalog/24-7-customer-support-coverage.jpg"
+      },
+      {
+        "path": "/services/offshore-email-marketing-specialist",
+        "title": "Hire Offshore Email Marketing Experts",
+        "image": "/service-catalog/offshore-email-marketing-specialist.jpg"
+      },
+      {
+        "path": "/services/offshore-discovery-document-management-paralegal",
+        "title": "Mid-Level Offshore Paralegal for Discovery and Client Coordination",
+        "image": "/service-catalog/offshore-discovery-document-management-paralegal.jpg"
+      },
+      {
+        "path": "/services/offshore-customer-success-team",
+        "title": "Offshore Customer Success Team for SaaS and Service Businesses",
+        "image": "/service-catalog/offshore-customer-success-team.jpg"
+      },
+      {
+        "path": "/services/customer-support-team",
+        "title": "Offshore customer support team",
+        "image": "/service-catalog/customer-support-team.jpg"
+      },
+      {
+        "path": "/services/inbox-management-virtual-assistant",
+        "title": "Offshore Executive Inbox Management Support",
+        "image": "/service-catalog/inbox-management-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/hr-and-recruitment-support-outsourcing",
+        "title": "HR & Recruitment Support",
+        "image": "/service-catalog/hr-and-recruitment-support-outsourcing.jpg"
+      },
+      {
+        "path": "/services/logistics-bpo-services",
+        "title": "Logistics Back Office BPO Support via Offshore Team",
+        "image": "/service-catalog/logistics-bpo-services.jpg"
+      },
+      {
+        "path": "/services/back-office-team",
+        "title": "Offshore back office team",
+        "image": "/images/service-heroes/back-office-team.webp"
+      },
+      {
+        "path": "/services/executive-support-team",
+        "title": "Offshore executive support team",
+        "image": "/service-catalog/executive-support-team.jpg"
+      },
+      {
+        "path": "/services/offshore-graphic-designers",
+        "title": "Offshore Graphic Design Team",
+        "image": "/service-catalog/offshore-graphic-designers.jpg"
+      },
+      {
+        "path": "/services/operations-team",
+        "title": "Offshore operations team",
+        "image": "/images/service-heroes/operations-team.webp"
+      },
+      {
+        "path": "/services/sales-support-team",
+        "title": "Offshore sales support team",
+        "image": "/service-catalog/sales-support-team.jpg"
+      },
+      {
+        "path": "/services/outsourced-lead-generation-services",
+        "title": "Offshore Sales Support Team: Outsourced Lead Generation",
+        "image": "/service-catalog/outsourced-lead-generation-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-content-moderation-services",
+        "title": "Outsourced Content Moderation Team",
+        "image": "/service-catalog/outsourced-content-moderation-services.jpg"
+      },
+      {
+        "path": "/services/philippines-customer-support-outsourcing",
+        "title": "Philippines Contact Center Team Building",
+        "image": "/service-catalog/philippines-customer-support-outsourcing.jpg"
+      },
+      {
+        "path": "/services/social-media-management-virtual-assistant",
+        "title": "Social Media Management Virtual Assistant Team",
+        "image": "/service-catalog/social-media-management-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/calendar-management-virtual-assistant",
+        "title": "Calendar Management and Scheduling Support Across Time Zones",
+        "image": "/service-catalog/calendar-management-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/outsourced-lead-follow-up",
+        "title": "Offshore Lead Follow-Up Support",
+        "image": "/service-catalog/outsourced-lead-follow-up.jpg"
+      },
+      {
+        "path": "/services/outsourced-back-office-services",
+        "title": "Outsourced Back Office Task Inventory and SLA Schedule",
+        "image": "/service-catalog/outsourced-back-office-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/mortgage-loan-service-released",
+        "title": "Mortgage and Loan Processing Administration",
+        "image": "/service-catalog/mortgage-loan-service-released.jpg"
+      },
+      {
+        "path": "/services/crm-data-management-outsourcing",
+        "title": "Offshore CRM Cleanup and Database Management",
+        "image": "/service-catalog/crm-data-management-outsourcing.jpg"
+      },
+      {
+        "path": "/services/offshore-hr-admin-support",
+        "title": "Ongoing Performance Monitoring and HR Admin",
+        "image": "/service-catalog/offshore-hr-admin-support.jpg"
+      },
+      {
+        "path": "/services/virtual-assistant-services",
+        "title": "Virtual Assistants for Founders and Healthcare Administrators",
+        "image": "/service-catalog/virtual-assistant-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/white-label-payroll-services-for-accountants",
+        "title": "Customized Payroll Services Matched to Client Compliance Needs",
+        "image": "/service-catalog/white-label-payroll-services-for-accountants.jpg"
+      },
+      {
+        "path": "/services/invoicing-and-billing-outsourcing",
+        "title": "Invoicing & Billing Automation and Processing",
+        "image": "/service-catalog/invoicing-and-billing-outsourcing.jpg"
+      },
+      {
+        "path": "/services/offshore-payroll-processing-services",
+        "title": "Managed Offshore Payroll Processing Desk",
+        "image": "/service-catalog/offshore-payroll-processing-services.jpg"
+      },
+      {
+        "path": "/services/finance-admin-team",
+        "title": "Offshore finance administration team",
+        "image": "/service-catalog/finance-admin-team.jpg"
+      },
+      {
+        "path": "/services/offshore-payroll-processing-for-cpa-firms",
+        "title": "Offshore Payroll Processing Services for U.S. Accounting Firms",
+        "image": "/service-catalog/offshore-payroll-processing-for-cpa-firms.jpg"
+      },
+      {
+        "path": "/services/outsourced-accounts-payable-services",
+        "title": "Outsourced Accounts Payable Processing for Growing Businesses",
+        "image": "/service-catalog/outsourced-accounts-payable-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/legal-deadline-tracking-and-filings",
+        "title": "Offshore Legal Deadline Tracking and Court Filing Support",
+        "image": "/service-catalog/legal-deadline-tracking-and-filings.jpg"
+      },
+      {
+        "path": "/services/offshore-support-quality-assurance",
+        "title": "Offshore Support QA, Coaching and Reporting",
+        "image": "/service-catalog/offshore-support-quality-assurance.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/offshore-technical-support-team",
+        "title": "Offshore Technical Support Specialists for Tier 1 and Tier 2 Support",
+        "image": "/service-catalog/offshore-technical-support-team.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/sales-quoting-outsourcing",
+        "title": "Outsourced Sales Quoting and Admin Support",
+        "image": "/service-catalog/sales-quoting-outsourcing.jpg"
+      }
+    ]
+  }
+]

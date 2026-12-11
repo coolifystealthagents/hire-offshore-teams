@@ -56,7 +56,7 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
         <p>{service.deliverable}</p>
         <p>{service.owner}</p>
       </section>
-      <section id="mapped-faq" className="sp-band sp-faq" aria-labelledby="mapped-faq-title">
+      <ScopeExample id={service.title}/><section id="mapped-faq" className="sp-band sp-faq" aria-labelledby="mapped-faq-title">
         <h2 id="mapped-faq-title">Questions before you start</h2>
         {service.questions.map(({ question, answer }) => (
           <details key={question}><summary>{question}</summary><p>{answer}</p></details>
@@ -98,3 +98,4 @@ export function MappedServiceBrief({ slug }: { slug: string }) {
     </article>
   );
 }
+import ScopeExample from "./ScopeExample";
