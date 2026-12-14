@@ -3,9 +3,13 @@
     "title": "Offshore Customer Support Outsourcing",
     "group": "service",
     "existing": true,
-    "example": "A refund exception arrives just before shift change. The incoming lead gets the original message, the policy reference and the owner who can authorize the response.",
+    "example": "A refund exception arrives just before shift change. The incoming lead gets the original message, the policy reference and the owner who can authorize the response. For the refund exception, preserve the original ticket ID and add the policy clause, prior response, and customer contact deadline to the same ticket. The incoming lead can accept ownership, request missing evidence, or send the decision to the authorized refund approver.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Build a handoff that survives shift change",
+        "description": "Start with a queue export, the current refund and escalation rules, approved reply examples, and the supervisor roster. Identify which requests the incoming shift can handle and which require a lead or a client-side decision."
+      },
       {
         "title": "Philippines and APAC delivery locations",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How should we review the first handoffs?",
+        "answer": "Compare a resolved ticket, an unresolved ticket, and a supervisor exception against the queue record. Each should show the last customer message, the next action and its owner, and a link to the applicable playbook."
       }
     ]
   },
@@ -39,9 +47,13 @@
     "title": "Offshore Sales Support Team in the Philippines",
     "group": "growth",
     "existing": true,
-    "example": "A distributor asks for an updated quote after the rep changes territory. The sales desk attaches the latest approved version and confirms the new account owner.",
+    "example": "A distributor asks for an updated quote after the rep changes territory. The sales desk attaches the latest approved version and confirms the new account owner. Record the distributor's original request and tie the approved quote revision to the open opportunity. Mark any price, installation, or term that still needs approval. The new rep receives a dated next action and can confirm ownership before replying.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Use the CRM to carry the context forward",
+        "description": "Agree on territory ownership, the quote library, pipeline stages, and which activities belong to sales support. Preview a reassigned account during onboarding so the team can see how your CRM handles a change in owner."
+      },
       {
         "title": "Our Sales Support Outsourcing Services",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -68,6 +80,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should the rep receive before taking over?",
+        "answer": "A recent activity summary, the opportunity record, the current quote revision, and a clear note about approvals or reply commitments still outstanding."
       }
     ]
   },
@@ -75,9 +91,13 @@
     "title": "Offshore Accounting and Bookkeeping Team for Finance Operations",
     "group": "finance",
     "existing": true,
-    "example": "A vendor statement reflects a credit that has no ledger entry. The desk links the source and asks accounting to disposition the difference before close.",
+    "example": "A vendor statement reflects a credit that has no ledger entry. The desk links the source and asks accounting to disposition the difference before close. For the missing credit, preserve the vendor statement and compare it with the invoice and open ledger balance. Build a reconciliation line with expected and recorded amounts. The assigned accountant reviews the cause and records the approved resolution in the close file.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Separate ledger evidence from approval",
+        "description": "Provide an approved accounting workspace, close calendar, chart of accounts, and a sample reconciliation. Identify the controller or accountant who can resolve uncoded entries, posting questions, and adjustments."
+      },
       {
         "title": "Accounting Functions Covered (AP, AR, reconciliations, month-end close)",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -104,6 +124,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What makes the reconciliation ready for review?",
+        "answer": "Each open variance has a source reference, amount, proposed explanation, and named owner. Reviewers can reproduce the comparison before they approve any adjustment."
       }
     ]
   },
@@ -111,9 +135,13 @@
     "title": "Dedicated Offshore Executive Assistant Support",
     "group": "executive",
     "existing": true,
-    "example": "A partner asks to move a meeting into reserved preparation time. The assistant shows the impact and obtains the executive's approval before updating the invite.",
+    "example": "A partner asks to move a meeting into reserved preparation time. The assistant shows the impact and obtains the executive's approval before updating the invite. Before moving the partner meeting, pull the original agenda, identify what would lose preparation time, and offer two workable slots. Once the executive chooses, update the organizer's invite, note the relevant time zone, and confirm that preparation materials are still due on time.",
     "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Protect preparation time and document changes",
+        "description": "Share the executive's scheduling priorities, protected work blocks, preferred meeting lengths, and who can accept or move invitations. Establish how the assistant should flag meeting requests with unclear objectives or missing decision-makers."
+      },
       {
         "title": "Inbox Triage and Calendar Management",
         "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
@@ -140,6 +168,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What information belongs in an escalation?",
+        "answer": "State the decision needed, the affected meeting or deliverable, the trade-off, the latest useful response time, and the available options."
       }
     ]
   },
@@ -147,9 +179,13 @@
     "title": "Offshore Payroll Processing Services for U.S. Accounting Firms",
     "group": "finance",
     "existing": false,
-    "example": "A client submits a corrected time file after cutoff. The desk reconciles both versions and routes the exception to the firm's payroll approver.",
+    "example": "A client submits a corrected time file after cutoff. The desk reconciles both versions and routes the exception to the firm's payroll approver. For the late time file, log both versions and isolate employee and pay period differences. Prepare a revised preview and an exception list for the firm's designated reviewer. Release decisions follow the firm's cutoff and approval process.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Reconcile the correction before cutoff",
+        "description": "Request the client's pay calendar, approved time export, roster changes, and firm-specific exception checklist. Keep each client's source files and approval history in its assigned workspace."
+      },
       {
         "title": "Wage Calculation and Payment Processing",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -176,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "Can a corrected file enter the same run?",
+        "answer": "The firm's payroll approver checks timing, supporting authorization, and the effect on the preview. The desk documents the decision before marking the correction ready for processing."
       }
     ]
   },
@@ -183,9 +223,13 @@
     "title": "24/7 Offshore Customer Support Coverage",
     "group": "service",
     "existing": false,
-    "example": "An overnight customer reports a failed account action. The shift documents the symptoms and follows the agreed escalation clock rather than assuming next-day ownership.",
+    "example": "An overnight customer reports a failed account action. The shift documents the symptoms and follows the agreed escalation clock rather than assuming next-day ownership. Track the failed account action in the original ticket with timestamps, affected features, and checks already performed. Route it through the coverage schedule and record when the on-call owner accepted the handoff. The morning shift sees the last update and next deadline.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Put the overnight escalation on a clock",
+        "description": "Define staffed channels, hours, queue priorities, on-call contacts, and the rules for waking a supervisor. Use a redacted overnight ticket to make sure the handoff works across time zones."
+      },
       {
         "title": "Shift and time zone coverage model",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -212,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do we handle an unanswered overnight escalation?",
+        "answer": "Follow the agreed fallback owner and timing in the on-call schedule. Keep the same ticket open, record contact attempts, and use the approved customer update cadence."
       }
     ]
   },
@@ -219,9 +267,13 @@
     "title": "Philippines Contact Center Team Building",
     "group": "service",
     "existing": false,
-    "example": "A new support location uses a different return script. The team calibrates the approved language before expanding the queue.",
+    "example": "A new support location uses a different return script. The team calibrates the approved language before expanding the queue. Have reviewers score the same return contacts, compare what each script promises, and put the approved wording into the training kit. Keep unresolved policy questions in a separate queue before the new team handles those requests independently.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Calibrate a launch queue before expanding",
+        "description": "Select a starter queue with known volume patterns and an approved set of replies. Identify the operations lead, trainer, and policy owner who can review language and routing during the launch."
+      },
       {
         "title": "Talent pool depth and sourcing",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -248,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What evidence is useful in a launch review?",
+        "answer": "Bring a sample of completed contacts, unresolved policy questions, the coaching record, and a list of queue types the launch team is approved to handle."
       }
     ]
   },
@@ -255,9 +311,13 @@
     "title": "Ongoing Performance Monitoring and HR Admin",
     "group": "delivery",
     "existing": false,
-    "example": "A coach spots repeated missed documentation in call reviews. The operations lead assigns the training follow-up and HR retains any formal performance decision.",
+    "example": "A coach spots repeated missed documentation in call reviews. The operations lead assigns the training follow-up and HR retains any formal performance decision. When call reviews reveal repeated documentation gaps, collect the affected review IDs, record the rubric item and assign a training follow-up. The supervisor records completion and reviews a later sample. HR retains formal employee decisions and access to personnel records.",
     "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Keep coaching administration and HR decisions distinct",
+        "description": "Define the records the coordinator can maintain, where review notes belong, and which managers or HR staff can see them. Agree on the evidence fields for a coaching assignment and the due dates for follow-up."
+      },
       {
         "title": "Performance monitoring and reporting",
         "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
@@ -284,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What belongs in the status report?",
+        "answer": "Include the type of issue, source record, coaching owner, due date, and follow-up status. Keep confidential employee information in the approved HR system."
       }
     ]
   },
@@ -291,9 +355,13 @@
     "title": "Calendar Management and Scheduling Support Across Time Zones",
     "group": "executive",
     "existing": false,
-    "example": "A UK attendee and a US participant switch daylight saving on different dates. The desk confirms both local times before issuing the revised invitation.",
+    "example": "A UK attendee and a US participant switch daylight saving on different dates. The desk confirms both local times before issuing the revised invitation. For a meeting affected by different daylight saving dates, check the event occurrence in both local zones. Update the organizer's calendar entry, verify the conference link and copy the final agenda to the invite. Confirm the change with affected attendees.",
     "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Verify the actual event date in each time zone",
+        "description": "Gather organizer permissions, attendee time zones, recurring series rules, and protected time blocks. Specify who can change a series, a single occurrence, or an invitation sent by another organizer."
+      },
       {
         "title": "Scheduling Rules and Priority Setup",
         "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
@@ -320,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do you protect the rest of a recurring series?",
+        "answer": "Confirm whether the request covers one occurrence or the series. Check future dates on both calendars before changing the series rule, and document any exception in the affected invite."
       }
     ]
   },
@@ -327,9 +399,13 @@
     "title": "Outsourced Sales Quoting and Admin Support",
     "group": "growth",
     "existing": false,
-    "example": "A prospect requests a separate installation line. Sales confirms the authorized pricing and the desk prepares a clearly versioned draft.",
+    "example": "A prospect requests a separate installation line. Sales confirms the authorized pricing and the desk prepares a clearly versioned draft. For the installation request, create a revision that makes the new line visible and keeps the prior quote intact. Show which approved price table applies and where additional scope needs review. Sales approves the updated version before sending it.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Keep source pricing tied to the quote version",
+        "description": "Collect the current price book, product options, quote template, and the approval rules for discounts, scope changes, and expiry dates. Identify which team member sends the final quote to the buyer."
+      },
       {
         "title": "Our Sales Support Outsourcing Services",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -356,6 +432,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What happens when the product or price is missing from the book?",
+        "answer": "Record the requested scope and leave the amount open for the pricing owner. The draft can move to internal review with the unresolved line clearly marked."
       }
     ]
   },
@@ -363,9 +443,13 @@
     "title": "Offshore Support QA, Coaching and Reporting",
     "group": "service",
     "existing": false,
-    "example": "Two reviewers score a transcript differently because handoff evidence is incomplete. The supervisor resolves the rubric before using it in coaching.",
+    "example": "Two reviewers score a transcript differently because handoff evidence is incomplete. The supervisor resolves the rubric before using it in coaching. Ask both reviewers to mark the relevant transcript turns before they compare scores. Record the ruling in a calibration log and revise the rubric example so the next reviewer can apply it. Use the resolved rule in coaching and future sampling.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Make scoring differences reproducible",
+        "description": "Provide the current scorecard, approved transcripts for calibration, and examples of critical errors. Decide how sampling works across channels and which supervisor owns interpretation of the rubric."
+      },
       {
         "title": "QA scorecards and call monitoring",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -392,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should we see in a coaching handoff?",
+        "answer": "Include the rubric version, ticket reference, observed behavior, agreed coaching action, and a follow-up date. Limit the record to the information needed for the review."
       }
     ]
   },
@@ -399,9 +487,13 @@
     "title": "Customized Payroll Services Matched to Client Compliance Needs",
     "group": "finance",
     "existing": false,
-    "example": "Two accounting clients use different overtime approval flows. The team applies the correct client checklist and keeps approvals in separate registers.",
+    "example": "Two accounting clients use different overtime approval flows. The team applies the correct client checklist and keeps approvals in separate registers. For the two overtime cases, match each file to its client checklist, compare manager approvals and payroll cutoffs, and put unresolved corrections in the correct review queue. The accounting firm receives separate previews and signs off through its own payroll process.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Maintain a checklist for each client",
+        "description": "Confirm which clients use different pay calendars, authorization flows, and downstream reviewers. Keep each firm's documentation, branded outputs, and permissions separated by client."
+      },
       {
         "title": "Client Onboarding and Setup",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -428,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "Can we use our own templates?",
+        "answer": "Bring your current templates and approval checklist. Start by testing the document names, handoff fields, and review record with one sample pay period."
       }
     ]
   },
@@ -435,9 +531,13 @@
     "title": "Mid-Level Offshore Paralegal for Discovery and Client Coordination",
     "group": "legal",
     "existing": false,
-    "example": "Two documents appear to be versions of the same exhibit. The paralegal preserves both originals and asks counsel to confirm production treatment.",
+    "example": "Two documents appear to be versions of the same exhibit. The paralegal preserves both originals and asks counsel to confirm production treatment. When two exhibits appear to conflict, preserve the originals and compare the document date, custodian, source location, and version label. Record the differences without resolving their legal treatment. Counsel instructions determine the next review or production step.",
     "intro": "This workflow starts with the approved matter source, access controls and named supervising attorney. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Track discovery versions for counsel",
+        "description": "Ask supervising counsel for the matter workspace, access list, document naming convention, and instructions for potentially privileged material. Use the matter's source identifiers in the review register."
+      },
       {
         "title": "Discovery Material Handling",
         "description": "Confirm the approved matter source, access controls and named supervising attorney before starting. Record gaps in the worklist with a named reviewer."
@@ -464,6 +564,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved matter source, access controls and named supervising attorney. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How should a disputed version be recorded?",
+        "answer": "Include both identifiers, the observed difference, and the status of counsel review. Clear the hold only after the responsible attorney records a disposition."
       }
     ]
   },
@@ -471,9 +575,13 @@
     "title": "Social Media Management Virtual Assistant Team",
     "group": "growth",
     "existing": false,
-    "example": "A planned post references an offer that the owner has paused. The team moves it to review and routes customer replies to the account owner.",
+    "example": "A planned post references an offer that the owner has paused. The team moves it to review and routes customer replies to the account owner. When an offer is paused, identify every scheduled post that references it, place only affected items on hold, and attach the campaign owner's latest direction. Check captions, links, and crops before rescheduling an approved revision.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Keep the calendar aligned with approved offers",
+        "description": "Gather active campaign dates, approved brand language, scheduling permissions, and the moderation path for account-specific replies. Give each post a revision and an approval owner."
+      },
       {
         "title": "Content Calendar and Scheduling",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -500,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "Who handles replies that need a brand decision?",
+        "answer": "The assistant tags and routes the thread with its context. The account owner decides how to respond to commitments, sensitive complaints, or edits outside the approved playbook."
       }
     ]
   },
@@ -507,9 +619,13 @@
     "title": "Hire Offshore Email Marketing Experts",
     "group": "growth",
     "existing": false,
-    "example": "A contact import overlaps with an unsubscribe list. The campaign reviewer resolves the exclusion before any authorized send.",
+    "example": "A contact import overlaps with an unsubscribe list. The campaign reviewer resolves the exclusion before any authorized send. For the overlapping import, compare subscriber records with the suppression source, flag ambiguous consent, and prepare the remaining audience for approval. Test links and sender details from the final draft, then record which audience snapshot the owner approved.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Reconcile the audience before sending",
+        "description": "Identify the authorized audience source, exclusions, campaign brief, message owner, and send permissions. Agree on what needs review when a new file overlaps with an existing audience."
+      },
       {
         "title": "Email Specialist Vetting & Selection",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -536,6 +652,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should be in the campaign review packet?",
+        "answer": "Include the audience criteria and exclusions, draft links, preview or test email, approved send details, and the person who cleared unresolved contacts."
       }
     ]
   },
@@ -543,9 +663,13 @@
     "title": "Offshore Graphic Design Team",
     "group": "growth",
     "existing": false,
-    "example": "A sponsor replaces its logo after a social crop is in review. The designer verifies the rights and source file and regenerates only the affected exports.",
+    "example": "A sponsor replaces its logo after a social crop is in review. The designer verifies the rights and source file and regenerates only the affected exports. When the sponsor changes its logo, verify the approved master and identify every affected crop. Produce a revised contact sheet and check legibility at intended sizes. The approver can compare versions before replacing the exports.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Manage revisions from the master asset",
+        "description": "Share the source files, rights and brand guidelines, platform specifications, and the approval owner for each deliverable. Agree how filenames distinguish working versions from approved exports."
+      },
       {
         "title": "Role scoping and brief alignment",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -572,6 +696,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What files should the handoff include?",
+        "answer": "Include the approved export sizes, a source file or editable link when in scope, font and asset references, and a note identifying the latest revision."
       }
     ]
   },
@@ -579,9 +707,13 @@
     "title": "Logistics Back Office BPO Support via Offshore Team",
     "group": "delivery",
     "existing": false,
-    "example": "A proof-of-delivery image lacks a receiving signature. The desk retains the shipment reference and routes the documentation gap to the carrier owner.",
+    "example": "A proof-of-delivery image lacks a receiving signature. The desk retains the shipment reference and routes the documentation gap to the carrier owner. For the unsigned proof of delivery, preserve the image and shipment record, confirm delivery date and location against the dispatch log, and request the complete copy through the carrier owner. Keep the item pending acknowledgment until the evidence or approved exception is recorded.",
     "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Track incomplete delivery evidence by shipment",
+        "description": "Share the shipment identifiers, evidence checklist by carrier, and order system status rules. Determine who can approve exceptions to missing delivery paperwork and how to reach that person."
+      },
       {
         "title": "Freight bill, invoice and bill of lading processing",
         "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
@@ -608,6 +740,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What belongs in the exception queue?",
+        "answer": "Include the shipment ID, missing field or document, carrier contact, last request time, and the next owner or review date."
       }
     ]
   },
@@ -615,9 +751,13 @@
     "title": "Offshore CRM Cleanup and Database Management",
     "group": "growth",
     "existing": false,
-    "example": "Two accounts share a domain after an acquisition. The desk marks the probable match and asks sales operations to confirm the parent mapping.",
+    "example": "Two accounts share a domain after an acquisition. The desk marks the probable match and asks sales operations to confirm the parent mapping. For the shared domain after an acquisition, compare legal names, business locations, contacts, and active opportunities before proposing a parent-child relationship. Keep both original IDs in the review queue and record the approved field mapping before changing the master record.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Make record merges reviewable",
+        "description": "Provide field definitions, duplicate rules, account ownership, and the CRM export that will serve as the initial source. Start with records that have related contacts or open opportunities to test merge safeguards."
+      },
       {
         "title": "Optimize Sales Data",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -644,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How can we review a proposed merge?",
+        "answer": "Inspect the source IDs, fields to retain, linked records, and an explanation for the match. Sales operations approves ambiguous merges and keeps a record of what changed."
       }
     ]
   },
@@ -651,9 +795,13 @@
     "title": "Offshore Lead Follow-Up Support",
     "group": "growth",
     "existing": false,
-    "example": "A buyer replies with an earliest available date outside the current sequence. The desk pauses the sequence and records the next owner and date.",
+    "example": "A buyer replies with an earliest available date outside the current sequence. The desk pauses the sequence and records the next owner and date. For the buyer who is unavailable, pause the sequence, record the reply and time zone, and schedule a dated task with a named owner. Before the next touch, check for intervening replies and for changes in account ownership.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Carry reply commitments into the next touch",
+        "description": "Agree on lead source, ownership rules, approved messaging, and when to pause automated follow-up. Add a status for contacts who gave a specific return date or raised a sensitive question."
+      },
       {
         "title": "Our Sales Support Outsourcing Services",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -680,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do we avoid duplicates when a sales rep takes over?",
+        "answer": "Record the rep's acceptance in the CRM and remove the lead from the assistant's active worklist. Shared activity history shows which reply or meeting is already pending."
       }
     ]
   },
@@ -687,9 +839,13 @@
     "title": "Offshore Sales Support Team: Outsourced Lead Generation",
     "group": "growth",
     "existing": false,
-    "example": "A branch operates in an approved territory but buys nationally. The researcher flags procurement ownership before routing the account to a rep.",
+    "example": "A branch operates in an approved territory but buys nationally. The researcher flags procurement ownership before routing the account to a rep. For the branch with national buying, verify the relationship between the branch and headquarters. Attach the source, mark procurement ownership as unresolved if necessary, and route the clean account record and question to the territory rep.",
     "intro": "This workflow starts with the approved target, original source and campaign or account owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Qualify the account before promoting the contact",
+        "description": "Start with the buyer profile, account exclusions, approved research sources, and the evidence needed to mark a record ready. Keep target criteria separate from contact information and the proposed outreach message."
+      },
       {
         "title": "Prospect research and list building",
         "description": "Confirm the approved target, original source and campaign or account owner before starting. Record gaps in the worklist with a named reviewer."
@@ -716,6 +872,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved target, original source and campaign or account owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What can sales review before using the list?",
+        "answer": "Review account fit, evidence links, existing CRM matches, exclusions, and the reason for choosing each contact. Hold unresolved records for review."
       }
     ]
   },
@@ -723,9 +883,13 @@
     "title": "Offshore Customer Success Team for SaaS and Service Businesses",
     "group": "service",
     "existing": false,
-    "example": "An implementation stays open because the client's approver has not confirmed access. Customer success records the dependency and assigns the next check-in.",
+    "example": "An implementation stays open because the client's approver has not confirmed access. Customer success records the dependency and assigns the next check-in. When the client's access approval is late, link the access request to the milestone and document what can proceed in parallel. Assign the next check-in, capture readiness evidence, and route any change to the customer commitment to the account owner.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Make ownership clear when implementation stalls",
+        "description": "Share the customer onboarding plan, product access checklist, milestone owners, and the agreed follow-up schedule. Identify which commitments must be reviewed by the account owner."
+      },
       {
         "title": "Account Onboarding and Adoption Support",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -752,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What makes an onboarding handoff actionable?",
+        "answer": "Each milestone has an owner, expected evidence, live blocker status, and the next check-in. The receiving owner can see which customer commitments still need approval."
       }
     ]
   },
@@ -759,9 +927,13 @@
     "title": "Offshore Technical Support Specialists for Tier 1 and Tier 2 Support",
     "group": "service",
     "existing": false,
-    "example": "A user reports a recurring connectivity issue after standard checks. The desk includes the environment and prior attempts so engineering can investigate safely.",
+    "example": "A user reports a recurring connectivity issue after standard checks. The desk includes the environment and prior attempts so engineering can investigate safely. For the recurring connection issue, document the affected workflow, environment, timestamps, and results of approved checks. Attach sanitized examples, flag whether other users are affected, and send the ticket to engineering with a clear reproduction description of the reported behavior.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Hand off the symptom and the steps already tried",
+        "description": "Define the supported queues, access boundaries, escalation paths, and troubleshooting steps in the approved runbook. Keep requests involving restricted changes with the designated technical owner."
+      },
       {
         "title": "Support Tiers and Coverage Hours (ticket triage, escalation, follow-the-sun options)",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -788,6 +960,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should a higher-tier ticket include?",
+        "answer": "List expected and observed behavior, runbook steps and their outcomes, timestamps, scope of impact, and the next customer update due."
       }
     ]
   },
@@ -795,9 +971,13 @@
     "title": "Invoicing & Billing Automation and Processing",
     "group": "finance",
     "existing": false,
-    "example": "A renewal price differs from the approved order form. The assistant sends both sources to finance before posting a bill.",
+    "example": "A renewal price differs from the approved order form. The assistant sends both sources to finance before posting a bill. For the renewal discrepancy, compare the dated order form with the billing schedule and show the difference on a draft line. Hold the invoice and log the source references while finance confirms which terms apply. Record the reviewed version before distribution.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Tie the invoice to the approved billing trigger",
+        "description": "Provide an order or contract reference, approved pricing, billing frequency, customer account details, and the finance approver for corrections. Agree what counts as evidence that work or a milestone can be billed."
+      },
       {
         "title": "Billing Workflow Scope",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -824,6 +1004,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do we handle billing exceptions near close?",
+        "answer": "Use a queue that shows the disputed line, amount, deadline, owner, and whether a draft can move forward. Finance confirms the timing and any adjustment."
       }
     ]
   },
@@ -831,9 +1015,13 @@
     "title": "HR & Recruitment Support",
     "group": "delivery",
     "existing": false,
-    "example": "A start date moves before equipment has shipped. The coordinator updates the dependency with HR approval and informs the assigned onboarding owner.",
+    "example": "A start date moves before equipment has shipped. The coordinator updates the dependency with HR approval and informs the assigned onboarding owner. When the start date changes, check whether equipment, account setup, and scheduled training are still on track. Record the approved new date in the recruiting system, update open tasks, and notify the assigned owners through the agreed channels.",
     "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Connect candidate handoff and onboarding dependencies",
+        "description": "Agree on the recruiting record, approved scheduling templates, onboarding task list, and the HR owner for decisions about candidate status. Identify the equipment, access, and orientation owners."
+      },
       {
         "title": "Interview Coordination",
         "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
@@ -860,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What is included in the onboarding status record?",
+        "answer": "Include authorized start details, outstanding dependencies, the owner of each task, and the next check-in. Keep access to candidate files inside the approved system."
       }
     ]
   },
@@ -867,9 +1059,13 @@
     "title": "Managed Offshore Payroll Processing Desk",
     "group": "finance",
     "existing": false,
-    "example": "A deduction changes between the preview and the approved pay file. The payroll owner reviews the discrepancy before releasing the batch.",
+    "example": "A deduction changes between the preview and the approved pay file. The payroll owner reviews the discrepancy before releasing the batch. For the changed deduction, match the change to its source and pay period. Compare the preview and approved file, isolate differences by employee and field, and send the owner the exception with both references. Record the review outcome before release.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Compare the pay preview to the approved inputs",
+        "description": "Collect the payroll calendar, authorized time exports, deduction and roster changes, and approved preview checklist. Use a named payroll reviewer and keep versioned records of each input batch."
+      },
       {
         "title": "Scope of payroll tasks handled (salary calculation, tax compliance, reporting)",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -896,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What can the desk prepare for payroll approval?",
+        "answer": "A reconciled preview, the list of changes since the previous version, and any pending source documentation. The authorized payroll reviewer decides which updates enter the run."
       }
     ]
   },
@@ -903,9 +1103,13 @@
     "title": "Offshore Executive Inbox Management Support",
     "group": "executive",
     "existing": false,
-    "example": "A routine supplier thread becomes a request for a financial commitment. The assistant stops the standard reply and elevates it to the executive.",
+    "example": "A routine supplier thread becomes a request for a financial commitment. The assistant stops the standard reply and elevates it to the executive. For the supplier thread, summarize the request, include earlier commitments and the relevant dates, and prepare a draft acknowledgment if permitted. Escalate the financial decision with the source thread and leave the commitment pending until the executive reviews it.",
     "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Escalate commitments with the thread attached",
+        "description": "Agree on inbox labels, approved reply topics, response timing, and which threads need personal approval. Define the categories the assistant can close, draft, or route."
+      },
       {
         "title": "Email Triage Rules and Escalation Criteria",
         "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
@@ -932,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "Can the assistant send routine replies?",
+        "answer": "Agree on approved templates and topics during onboarding. New obligations, sensitive information, or exceptions go to the designated inbox owner for review."
       }
     ]
   },
@@ -939,9 +1147,13 @@
     "title": "Outsourced Accounts Payable Processing for Growing Businesses",
     "group": "finance",
     "existing": false,
-    "example": "A duplicate reference arrives from different billing addresses. The desk records both source invoices and requests a vendor master check.",
+    "example": "A duplicate reference arrives from different billing addresses. The desk records both source invoices and requests a vendor master check. For the matching reference from two addresses, compare supplier ID, invoice total, order, and receipt. Save both source copies, hold the item, and route it to the vendor or invoice reviewer. Record the disposition before the invoice rejoins the processing queue.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Make a duplicate-invoice review easy to audit",
+        "description": "Share the authorized invoice inbox, vendor file, matching rules, and invoice approval matrix. Set up a queue status for suspected duplicates, changed vendor details, and missing purchase or receipt evidence."
+      },
       {
         "title": "Invoice Intake, Coding and Approval Routing",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -968,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What is useful in the weekly handoff?",
+        "answer": "Include the pending invoice list, duplicate and matching exceptions, a dated approval owner for each blocked item, and links to the supporting records."
       }
     ]
   },
@@ -975,9 +1191,13 @@
     "title": "Outsourced Back Office Task Inventory and SLA Schedule",
     "group": "delivery",
     "existing": false,
-    "example": "Two teams assume the other owns a recurring report. The launch plan identifies the true source owner and assigns coverage before setting turnaround targets.",
+    "example": "Two teams assume the other owns a recurring report. The launch plan identifies the true source owner and assigns coverage before setting turnaround targets. For the disputed report, locate the source owner and specify the file, data cutoff, quality checks, and alternate coverage. Run it through one cycle, then use the observed handoffs to agree on response and completion expectations.",
     "intro": "This workflow starts with the queue owner, current record and expected handoff channel. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Test an SLA against a recurring work sample",
+        "description": "Bring a list of recurring tasks, the forms or systems used, intake hours, dependencies, and the receiving teams. Agree who starts the clock and which events legitimately pause it."
+      },
       {
         "title": "Back-office task inventory by function",
         "description": "Confirm the queue owner, current record and expected handoff channel before starting. Record gaps in the worklist with a named reviewer."
@@ -1004,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the queue owner, current record and expected handoff channel. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should the task inventory show?",
+        "answer": "For every task, record the trigger, required inputs, output, turnaround expectation, exception owner, and primary and backup coverage."
       }
     ]
   },
@@ -1011,9 +1235,13 @@
     "title": "Offshore Legal Deadline Tracking and Court Filing Support",
     "group": "legal",
     "existing": false,
-    "example": "A court receipt does not match the docket identifier. The assistant preserves both records and asks counsel to confirm the deadline and filing status.",
+    "example": "A court receipt does not match the docket identifier. The assistant preserves both records and asks counsel to confirm the deadline and filing status. For the mismatched receipt, record both identifiers, timestamps, and source documents. Keep the calendar entry in review, attach the mismatch to the filing checklist, and send it to supervising counsel to confirm the filing status and follow-up.",
     "intro": "This workflow starts with the approved matter source, access controls and named supervising attorney. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Reconcile the docket record and receipt",
+        "description": "Use the matter calendar and counsel-approved source list. Ask counsel which notices count as filing evidence, who confirms dates, and how unresolved docket entries should be marked."
+      },
       {
         "title": "Deadline Calendaring Process",
         "description": "Confirm the approved matter source, access controls and named supervising attorney before starting. Record gaps in the worklist with a named reviewer."
@@ -1040,6 +1268,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved matter source, access controls and named supervising attorney. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "Which deadlines can the assistant mark confirmed?",
+        "answer": "Use the firm's approval procedure and label dates taken from notices, dates awaiting attorney review, and dates counsel has confirmed as separate statuses."
       }
     ]
   },
@@ -1047,9 +1279,13 @@
     "title": "Mortgage and Loan Processing Administration",
     "group": "finance",
     "existing": false,
-    "example": "A transfer packet contains a statement from the previous servicing period. The desk marks it superseded and asks the authorized servicer for the current evidence.",
+    "example": "A transfer packet contains a statement from the previous servicing period. The desk marks it superseded and asks the authorized servicer for the current evidence. For the outdated statement, record the period it covers and retain it in the file history. Request the current document through the authorized owner and track the gap in the transfer register. Verify the current statement against the packet index when it arrives.",
     "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Build a transfer packet with a clear evidence date",
+        "description": "Confirm the servicing transfer checklist, file index, effective date, and secure workspace. Identify the authorized servicer who can decide how to handle missing or conflicting documents."
+      },
       {
         "title": "Document Intake, Data Entry and File Preparation",
         "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
@@ -1076,6 +1312,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What does the receiving team need for review?",
+        "answer": "A file index, source dates, a list of missing or superseded documents, and the contact who owns each open item. Servicing decisions stay with the authorized team."
       }
     ]
   },
@@ -1083,9 +1323,13 @@
     "title": "Virtual Assistants for Founders and Healthcare Administrators",
     "group": "executive",
     "existing": false,
-    "example": "A practice administrator wants scheduling support and a founder needs inbox coverage. Each scope gets its own authorized records, review owner and escalation path.",
+    "example": "A practice administrator wants scheduling support and a founder needs inbox coverage. Each scope gets its own authorized records, review owner and escalation path. For the practice, agree on what the assistant may schedule and which requests require staff review. For the founder, define inbox categories and topics that require approval. Document each service's handoff fields and review the first sample with its designated owner.",
     "intro": "This workflow starts with the approved request, executive preferences and named decision owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Start with two distinct workstreams",
+        "description": "Choose a small set of recurring tasks, identify the tools and permission levels for each, and name a reviewer. Keep the founder's office workflow and the practice's scheduling workflow in their own approved workspaces."
+      },
       {
         "title": "Common Founder and Admin Tasks",
         "description": "Confirm the approved request, executive preferences and named decision owner before starting. Record gaps in the worklist with a named reviewer."
@@ -1112,6 +1356,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved request, executive preferences and named decision owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do we decide what to delegate first?",
+        "answer": "Pick a task with a clear start, a known source, and an output the owner can check. Set aside requests that need separate handling until the relevant review path is in place."
       }
     ]
   },
@@ -1119,9 +1367,13 @@
     "title": "Outsourced Content Moderation Team",
     "group": "service",
     "existing": false,
-    "example": "A flagged post sits at the boundary between customer feedback and abuse. The reviewer records the source and sends it to the policy owner for a decision.",
+    "example": "A flagged post sits at the boundary between customer feedback and abuse. The reviewer records the source and sends it to the policy owner for a decision. For the borderline post, preserve the report and relevant context in the review queue. Record the two possible policy interpretations and route the decision to the designated reviewer. Capture the rationale for future calibration without exposing restricted evidence.",
     "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Record the reason for a borderline review",
+        "description": "Pull together the current moderation policy, channel rules, examples, and escalation contacts. Confirm who may resolve ambiguous cases or review an appeal."
+      },
       {
         "title": "Moderation Policy and Decision Framework",
         "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
@@ -1148,6 +1400,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What belongs in a moderator handoff?",
+        "answer": "Record the report ID, policy version, action or hold status, and who owns escalation or appeal. Keep identifying information inside the approved moderation workspace."
       }
     ]
   }
