@@ -52,6 +52,7 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
       <section id="mapped-example" className="sp-band sp-example" aria-labelledby="mapped-example-title">
         <h2 id="mapped-example-title">A worked example</h2>
         <p>{service.example}</p>
+        {service.additionalExample && <p>{service.additionalExample}</p>}
       </section>
       <section id="mapped-handoff" className="sp-band" aria-labelledby="mapped-handoff-title">
         <h2 id="mapped-handoff-title">What comes back to your team</h2>

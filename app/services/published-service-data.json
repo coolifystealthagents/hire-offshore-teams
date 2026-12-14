@@ -417,6 +417,18 @@
       {
         "title": "Sample Job Description",
         "description": "Prepare the completed handoff and any unresolved items together. A quote register with scope, source pricing, version and approval status."
+      },
+      {
+        "title": "Establish a quote baseline",
+        "description": "Start with the current opportunity, buyer request, and last approved quote. Record the revision number, price-list effective date, quote expiry, currency, and seller responsible for approval. If a buyer forwards an older attachment, keep it on the opportunity and identify it as superseded so the account owner can compare it to the active version."
+      },
+      {
+        "title": "Separate verified line items from open commercial decisions",
+        "description": "Lay out quantities, units, and line descriptions before extending totals. Mark items with approved rates separately from requested work that has no price or scope approval. Leave any open line visible in the internal draft and route questions about discounts, deposits, or payment terms to the seller with authority to resolve them."
+      },
+      {
+        "title": "Check the version that will leave the sales desk",
+        "description": "Compare the approved PDF against the saved draft and the opportunity. Record the recipient, approval timestamp, and final version in the quote register. If the buyer later requests a change, open a new revision and add a short change note so the sender can explain exactly what changed."
       }
     ],
     "deliverable": "A quote register with scope, source pricing, version and approval status.",
@@ -436,8 +448,17 @@
       {
         "question": "What happens when the product or price is missing from the book?",
         "answer": "Record the requested scope and leave the amount open for the pricing owner. The draft can move to internal review with the unresolved line clearly marked."
+      },
+      {
+        "question": "What should we include in a quote revision request?",
+        "answer": "Send the opportunity ID, the quote version the buyer has seen, the requested change, and any deadline the seller accepted. Include the source of approved pricing or leave the affected line in review until the authorized seller confirms it."
+      },
+      {
+        "question": "How do we handle a quote that has already expired?",
+        "answer": "Keep the expired copy in the record, identify which pricing or timing fields need review, and prepare a new revision only after the commercial owner confirms the current terms."
       }
-    ]
+    ],
+    "additionalExample": "Suppose a distributor requests pricing for a second delivery location without changing the original order. The desk keeps the original delivery line in place, adds the new location as a pending line, and gives the seller the address, requested date, and existing pricing source. After the seller approves the added charge and confirms shipment timing, the desk updates the totals and stages the approved PDF for dispatch."
   },
   "offshore-support-quality-assurance": {
     "title": "Offshore Support QA, Coaching and Reporting",
