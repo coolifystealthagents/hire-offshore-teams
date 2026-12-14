@@ -1,0 +1,16 @@
+{
+  "back-office-team": {
+    "heading": "Reconcile a shared back-office queue",
+    "setup": "Start with the work intake log, the records policy, and the accepted output for each task type. Group requests by process and confirm ownership where finance and operations share a source system.",
+    "review": "The review packet contains a reconciled queue register with work links, exceptions, and dated next actions. Open a finished record and a blocked record to check that both can be traced to a source and a receiving owner.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a missing approval or incompatible instruction, keep the item open. Send the original records and the decision needed to the workflow owner for the affected queue, then record the resolution in the handoff."
+  },
+  "operations-team": {
+    "heading": "Test the handoff between operating teams",
+    "setup": "Start with the process map, team roster, cutoffs, and a week of work intake. Trace a late request from its original queue to the next operating team and record where responsibility changes.",
+    "review": "The review packet contains an operating handoff with shift coverage, remaining dependencies, and accepted work. The incoming team can continue a live item using the register and its linked documents without recreating the outgoing team's checks.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a task stranded between time zones or competing priorities, keep the item open. Send the original records and the decision needed to the process lead responsible for the receiving team, then record the resolution in the handoff."
+  }
+}
