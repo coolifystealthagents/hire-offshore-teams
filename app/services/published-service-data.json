@@ -250,7 +250,9 @@
         "answer": "Include the dated intake, approved source records, an exception list, the preview comparison, and the person who can authorize release. Record late changes against the specific client and run."
       }
     ],
-    "additionalExample": "Two clients submit time exports with similar filenames during the same review window. The assistant checks the client identifier and period against the approved register, sets aside the file that cannot be verified, and requests clarification from its designated owner. The other client’s review packet proceeds on its own approved timeline. The held file joins its correct packet after the reviewer confirms the source."
+    "additionalExample": "Two clients submit time exports with similar filenames during the same review window. The assistant checks the client identifier and period against the approved register, sets aside the file that cannot be verified, and requests clarification from its designated owner. The other client’s review packet proceeds on its own approved timeline. The held file joins its correct packet after the reviewer confirms the source.",
+    "reviewExample": "A client sends an approved hours adjustment after the reviewer has signed off on a preview. The team identifies the affected pay group, attaches the adjustment to the correct client record, and produces a comparison showing the changed earning line and resulting totals. The previous approval remains visible. The firm reviewer decides whether the new comparison can enter the current cycle and records the decision before the packet moves forward.",
+    "acceptanceChecklist": "A reviewable packet connects each changed amount to an approved source. Check that the client entity, period, and pay group agree across the register and preview. Confirm the exception list shows what was held, who resolved it, and which preview version the firm ultimately reviewed. Keep separate client records so a reviewer can reproduce one run without opening another client's file."
   },
   "24-7-customer-support-coverage": {
     "title": "24/7 Offshore Customer Support Coverage",
@@ -306,7 +308,9 @@
         "question": "What should the day team receive from an overnight shift?",
         "answer": "Give it the affected channels, open case references, current severity, commitments made to customers, last update, and next action owner. Include the next checkpoint for incidents that remain open."
       }
-    ]
+    ],
+    "reviewExample": "Just before the overnight handoff, three customers report the same checkout error but give different account details. The outgoing agent links the reports to one incident without merging their individual histories. The handoff records the latest approved update, the time the next update is due, and the person checking for a fix. The incoming lead acknowledges the incident and assigns follow-up for the affected customers.",
+    "acceptanceChecklist": "Review the coverage schedule against actual channels and hours, including weekends and holidays in the agreed time zones. The handoff should distinguish cases resolved overnight, cases waiting on a customer, and cases with an active internal escalation. Sample one ongoing incident and confirm the next owner can find the prior reply and the next checkpoint without searching another shift's messages."
   },
   "philippines-customer-support-outsourcing": {
     "title": "Philippines Contact Center Team Building",
@@ -362,7 +366,9 @@
         "question": "What context helps a Philippine support team cover a new market?",
         "answer": "Provide the customer time zones, approved pronunciation or product terminology, local service hours, and rules for regional offers. Confirm which queues require additional language or subject-matter coverage."
       }
-    ]
+    ],
+    "reviewExample": "During a chat pilot, two agents apply the refund policy correctly but give customers different expectations about timing. The supervisor pulls redacted transcripts, checks the approved policy, and sends the confusing wording to the policy owner. The team practices the approved revision on both routine and escalated cases. The next review checks whether the agents are giving consistent timing explanations while still confirming the correct refund eligibility path.",
+    "acceptanceChecklist": "Before expanding a pilot, review the roster by channel and shift, the current version of each call guide, and the queue-specific exceptions still open. The sample should show whether agents used the right verification steps, made authorized commitments, and handed over cases requiring internal decisions. Mark training follow-up separately from changes the client must make to policy or systems."
   },
   "offshore-hr-admin-support": {
     "title": "Ongoing Performance Monitoring and HR Admin",
@@ -418,7 +424,9 @@
         "question": "What is useful in an HR administration handoff?",
         "answer": "Give the authorized HR reviewer a dated status list, outstanding forms, assigned managers, and exceptions requiring a decision. Use access-controlled links for any supporting employee records."
       }
-    ]
+    ],
+    "reviewExample": "A manager changes teams halfway through the performance review cycle and several records still show that manager as the reviewer. The assistant lists the affected record IDs, upcoming deadlines, and the current reporting information inside the approved HR system. The HR lead approves the correct assignments. Reminders go to the authorized reviewers after the roster is updated, and the status report records the change without circulating review content.",
+    "acceptanceChecklist": "Use the administrative tracker to verify review stage, due date, assigned approver, and last action for each open item. A status report for wider circulation should exclude ratings and employee comments. Keep the underlying performance records restricted and mark incomplete items with a forward action, such as confirming the reviewer or arranging the next check-in."
   },
   "calendar-management-virtual-assistant": {
     "title": "Calendar Management and Scheduling Support Across Time Zones",
@@ -474,7 +482,9 @@
         "question": "How should tentative calendar holds be managed?",
         "answer": "Agree who can place or release a hold and give each hold a review time. Use a recognizable title so the assistant can identify provisional slots and avoid treating them as confirmed meetings."
       }
-    ]
+    ],
+    "reviewExample": "A recurring client call is moved for a single week because the main attendee is traveling. The assistant compares the proposed slot against the travel buffer and each attendee's local date, then updates only the affected instance. The revised invitation includes the approved meeting link, and the existing series stays in place. The calendar owner gets a brief note identifying which attendee has yet to accept.",
+    "acceptanceChecklist": "Review a sample of the handoff against the actual invitations. Look for correct local dates and start times, the agreed preparation or travel buffer, the intended guests and conferencing details, and a clear owner for any tentative hold. A changed meeting should have enough history to tell whether it applied to one occurrence or an entire series."
   },
   "sales-quoting-outsourcing": {
     "title": "Outsourced Sales Quoting and Admin Support",
@@ -551,7 +561,9 @@
         "answer": "Follow the approval matrix for discounts, exceptions to standard terms, changed delivery commitments, and out-of-date pricing. Attach the relevant source and note the approver's decision in the quote log."
       }
     ],
-    "additionalExample": "Suppose a distributor requests pricing for a second delivery location without changing the original order. The desk keeps the original delivery line in place, adds the new location as a pending line, and gives the seller the address, requested date, and existing pricing source. After the seller approves the added charge and confirms shipment timing, the desk updates the totals and stages the approved PDF for dispatch."
+    "additionalExample": "Suppose a distributor requests pricing for a second delivery location without changing the original order. The desk keeps the original delivery line in place, adds the new location as a pending line, and gives the seller the address, requested date, and existing pricing source. After the seller approves the added charge and confirms shipment timing, the desk updates the totals and stages the approved PDF for dispatch.",
+    "reviewExample": "A buyer asks for the same item at a lower quantity and requests that the previous total stay valid through the end of the month. The team checks the approved pricing source for quantity tiers, prepares a revised version, and flags the requested validity change for the sales owner. The comparison shows which lines affected the total. The earlier quote stays in the register as a prior version rather than being silently replaced.",
+    "acceptanceChecklist": "A quote package should tie each material line back to a current price source, identify changes from the prior version, and show which exception approvals were received. Review currency, taxes or delivery lines as directed by the seller's process, and the date through which the offer is valid. The handoff should identify who can release the final document."
   },
   "offshore-support-quality-assurance": {
     "title": "Offshore Support QA, Coaching and Reporting",
@@ -607,7 +619,9 @@
         "question": "How do we handle a scorecard rule that no longer matches the workflow?",
         "answer": "Flag it for the scorecard owner with a redacted example and the current procedure. Record the approved effective date for any change so reviews across different versions can be interpreted correctly."
       }
-    ]
+    ],
+    "reviewExample": "A set of low scores turns out to cluster around one contact reason introduced after a policy change. The reviewer checks the interaction dates against the effective policy and separates contacts scored under different versions. The QA owner confirms which examples require rescoring and which point to an actual coaching issue. The follow-up includes a practice case and a sample review from the same contact reason.",
+    "acceptanceChecklist": "A scorecard handoff should identify the interaction sample, applicable scorecard version, reason each item was flagged, and the coaching action. For disputed scores, show the reviewer decision and any rule clarification. Use a later sample tied to the same behavior so the coach can see how feedback was applied rather than relying on a single aggregate score."
   },
   "white-label-payroll-services-for-accountants": {
     "title": "Customized Payroll Services Matched to Client Compliance Needs",
@@ -663,7 +677,9 @@
         "question": "Can payroll preparation fit different white-label arrangements?",
         "answer": "Set the client contact rules, templates, and review gates separately for each arrangement. Some firms retain all client contact and others authorize limited administrative replies using reviewed wording."
       }
-    ]
+    ],
+    "reviewExample": "A client asks the support team whether an unexpected deduction will be corrected in the current period. The approved communication rules require the accounting firm to respond. The assistant logs the question, gathers the supporting record through the restricted channel, and prepares an internal summary with the relevant payroll period. The firm decides what to communicate and records the approved disposition for that client's files.",
+    "acceptanceChecklist": "Review the client checklist against the firm's communication policy and the approved run documentation. The exception log should clearly identify the source, affected period, status, and authorized decision owner. Check that any draft message follows the firm's approved wording and that client data is shared only through the channel documented for that arrangement."
   },
   "offshore-discovery-document-management-paralegal": {
     "title": "Mid-Level Offshore Paralegal for Discovery and Client Coordination",
@@ -719,7 +735,9 @@
         "question": "Which details belong in a discovery index handoff?",
         "answer": "Include the batch IDs, provenance, document counts, outstanding quality checks, and the items flagged for attorney review. Follow the matter's access and confidentiality rules when sharing supporting records."
       }
-    ]
+    ],
+    "reviewExample": "A second production batch includes an attachment that appears to match a record already indexed, but the export identifies a different parent email. The support team records the two source relationships, preserves both index entries under the review protocol, and sends counsel the specific question. After counsel confirms the treatment, the team updates the index and retains the earlier values in its change history.",
+    "acceptanceChecklist": "Check that batch counts, source references, and parent-child relationships reconcile to the index. An attorney review queue should identify which item needs judgment, where to find it, and what remains uncertain. Use versioned notes and restricted matter references so counsel can check the record and the basis for a change without creating another uncontrolled copy."
   },
   "social-media-management-virtual-assistant": {
     "title": "Social Media Management Virtual Assistant Team",
@@ -775,7 +793,9 @@
         "question": "How should a last-minute promotion change be handled?",
         "answer": "Identify the affected posts and scheduled channels, hold unapproved replacements, and send the campaign owner a list of changes to confirm. Update the published-calendar record after approval."
       }
-    ]
+    ],
+    "reviewExample": "The marketing owner updates a webinar registration page after posts are approved across several channels. The assistant finds the scheduled posts carrying the previous destination, pauses the affected items within the approved workflow, and marks each for the owner to review. Once the update is approved, the assistant checks the new link from the scheduled preview and records which channels have been corrected.",
+    "acceptanceChecklist": "The publishing handoff should show approved assets, active destinations, scheduled times, and the decision owner for items awaiting review. Sample one post on each active channel to make sure the intended asset and caption are paired. Review the comment queue for any public exchange that still needs a brand or customer-support decision."
   },
   "offshore-email-marketing-specialist": {
     "title": "Hire Offshore Email Marketing Experts",
@@ -831,7 +851,9 @@
         "question": "What belongs in the send approval record?",
         "answer": "Keep the approved subject and sender, audience and suppression rules, proof, primary destinations, scheduled time, and final approver. Record any change that requires a new review."
       }
-    ]
+    ],
+    "reviewExample": "An approved audience was built before a new exclusion list was imported. The specialist checks which list version the scheduled campaign uses, compares counts under the approved rules, and shares a summary of the differences with the campaign owner. The owner approves the revised audience before scheduling resumes. The proof and audience record are saved under the same campaign version.",
+    "acceptanceChecklist": "Review one campaign record from scope through scheduling. It should identify the approved sender, subject, audience, exclusion source, primary links, and owner sign-off. Capture the expected send time and any corrected preview issues. The report afterward should identify which delivery or reply issues need follow-up and where the supporting records are held."
   },
   "offshore-graphic-designers": {
     "title": "Offshore Graphic Design Team",
@@ -887,7 +909,9 @@
         "question": "How can a team keep revisions from conflicting?",
         "answer": "Use one reviewer to consolidate comments against a named version. Separate approved corrections from requests that change scope, and retain the final sign-off with the source files and export package."
       }
-    ]
+    ],
+    "reviewExample": "A square campaign graphic is approved, and the team requests a tall version for a placement with interface overlays. The designer uses the approved master, moves the key message within the usable area, and checks that the crop still presents the intended subject. A review proof shows how the tall adaptation differs from the original. After sign-off, both exports are labeled with the correct placement and master version.",
+    "acceptanceChecklist": "Check the export manifest against the approved brief. For each placement, verify the dimensions, file format, master version, and approved copy. Include working files and note any asset or font conditions the next editor needs to know. The reviewer should be able to identify the current package and distinguish it from a superseded proof."
   },
   "logistics-bpo-services": {
     "title": "Logistics Back Office BPO Support via Offshore Team",
@@ -964,7 +988,9 @@
         "answer": "Record the shipment and carrier references, missing evidence, time of the last request, and next review date. Link the approved response channel and note who owns escalation if the requested evidence remains outstanding."
       }
     ],
-    "additionalExample": "Suppose a carrier submits an accessorial charge for a stop that the dispatch record shows as rescheduled. The team links the freight bill to the stop, retrieves the appointment change and available arrival evidence, and logs the conflicting dates. The billing owner determines whether the charge is valid. The next handoff includes the source records, the assigned reviewer, and any approval still needed."
+    "additionalExample": "Suppose a carrier submits an accessorial charge for a stop that the dispatch record shows as rescheduled. The team links the freight bill to the stop, retrieves the appointment change and available arrival evidence, and logs the conflicting dates. The billing owner determines whether the charge is valid. The next handoff includes the source records, the assigned reviewer, and any approval still needed.",
+    "reviewExample": "A carrier portal lists a shipment as delivered, but the receiving team reports that one pallet arrived the following morning. The desk matches the references to the dispatch and receiving records and records the two events separately. The dispatch owner reviews the conflicting milestone and determines what can be marked complete. The handoff retains the evidence and notes what still needs confirmation from the carrier.",
+    "acceptanceChecklist": "The tracker should show each shipment's current milestone, time and source of verification, open discrepancy, and reviewer. Check that a receiving or billing owner can trace the listed status to the underlying document. Keep pending carrier requests separate from approved exceptions so a later shift can see which activity it must continue."
   },
   "crm-data-management-outsourcing": {
     "title": "Offshore CRM Cleanup and Database Management",
@@ -1020,7 +1046,9 @@
         "question": "What is safe to include in a first CRM cleanup batch?",
         "answer": "Start with one field, object type, or well-defined duplicate pattern. Agree the source of truth, permission to edit, exception handling, and the person who accepts the sample before widening the batch."
       }
-    ]
+    ],
+    "reviewExample": "Two contact records share a phone number but belong to different locations within the same company. The analyst compares account relationships and recent activity, marks both as candidates for review, and documents why the phone number alone does not resolve the match. The CRM owner decides whether the records need a field correction or a relationship change. The update uses the approved record IDs.",
+    "acceptanceChecklist": "A change file should list the record and field, original and proposed values, evidence reference, approval state, and any warning that affects reporting or integrations. Sample the records after the approved change and document skipped updates. Keep a link to the input file and the prior values so a reviewer can trace a discrepancy."
   },
   "outsourced-lead-follow-up": {
     "title": "Offshore Lead Follow-Up Support",
@@ -1076,7 +1104,9 @@
         "question": "What happens to scheduled follow-ups when a lead replies?",
         "answer": "Pause or update the scheduled touches according to the team's rules and log the reply. The assigned owner can then approve a tailored next step or close the lead's follow-up record."
       }
-    ]
+    ],
+    "reviewExample": "A lead replies that their launch date moved and asks the sales team to reconnect in six weeks. The assistant pauses the routine follow-up, logs the requested window and the reason in the approved CRM, and assigns the next touch to the account owner. The handoff keeps the lead’s earlier product question visible. On the review date, the owner has the context needed to continue the conversation.",
+    "acceptanceChecklist": "A follow-up register should show which leads are due, which replied, which requested a pause, and which need a sales decision. Sample a recently changed lead to verify its next action reflects the latest published record and the agreed channel. Reconcile the CRM notes with the scheduled cadence so an outdated message is not sent by mistake."
   },
   "outsourced-lead-generation-services": {
     "title": "Offshore Sales Support Team: Outsourced Lead Generation",
@@ -1132,7 +1162,9 @@
         "question": "What makes a sourcing handoff actionable for sales?",
         "answer": "Include the accepted account and contact identifiers, evidence of fit, duplicate and exclusion checks, and the person responsible for routing. Agree the next action before sourcing starts so research reaches the right owner."
       }
-    ]
+    ],
+    "reviewExample": "A company meets the industry and location criteria, but the research shows its buying decisions are shared with its parent organization. The team records the parent relationship, the source and research date, and the uncertainty about the relevant buyer. The sales owner decides whether to route it as a subsidiary account or exclude it from the pilot. The disposition becomes guidance for future research.",
+    "acceptanceChecklist": "Review a delivered batch for evidence of fit, duplicate handling, exclusion checks, and the designated route for accepted accounts. Where contact responsibility or company ownership is uncertain, keep the uncertainty visible with the source so a reviewer can resolve it. Use returned records to refine criteria before ordering the next research batch."
   },
   "offshore-customer-success-team": {
     "title": "Offshore Customer Success Team for SaaS and Service Businesses",
@@ -1209,7 +1241,9 @@
         "answer": "Include the agreed milestone, affected users, steps already tried, customer impact, and next update time. Ask the support owner to acknowledge the ticket and record who will follow up with the customer."
       }
     ],
-    "additionalExample": "A customer completes training but the intended team cannot start using the product because its access owner is unavailable. The assistant records training as complete, leaves the adoption milestone open, and links the access request. The account owner receives an update with the decision needed and a suggested check-in date. Once access is confirmed, the team can check the agreed first-use evidence before closing the milestone."
+    "additionalExample": "A customer completes training but the intended team cannot start using the product because its access owner is unavailable. The assistant records training as complete, leaves the adoption milestone open, and links the access request. The account owner receives an update with the decision needed and a suggested check-in date. Once access is confirmed, the team can check the agreed first-use evidence before closing the milestone.",
+    "reviewExample": "A customer expected to complete migration before training, but a vendor dependency puts the migration date at risk. The assistant updates the milestone record and identifies which training can still go ahead. The success owner receives the blocker, customer commitment, and proposed checkpoint. The next customer update uses the owner's decision and distinguishes confirmed changes from tentative dates.",
+    "acceptanceChecklist": "A customer health handoff should show the intended outcome, milestone status, open dependency, supporting evidence, and who owns the next action. Review an at-risk account and confirm the expected customer communication is recorded. Make sure a documented owner can explain any change in risk from the latest milestone or support evidence."
   },
   "offshore-technical-support-team": {
     "title": "Offshore Technical Support Specialists for Tier 1 and Tier 2 Support",
@@ -1265,7 +1299,9 @@
         "question": "What should a Tier 2 escalation contain?",
         "answer": "Include impact, severity, the reported behavior, environment, completed troubleshooting, and relevant redacted logs or screenshots. Keep credentials and sensitive customer data out of the escalation notes."
       }
-    ]
+    ],
+    "reviewExample": "A customer reports that an export stalls only on larger files. The first-tier team records the export type and approximate size, verifies the approved troubleshooting steps, and gathers a redacted error message. The higher tier receives the observed threshold, timestamps, impact, and checks already completed. One person owns the technical follow-up and another handles the agreed customer update.",
+    "acceptanceChecklist": "Review the playbook against a sampled escalation. Check that severity, environment, attempted checks, and affected users are recorded with the accepted supporting evidence. A ticket handoff should name the investigation owner and next customer update. For a closed ticket, confirm the resolution or approved workaround and the evidence used to verify it."
   },
   "invoicing-and-billing-outsourcing": {
     "title": "Invoicing & Billing Automation and Processing",
@@ -1321,7 +1357,9 @@
         "question": "How should a customer dispute be recorded?",
         "answer": "Link the invoice, customer message, disputed line, and supporting source documents. Record the next owner and status, while the authorized billing reviewer decides whether to issue any adjustment."
       }
-    ]
+    ],
+    "reviewExample": "A customer adds a purchase order reference after a draft invoice has been prepared, and the date on the new request differs from the original billing schedule. The team retains the previous draft, attaches the new request, and marks the date difference for the billing owner. After approval, the team prepares the revised draft and updates the batch record so the invoice can be traced to its approved trigger.",
+    "acceptanceChecklist": "The batch log should reconcile the draft count and totals to the accepted billing events. Check that held items have a reason, source reference, and named reviewer, and that changes to issued invoice information are routed under the approved policy. The next reviewer should be able to distinguish prepared drafts, approved drafts, and invoices already issued."
   },
   "hr-and-recruitment-support-outsourcing": {
     "title": "HR & Recruitment Support",
@@ -1377,7 +1415,9 @@
         "question": "What stays with the hiring or HR lead?",
         "answer": "The hiring owner controls candidate decisions and offer terms. The support team coordinates approved steps, organizes the records, and escalates missing decisions or onboarding dependencies to the designated lead."
       }
-    ]
+    ],
+    "reviewExample": "An approved new hire moves their first day, but equipment pickup and orientation are still scheduled on the old date. The assistant verifies the new date with the HR owner, identifies the tasks affected, and sends the authorized update to the onboarding owners. The dependency log records each acknowledgment. The recruiter can then see which arrangements are confirmed and which still need a decision.",
+    "acceptanceChecklist": "Review the handoff for confirmed stage or start date, scheduling owner, open dependency, and next checkpoint. Verify that calendar invitations and onboarding messages reflect the approved record before they go out. For a delayed item, the tracker should make clear which decision belongs to the recruiter, HR lead, or onboarding owner."
   },
   "offshore-payroll-processing-services": {
     "title": "Managed Offshore Payroll Processing Desk",
@@ -1433,7 +1473,9 @@
         "question": "What happens when payroll inputs arrive after cutoff?",
         "answer": "Log the affected period and records and notify the authorized payroll owner. That owner decides whether the item can be included under the current approval process or should be handled in a later run."
       }
-    ]
+    ],
+    "reviewExample": "A time export includes an overnight shift split between two pay periods. The preparation team checks the source entries against the approved timekeeping instructions and flags the split as an exception for the payroll owner. The preview remains tied to the original export and the approved adjustment. After release, the team records the disposition in the reconciliation so the next cycle can apply the reviewed procedure.",
+    "acceptanceChecklist": "Check that the preparation pack ties changes to approved time, compensation, or adjustment sources and identifies unresolved exceptions before release. The post-run reconciliation should record the approved preview version, the issued run reference, and any differences still open. Each follow-up should have a next owner and the period it affects."
   },
   "inbox-management-virtual-assistant": {
     "title": "Offshore Executive Inbox Management Support",
@@ -1510,7 +1552,9 @@
         "answer": "Follow the documented ownership rule and link the relevant thread in the approved queue. If ownership is unclear or someone has already replied, flag it to the executive's delegate before drafting another response."
       }
     ],
-    "additionalExample": "Suppose a conference organizer asks to confirm the executive as a speaker while a colleague requests the same travel dates. The assistant links the two threads in the digest, identifies the organizer’s response deadline, and prepares a neutral acknowledgment if authorized. The executive receives options with the calendar conflict visible and chooses what to confirm. The assistant then updates the reply draft, calendar hold, and outstanding follow-up together."
+    "additionalExample": "Suppose a conference organizer asks to confirm the executive as a speaker while a colleague requests the same travel dates. The assistant links the two threads in the digest, identifies the organizer’s response deadline, and prepares a neutral acknowledgment if authorized. The executive receives options with the calendar conflict visible and chooses what to confirm. The assistant then updates the reply draft, calendar hold, and outstanding follow-up together.",
+    "reviewExample": "A routine vendor update contains a new requested signature deadline buried in an attachment. The assistant checks whether the request falls under the executive's approval rules, logs the deadline, and drafts an acknowledgment for review. The digest includes the source attachment reference and the decision date. The executive can resolve the request from the digest while the assistant keeps the outstanding commitment visible until the decision is recorded.",
+    "acceptanceChecklist": "Sample the digest against its source threads. Check whether each item gives the requester, decision needed, due date, next owner, and any reply already prepared. Confirm that carried-over items retain their original deadlines. Keep restricted or sensitive matters in the approved channel rather than reproducing them in a broadly visible summary."
   },
   "outsourced-accounts-payable-services": {
     "title": "Outsourced Accounts Payable Processing for Growing Businesses",
@@ -1587,7 +1631,9 @@
         "answer": "Provide the applicable contract or schedule, invoice period, prior comparable charge where available, and the reason for any variance. Use the approval matrix to route changes to the appropriate reviewer."
       }
     ],
-    "additionalExample": "Suppose an invoice arrives for a purchase that was received in two deliveries. The system shows only the first receipt as complete. The team records the invoice and available receipt references, asks the receiving owner for the second record, and leaves the item in the matching exception queue. Once the receiving record is verified, the invoice proceeds through the established approval route."
+    "additionalExample": "Suppose an invoice arrives for a purchase that was received in two deliveries. The system shows only the first receipt as complete. The team records the invoice and available receipt references, asks the receiving owner for the second record, and leaves the item in the matching exception queue. Once the receiving record is verified, the invoice proceeds through the established approval route.",
+    "reviewExample": "A recurring supplier submits an invoice with a new freight fee that does not appear on the purchase order. The team checks the invoice against the approved purchasing record and the receiving evidence, notes the variance, and routes it to the authorized reviewer. The records remain linked to the approval queue. The reviewer decides whether to approve the fee or ask the supplier for a corrected invoice.",
+    "acceptanceChecklist": "A reviewable invoice queue ties the invoice to the supplier and evidence of purchase or receipt. It flags duplicate references, unresolved amounts, and unverified changes to the vendor record. Review an exception to confirm the hold reason and approver are visible, along with the approved evidence required for the invoice to resume processing."
   },
   "outsourced-back-office-services": {
     "title": "Outsourced Back Office Task Inventory and SLA Schedule",
@@ -1643,7 +1689,9 @@
         "question": "What details are useful when defining a first service target?",
         "answer": "Bring recent intake volume, types of work accepted, common exceptions, and the point at which the receiving team considers an item complete. Record dependencies and test the target against a representative sample."
       }
-    ]
+    ],
+    "reviewExample": "During a pilot, a weekly request batch regularly arrives with attachments missing from one intake channel. The team distinguishes complete requests from items waiting on attachments and shows the process owner how the dependency affects turnaround. The owner confirms who should request missing information. The revised tracker records dependency time separately so the team can review realistic queue targets.",
+    "acceptanceChecklist": "Review the backlog by request type, age, priority, and blocking dependency. For one completed item, confirm the work has the expected output and receiving owner. For one held item, confirm the reason, next action, and review date. Use both examples to test whether the documented service target reflects work the team can control."
   },
   "legal-deadline-tracking-and-filings": {
     "title": "Offshore Legal Deadline Tracking and Court Filing Support",
@@ -1699,7 +1747,9 @@
         "question": "When should a potential deadline be escalated?",
         "answer": "Follow the firm's escalation protocol when sources conflict, required information is missing, or acknowledgment is overdue. Supply the specific record and the point requiring attorney review."
       }
-    ]
+    ],
+    "reviewExample": "A filing receipt arrives with a title that differs from the approved filing instruction. The assistant links the submitted document, receipt, and matter reference and highlights the discrepancy to the designated attorney. The tracker distinguishes the submission entry from the status awaiting counsel confirmation. Once counsel reviews the receipt, the authorized disposition is recorded with the original reference.",
+    "acceptanceChecklist": "Check that the tracker preserves the source instruction, matter reference, attorney-confirmed deadline or status, and supporting filing receipt where available. Mark unresolved discrepancies with a follow-up owner. Keep a version trail for revisions so counsel can identify which instruction and document were current when the administrative record changed."
   },
   "mortgage-loan-service-released": {
     "title": "Mortgage and Loan Processing Administration",
@@ -1755,7 +1805,9 @@
         "question": "What should be included in a transfer exception entry?",
         "answer": "Include the package reference, document type, status, evidence date, and the reviewer responsible for disposition. Keep borrower information in the approved restricted system and use the process owner's checklist."
       }
-    ]
+    ],
+    "reviewExample": "A transfer checklist shows an item as complete, but the receiving owner can only locate an earlier version of the supporting document. The assistant records the two document dates, verifies the reference within the approved system, and asks the servicing owner to confirm the correct version. The receiving team gets an updated checklist entry after review, with the acknowledgment retained in the transfer log.",
+    "acceptanceChecklist": "A transfer status report should connect each item to an approved source, version or evidence date, and acceptance status. For outstanding items, show what is missing, who can resolve it, and the next checkpoint. Keep loan-level records in the restricted system and provide authorized reviewers with reference links under the established transfer procedure."
   },
   "virtual-assistant-services": {
     "title": "Virtual Assistants for Founders and Healthcare Administrators",
@@ -1811,7 +1863,9 @@
         "question": "How can a business avoid assigning conflicting priorities?",
         "answer": "Name one person to resolve competing requests and use the role brief to define which queues take priority. Keep deadlines visible and give the assistant an approved path to route urgent exceptions."
       }
-    ]
+    ],
+    "reviewExample": "A scheduling task and a records update both become urgent on the same afternoon. The assistant checks the agreed queue priorities, estimates which step depends on a decision, and raises the conflict to the designated owner. The owner confirms the order of work. The assistant records the changed timelines and returns each output to its original reviewer using the approved channel.",
+    "acceptanceChecklist": "Review the role starter guide against a completed week. Each recurring queue should identify its intake source, expected output, limits, and reviewer. Sample one accepted task and one exception to confirm that the workstream rules were clear and that the right person received the handoff. Record revised instructions only after the owner approves them."
   },
   "outsourced-content-moderation-services": {
     "title": "Outsourced Content Moderation Team",
@@ -1888,6 +1942,8 @@
         "answer": "Record the effective date, replaced guidance, and approved examples for the affected categories. Review a small sample with the policy owner and use the same guidance across outgoing and incoming shifts."
       }
     ],
-    "additionalExample": "Suppose several reports refer to the same discussion but describe different comments in it. The moderator groups the related reports while retaining the individual references and context. An ambiguous item goes to the policy owner with the competing interpretations and relevant rule. The next shift receives the resulting disposition, the owner for any pending reply, and the exact policy version used."
+    "additionalExample": "Suppose several reports refer to the same discussion but describe different comments in it. The moderator groups the related reports while retaining the individual references and context. An ambiguous item goes to the policy owner with the competing interpretations and relevant rule. The next shift receives the resulting disposition, the owner for any pending reply, and the exact policy version used.",
+    "reviewExample": "Several users report the same account after a policy revision, and some of the reported activity occurred before the new rule took effect. The moderator checks the policy versions and event times, groups the report references, and routes the timing question to the policy owner. The disposition record links the approved interpretation to the affected reports, giving the next reviewer the context for an appeal.",
+    "acceptanceChecklist": "Review moderation records for report identifiers, policy version, decision rationale, authorized disposition, and appeal route. A shift handoff should identify cases still awaiting policy interpretation or evidence. Include only the level of detail the next reviewer needs and keep original material under the platform's approved access and retention controls."
   }
 }

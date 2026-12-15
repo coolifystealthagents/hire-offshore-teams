@@ -97,10 +97,13 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
       </header>
 
       <section id="mapped-example" className="field-example" aria-labelledby="mapped-example-title">
-        <h2 id="mapped-example-title">A worked example</h2>
+        <h2 id="mapped-example-title">{service.reviewExample ? "Worked examples" : "A worked example"}</h2>
         <div className="published-service-examples">
-          <p>{service.example}</p>
-          {service.additionalExample && <p>{service.additionalExample}</p>}
+          <div>
+            <p>{service.example}</p>
+            {service.additionalExample && <p>{service.additionalExample}</p>}
+          </div>
+          {service.reviewExample && <p>{service.reviewExample}</p>}
         </div>
       </section>
 
@@ -127,7 +130,11 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
       </section>
 
       <section id="mapped-handoff" className="sheet-section outputs-boundaries" aria-labelledby="mapped-handoff-title">
-        <div><h2 id="mapped-handoff-title">What comes back to your team</h2><p>{service.deliverable}</p></div>
+        <div>
+          <h2 id="mapped-handoff-title">What comes back to your team</h2>
+          <p>{service.deliverable}</p>
+          {service.acceptanceChecklist && <p>{service.acceptanceChecklist}</p>}
+        </div>
         <div><h3>Owner review</h3><p>{service.owner}</p></div>
       </section>
 
