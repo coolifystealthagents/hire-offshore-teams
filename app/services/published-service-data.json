@@ -209,6 +209,14 @@
       {
         "title": "Give the firm a review packet it can trace",
         "description": "Prepare the payroll preview, source register, open exceptions, and approval history together. Identify the person responsible for each unresolved item and flag any deadline at risk. Record the authorized reviewer’s decision before updating the final checklist. The firm’s designated approver controls the release of the payroll run."
+      },
+      {
+        "title": "Keep client calendars and cutoffs separate",
+        "description": "Maintain a pay calendar for each client that identifies the pay group, time zone, approval cutoff, and accounting firm reviewer. Record when approved hours and employee changes arrived. When two clients use different treatment for a similar item, preserve each client's approved instruction with its own run file so it can be checked independently."
+      },
+      {
+        "title": "Make reopening a batch traceable",
+        "description": "If a client supplies a correction after review, mark which version was approved and isolate the affected employee or earning line. Give the reviewer a comparison of the previous and revised totals and identify the new approval required. File the final comparison with the batch before administrative closeout."
       }
     ],
     "deliverable": "A pay-run intake register, comparison report and accounting firm sign-off checklist.",
@@ -236,6 +244,10 @@
       {
         "question": "How can a firm prepare for heavier payroll periods?",
         "answer": "Review the upcoming client calendars and identify overlapping deadlines, expected source files, and reviewer availability. Agree on queue ownership and the handling of late inputs before the higher-volume period begins."
+      },
+      {
+        "question": "What should a CPA firm include in a payroll review packet?",
+        "answer": "Include the dated intake, approved source records, an exception list, the preview comparison, and the person who can authorize release. Record late changes against the specific client and run."
       }
     ],
     "additionalExample": "Two clients submit time exports with similar filenames during the same review window. The assistant checks the client identifier and period against the approved register, sets aside the file that cannot be verified, and requests clarification from its designated owner. The other client’s review packet proceeds on its own approved timeline. The held file joins its correct packet after the reviewer confirms the source."
@@ -262,6 +274,14 @@
       {
         "title": "Quality assurance across shifts",
         "description": "Prepare the completed handoff and any unresolved items together. A staffed coverage schedule, overnight escalation map and shift handover."
+      },
+      {
+        "title": "Define who acknowledges an after-hours incident",
+        "description": "Write a coverage map by channel and severity, including the role expected to acknowledge a handoff outside standard business hours. Agree how the overnight team should proceed if the primary owner is unavailable. Put the acknowledgment, next customer update time, and any pending technical decision in the active ticket."
+      },
+      {
+        "title": "Reconcile unresolved tickets at the shift boundary",
+        "description": "Compare the outgoing shift log to open cases before the next team takes ownership. Flag contacts waiting on promised updates, incident-linked tickets that need consistent messaging, and cases with no assigned reviewer. Have the incoming lead acknowledge those cases in the queue and review the oldest pending customer commitments first."
       }
     ],
     "deliverable": "A staffed coverage schedule, overnight escalation map and shift handover.",
@@ -281,6 +301,10 @@
       {
         "question": "How do we handle an unanswered overnight escalation?",
         "answer": "Follow the agreed fallback owner and timing in the on-call schedule. Keep the same ticket open, record contact attempts, and use the approved customer update cadence."
+      },
+      {
+        "question": "What should the day team receive from an overnight shift?",
+        "answer": "Give it the affected channels, open case references, current severity, commitments made to customers, last update, and next action owner. Include the next checkpoint for incidents that remain open."
       }
     ]
   },
@@ -306,6 +330,14 @@
       {
         "title": "Management and coaching structure",
         "description": "Prepare the completed handoff and any unresolved items together. A seat plan, call guides and a quality review checklist for a Philippine contact center team."
+      },
+      {
+        "title": "Pilot the queues with the clearest routing rules",
+        "description": "Choose a representative mix of channels and issue types for the first seat plan. Give the Philippine team an approved greeting, examples of successful resolutions, account verification rules, and a named escalation contact. A small pilot makes it easier to find where the playbook needs more policy detail before adding queues."
+      },
+      {
+        "title": "Review training examples against actual customer replies",
+        "description": "Select early interactions across the pilot channels and score them using the same review guide. Record whether the agent resolved the question, verified the account correctly, and explained the next step in language the customer could follow. Send policy gaps to the operation owner and give agents a reviewed example for the next practice session."
       }
     ],
     "deliverable": "A seat plan, call guides and a quality review checklist for a Philippine contact center team.",
@@ -325,6 +357,10 @@
       {
         "question": "What evidence is useful in a launch review?",
         "answer": "Bring a sample of completed contacts, unresolved policy questions, the coaching record, and a list of queue types the launch team is approved to handle."
+      },
+      {
+        "question": "What context helps a Philippine support team cover a new market?",
+        "answer": "Provide the customer time zones, approved pronunciation or product terminology, local service hours, and rules for regional offers. Confirm which queues require additional language or subject-matter coverage."
       }
     ]
   },
@@ -350,6 +386,14 @@
       {
         "title": "Scaling the team up or down",
         "description": "Prepare the completed handoff and any unresolved items together. A performance review cadence and confidential HR administration tracker."
+      },
+      {
+        "title": "Prepare each review cycle from an agreed roster",
+        "description": "Use a dated roster to record which groups are in the cycle, when forms open, and which manager owns each review. Mark transfers, approved leave, and changes in reporting lines as questions for the designated HR owner. Send reminders using the approved schedule and keep sensitive notes within the HR system."
+      },
+      {
+        "title": "Report missed milestones without circulating review content",
+        "description": "Build the status report around steps completed, deadlines, and owner dependencies. Keep scores, employee comments, and evidence in the restricted record. For any case that needs a new due date or manager assignment, provide the authorized HR reviewer with the record reference and track their decision in the scheduling log."
       }
     ],
     "deliverable": "A performance review cadence and confidential HR administration tracker.",
@@ -369,6 +413,10 @@
       {
         "question": "What belongs in the status report?",
         "answer": "Include the type of issue, source record, coaching owner, due date, and follow-up status. Keep confidential employee information in the approved HR system."
+      },
+      {
+        "question": "What is useful in an HR administration handoff?",
+        "answer": "Give the authorized HR reviewer a dated status list, outstanding forms, assigned managers, and exceptions requiring a decision. Use access-controlled links for any supporting employee records."
       }
     ]
   },
@@ -394,6 +442,14 @@
       {
         "title": "Reminders, Rescheduling and Conflict Resolution",
         "description": "Prepare the completed handoff and any unresolved items together. A time-zone checked meeting schedule with buffers and change confirmations."
+      },
+      {
+        "title": "Set booking rules for different meeting types",
+        "description": "Record the working hours, buffers, travel constraints, and acceptable notice period for internal meetings, external calls, and recurring commitments. Identify which meetings the assistant can book and which need the calendar owner's approval. Use the organizer's time zone and the meeting's actual date when proposing alternatives around a daylight saving change."
+      },
+      {
+        "title": "Confirm changes across the invite and supporting details",
+        "description": "Check that the updated calendar invitation has the right guests, joining details, and agenda. Update the corresponding room or travel hold and keep a note of any attendee who has yet to accept the new time. Surface conflicting commitments in one message with the available options and any deadlines for confirmation."
       }
     ],
     "deliverable": "A time-zone checked meeting schedule with buffers and change confirmations.",
@@ -413,6 +469,10 @@
       {
         "question": "How do you protect the rest of a recurring series?",
         "answer": "Confirm whether the request covers one occurrence or the series. Check future dates on both calendars before changing the series rule, and document any exception in the affected invite."
+      },
+      {
+        "question": "How should tentative calendar holds be managed?",
+        "answer": "Agree who can place or release a hold and give each hold a review time. Use a recognizable title so the assistant can identify provisional slots and avoid treating them as confirmed meetings."
       }
     ]
   },
@@ -450,6 +510,14 @@
       {
         "title": "Check the version that will leave the sales desk",
         "description": "Compare the approved PDF against the saved draft and the opportunity. Record the recipient, approval timestamp, and final version in the quote register. If the buyer later requests a change, open a new revision and add a short change note so the sender can explain exactly what changed."
+      },
+      {
+        "title": "Confirm what the quote includes before pricing",
+        "description": "Capture the requested products or services, quantities, delivery assumptions, currency, and validity date in the quote register. Tie each line to the approved pricing source. If the customer request contains an ambiguous requirement, flag the affected line so the sales owner can decide whether to revise the scope or state an approved exclusion."
+      },
+      {
+        "title": "Retire old versions when a quote is revised",
+        "description": "When a buyer asks for a change, record which lines changed and why. Keep the former quote with its approval record and prepare a short comparison for the approver. After approval, mark the active version and record the handoff to the person authorized to send it so the team has one current copy."
       }
     ],
     "deliverable": "A quote register with scope, source pricing, version and approval status.",
@@ -477,6 +545,10 @@
       {
         "question": "How do we handle a quote that has already expired?",
         "answer": "Keep the expired copy in the record, identify which pricing or timing fields need review, and prepare a new revision only after the commercial owner confirms the current terms."
+      },
+      {
+        "question": "What needs separate review before a quote is sent?",
+        "answer": "Follow the approval matrix for discounts, exceptions to standard terms, changed delivery commitments, and out-of-date pricing. Attach the relevant source and note the approver's decision in the quote log."
       }
     ],
     "additionalExample": "Suppose a distributor requests pricing for a second delivery location without changing the original order. The desk keeps the original delivery line in place, adds the new location as a pending line, and gives the seller the address, requested date, and existing pricing source. After the seller approves the added charge and confirms shipment timing, the desk updates the totals and stages the approved PDF for dispatch."
@@ -503,6 +575,14 @@
       {
         "title": "Management reporting cadence",
         "description": "Prepare the completed handoff and any unresolved items together. A calibrated QA scorecard and coaching follow-up log."
+      },
+      {
+        "title": "Build a review sample that reflects the queue",
+        "description": "Sample across channels, issue types, and escalation levels instead of taking the first interactions in a list. Use a documented sample window and note its limitations. Include a mix of straightforward and judgment-heavy cases so the team can distinguish routine execution issues from gaps in the playbook."
+      },
+      {
+        "title": "Translate a QA finding into a practice checkpoint",
+        "description": "For each finding, cite the interaction, the applicable scoring rule, and the specific behavior expected next time. If two reviewers disagree, capture their reasoning and ask the QA owner to confirm the rule. Give the coach one practice example and a follow-up review window for a comparable interaction."
       }
     ],
     "deliverable": "A calibrated QA scorecard and coaching follow-up log.",
@@ -522,6 +602,10 @@
       {
         "question": "What should we see in a coaching handoff?",
         "answer": "Include the rubric version, ticket reference, observed behavior, agreed coaching action, and a follow-up date. Limit the record to the information needed for the review."
+      },
+      {
+        "question": "How do we handle a scorecard rule that no longer matches the workflow?",
+        "answer": "Flag it for the scorecard owner with a redacted example and the current procedure. Record the approved effective date for any change so reviews across different versions can be interpreted correctly."
       }
     ]
   },
@@ -547,6 +631,14 @@
       {
         "title": "Compliance Requirement Mapping",
         "description": "Prepare the completed handoff and any unresolved items together. A white-label payroll checklist and client-specific exception routing matrix."
+      },
+      {
+        "title": "Map communication rules for each accounting client",
+        "description": "List the people authorized to contact the client, approve client-facing wording, and accept payroll input on the accounting firm's behalf. Keep the approved templates and escalation path with the client checklist. If a correction is received outside the agreed channel, log it and route it to the firm owner for confirmation."
+      },
+      {
+        "title": "Prepare a firm-facing version of the exception log",
+        "description": "For each unresolved item, show the payroll period, source reference, impact on the preparation packet, and decision needed. Use the firm's naming and communication standards when drafting a client update. The firm reviewer decides what is shared and confirms how the exception is closed in the run record."
       }
     ],
     "deliverable": "A white-label payroll checklist and client-specific exception routing matrix.",
@@ -566,6 +658,10 @@
       {
         "question": "Can we use our own templates?",
         "answer": "Bring your current templates and approval checklist. Start by testing the document names, handoff fields, and review record with one sample pay period."
+      },
+      {
+        "question": "Can payroll preparation fit different white-label arrangements?",
+        "answer": "Set the client contact rules, templates, and review gates separately for each arrangement. Some firms retain all client contact and others authorize limited administrative replies using reviewed wording."
       }
     ]
   },
@@ -591,6 +687,14 @@
       {
         "title": "Experience Level and Practice Area Fit",
         "description": "Prepare the completed handoff and any unresolved items together. A discovery index with source, issue tags and an attorney review queue."
+      },
+      {
+        "title": "Keep source collections distinguishable throughout review",
+        "description": "Log each batch using the source, receipt date, matter identifier, and the version of the index instructions that applied. Track duplicates and related files according to the review protocol. Send incomplete or unreadable records to the matter lead with enough source detail to request a corrected copy."
+      },
+      {
+        "title": "Prepare focused records for attorney decisions",
+        "description": "When a document could belong in more than one issue category, record the potential tags and the factual reason for uncertainty. Leave privilege, responsiveness, and production decisions with counsel. Keep the disposition tied to the relevant version of the index so a later reviewer can see when the guidance changed."
       }
     ],
     "deliverable": "A discovery index with source, issue tags and an attorney review queue.",
@@ -610,6 +714,10 @@
       {
         "question": "How should a disputed version be recorded?",
         "answer": "Include both identifiers, the observed difference, and the status of counsel review. Clear the hold only after the responsible attorney records a disposition."
+      },
+      {
+        "question": "Which details belong in a discovery index handoff?",
+        "answer": "Include the batch IDs, provenance, document counts, outstanding quality checks, and the items flagged for attorney review. Follow the matter's access and confidentiality rules when sharing supporting records."
       }
     ]
   },
@@ -635,6 +743,14 @@
       {
         "title": "Scheduled-Post Log and Monthly Engagement Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. An editorial calendar, approved asset queue and comment escalation log."
+      },
+      {
+        "title": "Check the publishing calendar against the approved materials",
+        "description": "Connect each item to the current creative, caption, destination, and campaign owner. Check time zones, format requirements, and whether an offer expires before a post will appear. If the referenced landing page or offer has changed since approval, return the item to the owner with the change documented."
+      },
+      {
+        "title": "Leave the next moderator a clear reply queue",
+        "description": "Separate routine questions with approved answers from complaints, personal information, or issues that need the brand owner. Record the original post or comment, any reply already made, and the person who should take the next action. Keep sensitive details inside the designated support channel and link only from the restricted escalation record."
       }
     ],
     "deliverable": "An editorial calendar, approved asset queue and comment escalation log.",
@@ -654,6 +770,10 @@
       {
         "question": "Who handles replies that need a brand decision?",
         "answer": "The assistant tags and routes the thread with its context. The account owner decides how to respond to commitments, sensitive complaints, or edits outside the approved playbook."
+      },
+      {
+        "question": "How should a last-minute promotion change be handled?",
+        "answer": "Identify the affected posts and scheduled channels, hold unapproved replacements, and send the campaign owner a list of changes to confirm. Update the published-calendar record after approval."
       }
     ]
   },
@@ -679,6 +799,14 @@
       {
         "title": "Embedding Into Client Workflows",
         "description": "Prepare the completed handoff and any unresolved items together. A campaign run sheet with audience, suppression, QA and response reports."
+      },
+      {
+        "title": "Reconcile audience rules after each campaign edit",
+        "description": "Write down the approved inclusion criteria, exclusions, suppression source, and planned send time. Check the prepared audience after filters or imported lists change. Ask the campaign owner to resolve unexpected count differences before scheduling, and keep the approved audience description with the final campaign version."
+      },
+      {
+        "title": "Review the message as a subscriber will receive it",
+        "description": "Check a rendered proof with the approved sender, personalization fallbacks, key links, and requested footer. Test the intended destination for each primary CTA and note any device-specific display issue. After launch, record delivery issues, direct replies, and follow-up owners in the report used by the next campaign reviewer."
       }
     ],
     "deliverable": "A campaign run sheet with audience, suppression, QA and response reports.",
@@ -698,6 +826,10 @@
       {
         "question": "What should be in the campaign review packet?",
         "answer": "Include the audience criteria and exclusions, draft links, preview or test email, approved send details, and the person who cleared unresolved contacts."
+      },
+      {
+        "question": "What belongs in the send approval record?",
+        "answer": "Keep the approved subject and sender, audience and suppression rules, proof, primary destinations, scheduled time, and final approver. Record any change that requires a new review."
       }
     ]
   },
@@ -723,6 +855,14 @@
       {
         "title": "Workflow integration with in-house creative tools",
         "description": "Prepare the completed handoff and any unresolved items together. A design brief, version history and approved export package."
+      },
+      {
+        "title": "Convert the request into a deliverable checklist",
+        "description": "Confirm the intended channels, dimensions, required text, logo versions, and any restrictions on photography or fonts. For a campaign with several placements, identify the master composition and agree which elements may change across sizes. Record the person who can approve copy or request a new asset."
+      },
+      {
+        "title": "Hand over exports that can be matched to their source",
+        "description": "Compare each output with the approved master and check cropping, font rendering, file type, and naming for its channel. Retain the source version and review notes with the export list. If an asset cannot be used in a particular placement, record the limitation and route it to the brand owner before delivery."
       }
     ],
     "deliverable": "A design brief, version history and approved export package.",
@@ -742,6 +882,10 @@
       {
         "question": "What files should the handoff include?",
         "answer": "Include the approved export sizes, a source file or editable link when in scope, font and asset references, and a note identifying the latest revision."
+      },
+      {
+        "question": "How can a team keep revisions from conflicting?",
+        "answer": "Use one reviewer to consolidate comments against a named version. Separate approved corrections from requests that change scope, and retain the final sign-off with the source files and export package."
       }
     ]
   },
@@ -779,6 +923,14 @@
       {
         "title": "Prepare a handoff that links milestones to evidence",
         "description": "Summarize loads with verified delivery evidence, loads awaiting documents, and loads blocked by a data or charge discrepancy. Link the evidence and identify any owner-approved exception. The dispatch or finance owner reviews the queue before a disputed shipment status or charge is closed."
+      },
+      {
+        "title": "Make milestone changes traceable across shifts",
+        "description": "Record where a shipment milestone came from and when it was verified. If a carrier event arrives out of sequence, preserve the source timestamp and list the related dispatch events for review. The owner can then resolve the mismatch without losing the original history or publishing an unconfirmed change."
+      },
+      {
+        "title": "Test the tracker on a mixed sample before rollout",
+        "description": "Walk through a clean delivery, a missing proof of delivery, and a shipment with a billing question. Compare how each is entered, routed, and handed to another shift. Confirm which status represents accepted evidence and which means the next team still has an action to take."
       }
     ],
     "deliverable": "A shipment exception tracker with carrier milestones and dispatch handoffs.",
@@ -806,6 +958,10 @@
       {
         "question": "How should open freight charges be handed to the next shift?",
         "answer": "Retain the load and invoice references, charge type, evidence reviewed, last carrier contact, and the person responsible for the next decision. Keep the original charge visible alongside the review notes."
+      },
+      {
+        "question": "What should the carrier follow-up log capture?",
+        "answer": "Record the shipment and carrier references, missing evidence, time of the last request, and next review date. Link the approved response channel and note who owns escalation if the requested evidence remains outstanding."
       }
     ],
     "additionalExample": "Suppose a carrier submits an accessorial charge for a stop that the dispatch record shows as rescheduled. The team links the freight bill to the stop, retrieves the appointment change and available arrival evidence, and logs the conflicting dates. The billing owner determines whether the charge is valid. The next handoff includes the source records, the assigned reviewer, and any approval still needed."
@@ -832,6 +988,14 @@
       {
         "title": "Our Sales Support Outsourcing Services",
         "description": "Prepare the completed handoff and any unresolved items together. A CRM change file with source links, duplicate candidates and approval notes."
+      },
+      {
+        "title": "Capture enough context to reverse a disputed change",
+        "description": "Record the CRM object ID, previous field value, proposed value, and source link for material edits. Use the field owner's rules for a conflict between customer-provided information and third-party data. For a merge candidate, document linked opportunities or history that the reviewer should inspect first."
+      },
+      {
+        "title": "Compare downstream reports after a vetted import",
+        "description": "Check an approved sample of updated records against the input file and compare changes by segment or owner. Flag records skipped by validation and any reporting differences that do not follow from the approved change. Return the results to the CRM owner with the original change file and restoration reference."
       }
     ],
     "deliverable": "A CRM change file with source links, duplicate candidates and approval notes.",
@@ -851,6 +1015,10 @@
       {
         "question": "How can we review a proposed merge?",
         "answer": "Inspect the source IDs, fields to retain, linked records, and an explanation for the match. Sales operations approves ambiguous merges and keeps a record of what changed."
+      },
+      {
+        "question": "What is safe to include in a first CRM cleanup batch?",
+        "answer": "Start with one field, object type, or well-defined duplicate pattern. Agree the source of truth, permission to edit, exception handling, and the person who accepts the sample before widening the batch."
       }
     ]
   },
@@ -876,6 +1044,14 @@
       {
         "title": "Sales Support Roles That US Clients Are Offshoring",
         "description": "Prepare the completed handoff and any unresolved items together. A lead follow-up register with agreed cadence and next action ownership."
+      },
+      {
+        "title": "Set a next action that respects the conversation",
+        "description": "Capture the last meaningful reply, agreed contact window, preferred channel, and owner for each active lead. Use the cadence for unresponsive leads and honor a prospect's stated preference for the next conversation. Update the record as soon as a reply changes the timing or someone declines further contact."
+      },
+      {
+        "title": "Create a handoff the sales owner can act on",
+        "description": "Bring together the reply source, the subject the buyer wants to discuss, any material already sent, and the exact commitment the team made. Flag a question about price or terms for the account owner to answer. Record who will respond and when so a routine scheduled touch does not collide with the handoff."
       }
     ],
     "deliverable": "A lead follow-up register with agreed cadence and next action ownership.",
@@ -895,6 +1071,10 @@
       {
         "question": "How do we avoid duplicates when a sales rep takes over?",
         "answer": "Record the rep's acceptance in the CRM and remove the lead from the assistant's active worklist. Shared activity history shows which reply or meeting is already pending."
+      },
+      {
+        "question": "What happens to scheduled follow-ups when a lead replies?",
+        "answer": "Pause or update the scheduled touches according to the team's rules and log the reply. The assigned owner can then approve a tailored next step or close the lead's follow-up record."
       }
     ]
   },
@@ -920,6 +1100,14 @@
       {
         "title": "Lead qualification and CRM handoff reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A fit-reviewed prospect list with source, exclusion criteria and routing status."
+      },
+      {
+        "title": "Convert fit criteria into a repeatable disposition",
+        "description": "Write down the account traits that qualify a record and the exclusions that keep it out of a batch. Include examples of borderline cases and identify the evidence accepted for fit. Record why a prospect was held, rejected, or routed rather than relying on a label that gives the sales owner no context."
+      },
+      {
+        "title": "Prepare a sample the sales team can review quickly",
+        "description": "For a pilot batch, provide the company, source and research date, useful contact role, and the fit rationale. Separate verified facts from details that could not be confirmed. Use the team's feedback to update the search and exclusions before handing over a larger batch."
       }
     ],
     "deliverable": "A fit-reviewed prospect list with source, exclusion criteria and routing status.",
@@ -939,6 +1127,10 @@
       {
         "question": "What can sales review before using the list?",
         "answer": "Review account fit, evidence links, existing CRM matches, exclusions, and the reason for choosing each contact. Hold unresolved records for review."
+      },
+      {
+        "question": "What makes a sourcing handoff actionable for sales?",
+        "answer": "Include the accepted account and contact identifiers, evidence of fit, duplicate and exclusion checks, and the person responsible for routing. Agree the next action before sourcing starts so research reaches the right owner."
       }
     ]
   },
@@ -976,6 +1168,14 @@
       {
         "title": "Prepare the next conversation from the account record",
         "description": "Bring together the last customer update, completed milestones, unresolved dependencies, and decisions due before the next check-in. Note who owns each follow-up and whether the agreed action is internal or customer-facing. After the conversation, record what the customer confirmed and the next date the owner should review it."
+      },
+      {
+        "title": "Document risks alongside each customer milestone",
+        "description": "For every open milestone, record its agreed outcome, due window, customer dependency, and owner on each side. Keep product blockers and customer-side decisions distinct. When a milestone slips, log the reason and the next customer update so a new owner can explain the status without reconstructing it from messages."
+      },
+      {
+        "title": "Prepare a customer health brief with evidence",
+        "description": "Tie each risk or progress note to an agreed input such as milestone status, a support trend, or the latest customer feedback. Give the success owner an upcoming decision, its deadline, and any proposed follow-up. Use the team's approved health definitions so the account can be compared consistently across reviews."
       }
     ],
     "deliverable": "An onboarding milestone tracker and customer health handoff brief.",
@@ -1003,6 +1203,10 @@
       {
         "question": "How should an at-risk customer be handed off?",
         "answer": "Send the account owner a dated summary of the observed issue, relevant customer messages, current impact, and the next decision or follow-up needed. Include the evidence behind the status."
+      },
+      {
+        "question": "How can customer success hand off an onboarding issue to support?",
+        "answer": "Include the agreed milestone, affected users, steps already tried, customer impact, and next update time. Ask the support owner to acknowledge the ticket and record who will follow up with the customer."
       }
     ],
     "additionalExample": "A customer completes training but the intended team cannot start using the product because its access owner is unavailable. The assistant records training as complete, leaves the adoption milestone open, and links the access request. The account owner receives an update with the decision needed and a suggested check-in date. Once access is confirmed, the team can check the agreed first-use evidence before closing the milestone."
@@ -1029,6 +1233,14 @@
       {
         "title": "Performance Management and Reporting (response times, resolution rates, QA reviews)",
         "description": "Prepare the completed handoff and any unresolved items together. A Tier 1 and Tier 2 ticket playbook with severity and escalation criteria."
+      },
+      {
+        "title": "Capture a reproducible symptom before escalation",
+        "description": "Collect the affected environment, time, application or device version, and a redacted error message if the reporting procedure allows it. Compare expected and actual behavior and distinguish a single account issue from a broader incident. Record attempted checks and their results so a higher tier can continue the investigation."
+      },
+      {
+        "title": "Keep ownership visible while another tier investigates",
+        "description": "Add a named technical owner and a separate owner for customer updates if the process divides those responsibilities. Log the agreed monitoring window, workaround approved for communication, and next update time. Close the ticket only after documenting the verification required by the playbook and any follow-up issue that remains open."
       }
     ],
     "deliverable": "A Tier 1 and Tier 2 ticket playbook with severity and escalation criteria.",
@@ -1048,6 +1260,10 @@
       {
         "question": "What should a higher-tier ticket include?",
         "answer": "List expected and observed behavior, runbook steps and their outcomes, timestamps, scope of impact, and the next customer update due."
+      },
+      {
+        "question": "What should a Tier 2 escalation contain?",
+        "answer": "Include impact, severity, the reported behavior, environment, completed troubleshooting, and relevant redacted logs or screenshots. Keep credentials and sensitive customer data out of the escalation notes."
       }
     ]
   },
@@ -1073,6 +1289,14 @@
       {
         "title": "Tools and System Integration",
         "description": "Prepare the completed handoff and any unresolved items together. A billing batch log with approved drafts and an invoice exception queue."
+      },
+      {
+        "title": "Tie each draft to its billable event",
+        "description": "Record whether the trigger was a completed delivery, a milestone, a time entry, or another contractually approved event. Check the billing entity, reference number, invoice date, and approved amount against the source. Hold drafts with missing approvals and state which owner needs to confirm the trigger."
+      },
+      {
+        "title": "Reconcile approved drafts with the invoice register",
+        "description": "Compare the batch count and totals to the reviewed invoice file before handing it to the billing owner. Flag changed or canceled lines, preserve the older draft when a correction is made, and attach the explanation. After issuance by the authorized owner, reconcile invoice references back to the batch log."
       }
     ],
     "deliverable": "A billing batch log with approved drafts and an invoice exception queue.",
@@ -1092,6 +1316,10 @@
       {
         "question": "How do we handle billing exceptions near close?",
         "answer": "Use a queue that shows the disputed line, amount, deadline, owner, and whether a draft can move forward. Finance confirms the timing and any adjustment."
+      },
+      {
+        "question": "How should a customer dispute be recorded?",
+        "answer": "Link the invoice, customer message, disputed line, and supporting source documents. Record the next owner and status, while the authorized billing reviewer decides whether to issue any adjustment."
       }
     ]
   },
@@ -1117,6 +1345,14 @@
       {
         "title": "Payroll Data Entry",
         "description": "Prepare the completed handoff and any unresolved items together. A recruiting and onboarding calendar with a candidate or new-hire dependency log."
+      },
+      {
+        "title": "Keep stage changes tied to an authorized decision",
+        "description": "Use the recruiting system to record a confirmed interview, pending decision, or approved next action. Prepare interview materials and reminders from the recruiting owner's rules. When scheduling conflicts or incomplete feedback delay a stage, identify the decision still needed and the person responsible for it."
+      },
+      {
+        "title": "Create a start-date handoff the onboarding team can use",
+        "description": "Map the role, confirmed start date, orientation owner, account setup, and any incomplete administrative items. Share only the information each onboarding stakeholder is authorized to receive. Give the recruiter and HR owner a clear view of tasks awaiting action before the new hire's first day."
       }
     ],
     "deliverable": "A recruiting and onboarding calendar with a candidate or new-hire dependency log.",
@@ -1136,6 +1372,10 @@
       {
         "question": "What is included in the onboarding status record?",
         "answer": "Include authorized start details, outstanding dependencies, the owner of each task, and the next check-in. Keep access to candidate files inside the approved system."
+      },
+      {
+        "question": "What stays with the hiring or HR lead?",
+        "answer": "The hiring owner controls candidate decisions and offer terms. The support team coordinates approved steps, organizes the records, and escalates missing decisions or onboarding dependencies to the designated lead."
       }
     ]
   },
@@ -1161,6 +1401,14 @@
       {
         "title": "Accuracy controls, confidentiality safeguards and reporting cadence",
         "description": "Prepare the completed handoff and any unresolved items together. A controlled payroll preparation pack and post-run reconciliation log."
+      },
+      {
+        "title": "Match every pay input to its approval source",
+        "description": "Capture the pay group, payroll period, and approved evidence for hours, adjustments, or recurring items. Record differences between the intake and preview and identify the reviewer responsible for each exception. Hold unresolved items in the preparation queue using the agreed cutoff and escalation rules."
+      },
+      {
+        "title": "Hand over a reconciliation for the next payroll cycle",
+        "description": "After the authorized owner releases the run, compare the recorded version and totals against the approved preview. Track manual corrections, source differences, and follow-up owners separately from completed items. Carry recurring problems into the next intake checklist with a specific input or review step to verify."
       }
     ],
     "deliverable": "A controlled payroll preparation pack and post-run reconciliation log.",
@@ -1180,6 +1428,10 @@
       {
         "question": "What can the desk prepare for payroll approval?",
         "answer": "A reconciled preview, the list of changes since the previous version, and any pending source documentation. The authorized payroll reviewer decides which updates enter the run."
+      },
+      {
+        "question": "What happens when payroll inputs arrive after cutoff?",
+        "answer": "Log the affected period and records and notify the authorized payroll owner. That owner decides whether the item can be included under the current approval process or should be handled in a later run."
       }
     ]
   },
@@ -1217,6 +1469,14 @@
       {
         "title": "Review recurring delays with the inbox owner",
         "description": "Group unresolved threads by reason, such as missing context, no reply from a decision-maker, or a label that failed to route correctly. Bring a short sample to the weekly review. The executive can approve a routing change or reply template, and the assistant records when that guidance takes effect."
+      },
+      {
+        "title": "Give repeat senders a documented routing rule",
+        "description": "Identify recurring conversations that arrive in more than one folder, such as customer updates copied to the executive and operations team. Agree which mailbox owns the response and give the assistant a reliable signal for when a copied message becomes a direct request. Record the decision in the routing guide with a redacted example."
+      },
+      {
+        "title": "Track the commitments that outlast an email thread",
+        "description": "When an approved reply promises an introduction, document, or follow-up date, put that commitment in the agreed task list with a link to the thread. Check the list before preparing the next digest. Give the executive a short note when a commitment changes or depends on an answer from someone else."
       }
     ],
     "deliverable": "A categorized inbox digest with response drafts and escalation owners.",
@@ -1244,6 +1504,10 @@
       {
         "question": "How should we review whether the digest is helping?",
         "answer": "Check whether the executive can identify decisions, deadlines, and next actions without reopening every thread. Review a few carried-over items to see whether ownership and follow-up dates are still clear."
+      },
+      {
+        "question": "How should an assistant handle a request copied to several inboxes?",
+        "answer": "Follow the documented ownership rule and link the relevant thread in the approved queue. If ownership is unclear or someone has already replied, flag it to the executive's delegate before drafting another response."
       }
     ],
     "additionalExample": "Suppose a conference organizer asks to confirm the executive as a speaker while a colleague requests the same travel dates. The assistant links the two threads in the digest, identifies the organizer’s response deadline, and prepares a neutral acknowledgment if authorized. The executive receives options with the calendar conflict visible and chooses what to confirm. The assistant then updates the reply draft, calendar hold, and outstanding follow-up together."
@@ -1282,6 +1546,14 @@
       {
         "title": "Reconcile the open queue against the finance records",
         "description": "Compare the approval queue with the accounting record at the agreed cutoff. Flag invoices with a status or amount mismatch and retain the source reference and timestamp. Hand the reviewer both the reconciliation and an exceptions list, so any posting or payment adjustment has a clear basis."
+      },
+      {
+        "title": "Make a recurring invoice checklist specific enough to reuse",
+        "description": "Identify subscription, rent, or repeat supplier invoices that can be checked against an approved schedule or contract. Record which billing period and amount are expected and how to flag an unexpected increase or duplicate charge. Attach the governing record so the invoice reviewer can confirm the basis quickly."
+      },
+      {
+        "title": "Trace partial receipts through the matching queue",
+        "description": "Document the order line, quantity already received, remaining quantity, and invoice amount under review. Keep the original invoice and available delivery evidence together. Route any discrepancy to the approved receiving or finance contact and record the disposition before the item returns to the approval queue."
       }
     ],
     "deliverable": "An invoice intake, match, and approval queue with payment evidence.",
@@ -1309,6 +1581,10 @@
       {
         "question": "What should a month-end AP handoff contain?",
         "answer": "Include the dated queue, unmatched invoices, items still awaiting approval, and the supporting references for status or amount differences. Assign a reviewer and follow-up date to each unresolved item."
+      },
+      {
+        "question": "What helps an approver review a recurring invoice?",
+        "answer": "Provide the applicable contract or schedule, invoice period, prior comparable charge where available, and the reason for any variance. Use the approval matrix to route changes to the appropriate reviewer."
       }
     ],
     "additionalExample": "Suppose an invoice arrives for a purchase that was received in two deliveries. The system shows only the first receipt as complete. The team records the invoice and available receipt references, asks the receiving owner for the second record, and leaves the item in the matching exception queue. Once the receiving record is verified, the invoice proceeds through the established approval route."
@@ -1335,6 +1611,14 @@
       {
         "title": "Weekly activity summary reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A backlog inventory with tasks, dependencies, queue limits and service targets."
+      },
+      {
+        "title": "Separate queue demand from unresolved dependencies",
+        "description": "Inventory the recurring requests by type, owner, expected output, and dependency on an internal approval or source file. Use a dated work sample to distinguish active work from items waiting for a decision. Put a review owner on blocked items before proposing a service target for the queue."
+      },
+      {
+        "title": "Review service targets against accepted outputs",
+        "description": "Compare the sampled workload with the number of outputs the owner accepted and the reasons items were returned. Note where a dependency changes the useful timing measure. Use that evidence to discuss staffing, queue limits, and escalation rules with the process owner before widening the service."
       }
     ],
     "deliverable": "A backlog inventory with tasks, dependencies, queue limits and service targets.",
@@ -1354,6 +1638,10 @@
       {
         "question": "What should the task inventory show?",
         "answer": "For every task, record the trigger, required inputs, output, turnaround expectation, exception owner, and primary and backup coverage."
+      },
+      {
+        "question": "What details are useful when defining a first service target?",
+        "answer": "Bring recent intake volume, types of work accepted, common exceptions, and the point at which the receiving team considers an item complete. Record dependencies and test the target against a representative sample."
       }
     ]
   },
@@ -1379,6 +1667,14 @@
       {
         "title": "Matter Database Maintenance",
         "description": "Prepare the completed handoff and any unresolved items together. An attorney-reviewed filing and deadline tracker with receipt references."
+      },
+      {
+        "title": "Track the source behind each proposed calendar entry",
+        "description": "Record the matter, source document or instruction, date received, and proposed due date under the firm's procedure. Identify any unresolved date, jurisdiction, or service detail explicitly. Keep proposed entries marked for counsel review until the attorney confirms the applicable deadline and instructions."
+      },
+      {
+        "title": "Reconcile filing instructions, submission records, and receipts",
+        "description": "Keep the approved filing instruction with the exact document version and receipt reference. If a receipt lists an unexpected case number, timestamp, or status, log the mismatch and notify the matter owner. Preserve any subsequent acknowledgment and document which record counsel asked the team to update."
       }
     ],
     "deliverable": "An attorney-reviewed filing and deadline tracker with receipt references.",
@@ -1398,6 +1694,10 @@
       {
         "question": "Which deadlines can the assistant mark confirmed?",
         "answer": "Use the firm's approval procedure and label dates taken from notices, dates awaiting attorney review, and dates counsel has confirmed as separate statuses."
+      },
+      {
+        "question": "When should a potential deadline be escalated?",
+        "answer": "Follow the firm's escalation protocol when sources conflict, required information is missing, or acknowledgment is overdue. Supply the specific record and the point requiring attorney review."
       }
     ]
   },
@@ -1423,6 +1723,14 @@
       {
         "title": "Reporting, Turnaround Tracking and Process Documentation",
         "description": "Prepare the completed handoff and any unresolved items together. A loan administration checklist with missing-item and transfer status tracking."
+      },
+      {
+        "title": "Identify the source and date on each transfer item",
+        "description": "Record the loan or package reference, the approved evidence source, and the date the item was last checked. Use the transfer checklist to separate missing, outdated, or conflicting records. Bring inconsistencies to the authorized servicing owner before marking a packet as ready for its next administrative stage."
+      },
+      {
+        "title": "Make the transfer status clear across both teams",
+        "description": "Keep a dated list of materials sent, items still outstanding, and acknowledgments from the receiving owner. Use the approved channel to raise incomplete records or inconsistent identifiers. Track the follow-up alongside the original transfer reference, so the authorized reviewer can find the evidence without duplicating the package."
       }
     ],
     "deliverable": "A loan administration checklist with missing-item and transfer status tracking.",
@@ -1442,6 +1750,10 @@
       {
         "question": "What does the receiving team need for review?",
         "answer": "A file index, source dates, a list of missing or superseded documents, and the contact who owns each open item. Servicing decisions stay with the authorized team."
+      },
+      {
+        "question": "What should be included in a transfer exception entry?",
+        "answer": "Include the package reference, document type, status, evidence date, and the reviewer responsible for disposition. Keep borrower information in the approved restricted system and use the process owner's checklist."
       }
     ]
   },
@@ -1467,6 +1779,14 @@
       {
         "title": "Matching and Onboarding Process",
         "description": "Prepare the completed handoff and any unresolved items together. A role starter guide with approved queues, access and escalation rules."
+      },
+      {
+        "title": "Document a separate acceptance check for each workstream",
+        "description": "For recurring tasks such as scheduling, customer follow-up, or records maintenance, identify the source of the request, expected output, and responsible reviewer. Build one example of acceptable work per queue. Agree where to log work that stops for clarification so it stays available to the owner without appearing complete."
+      },
+      {
+        "title": "Review the role after a representative cycle",
+        "description": "Check the work the owner accepted, items returned for edits, and tasks waiting on a decision. Use those examples to improve instructions and confirm who can approve expanded access or a different queue. Give the assistant a revised role starter guide reflecting each approved change."
       }
     ],
     "deliverable": "A role starter guide with approved queues, access and escalation rules.",
@@ -1486,6 +1806,10 @@
       {
         "question": "How do we decide what to delegate first?",
         "answer": "Pick a task with a clear start, a known source, and an output the owner can check. Set aside requests that need separate handling until the relevant review path is in place."
+      },
+      {
+        "question": "How can a business avoid assigning conflicting priorities?",
+        "answer": "Name one person to resolve competing requests and use the role brief to define which queues take priority. Keep deadlines visible and give the assistant an approved path to route urgent exceptions."
       }
     ]
   },
@@ -1523,6 +1847,14 @@
       {
         "title": "Calibrate reviewers with a consistent sample",
         "description": "Have reviewers compare their reasoning on the same approved cases. Record where they differed, which policy wording informed the decision, and any change the policy owner approved. Carry the agreed example into training and revisit a comparable sample to see whether the clarification is being applied consistently."
+      },
+      {
+        "title": "Separate urgent reports from policy calibration cases",
+        "description": "Map the queue categories to the approved priority and escalation rules. Keep a record of timely operational actions while forwarding unclear or precedent-setting cases to the policy owner for review. Use redacted case references in shared training and keep original evidence within the platform's restricted tools."
+      },
+      {
+        "title": "Track the disposition when a case returns on appeal",
+        "description": "Link the appeal to the original report and policy version. Preserve the initial action, the new material the reviewer received, and the final disposition from the authorized appeals owner. When the policy owner updates guidance, link the approved revision and mark which related training examples need to be reviewed."
       }
     ],
     "deliverable": "A moderation queue with policy categories, action logs and appeal routing.",
@@ -1550,6 +1882,10 @@
       {
         "question": "Who owns an appeal or an ambiguous policy decision?",
         "answer": "Use the designated platform reviewer or appeals owner. The moderation team preserves the original decision record and routes the evidence for review through the approved workflow."
+      },
+      {
+        "question": "What helps retain consistency after a policy update?",
+        "answer": "Record the effective date, replaced guidance, and approved examples for the affected categories. Review a small sample with the policy owner and use the same guidance across outgoing and incoming shifts."
       }
     ],
     "additionalExample": "Suppose several reports refer to the same discussion but describe different comments in it. The moderator groups the related reports while retaining the individual references and context. An ambiguous item goes to the policy owner with the competing interpretations and relevant rule. The next shift receives the resulting disposition, the owner for any pending reply, and the exact policy version used."
