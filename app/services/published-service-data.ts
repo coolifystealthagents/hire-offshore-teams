@@ -9,6 +9,14 @@ export type ServiceBrief = {
   additionalExample?: string;
   reviewExample?: string;
   acceptanceChecklist?: string;
+  guide?: {
+    handoff: { queue: string; work: string; review: string; exception: string };
+    audience: string;
+    inputs: string[];
+    controls: string[];
+    scenarios: { title: string; description: string }[];
+    related: string[];
+  };
   deliverable: string;
   owner: string;
   photo: string;

@@ -1,3 +1,4 @@
+import { serviceBySlug } from "@/lib/content";
 import handoffs from "./additional-service-handoffs.json";
 import Image from "next/image";
 import Link from "next/link";
@@ -75,6 +76,14 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
 }
 
 export function NewPublishedService({ service }: { service: ServiceBrief }) {
+  const guide = service.guide;
+  const related = guide?.related.flatMap((slug) => {
+    const mapped = serviceBriefs[slug];
+    if (mapped) return [{ slug, title: mapped.title, description: mapped.deliverable }];
+    const original = serviceBySlug(slug);
+    return original ? [{ slug, title: original.name, description: original.short }] : [];
+  }) ?? [];
+
   return (
     <main data-service-guide="" id="main-content" tabIndex={-1} className="service-page published-service-guide">
       <header className="service-hero">
@@ -107,17 +116,40 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
         </div>
       </section>
 
+      {guide && (
+        <section className="service-handoff-summary" aria-label={`${service.title} handoff overview`}>
+          <div><span>Work enters</span><strong>{guide.handoff.queue}</strong></div>
+          <div><span>Team processes</span><strong>{guide.handoff.work}</strong></div>
+          <div><span>Owner reviews</span><strong>{guide.handoff.review}</strong></div>
+          <div><span>Exceptions route to</span><strong>{guide.handoff.exception}</strong></div>
+        </section>
+      )}
+
       <nav className="service-jump" aria-label="On this page">
+        {guide && <a href="#mapped-audience">Audience</a>}
         <a href="#mapped-scope">Scope</a>
         <a href="#mapped-workflow">Workflow</a>
         <a href="#mapped-example">Example</a>
         <a href="#mapped-handoff">Handoff</a>
+        {guide && <a href="#mapped-controls">Controls</a>}
         <a href="#mapped-faq">FAQ</a>
       </nav>
 
+      {guide && (
+        <section id="mapped-audience" className="sheet-section service-audience" aria-labelledby="mapped-audience-title">
+          <div><h2 id="mapped-audience-title">Who this service is for</h2></div>
+          <p>{guide.audience}</p>
+        </section>
+      )}
+
       <section id="mapped-scope" className="deep-band service-inputs" aria-labelledby="mapped-scope-title">
-        <h2 id="mapped-scope-title">Scope and working sequence</h2>
-        <div><p>{service.intro}</p></div>
+        {guide && (
+          <div>
+            <h2>What to bring</h2>
+            <ul className="line-list">{guide.inputs.map((item) => <li key={item}>{item}</li>)}</ul>
+          </div>
+        )}
+        <div><h2 id="mapped-scope-title">Scope and working sequence</h2><p>{service.intro}</p></div>
       </section>
 
       <section id="mapped-workflow" className="sheet-section service-workflow" aria-labelledby="mapped-workflow-title">
@@ -140,6 +172,24 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
 
       <ScopeExample id={service.title} />
 
+      {guide && (
+        <>
+          <section id="mapped-controls" className="deep-band controls-section" aria-labelledby="mapped-controls-title">
+            <div><h2 id="mapped-controls-title">Quality controls</h2></div>
+            <ul className="control-grid">{guide.controls.map((control) => <li key={control}>{control}</li>)}</ul>
+          </section>
+
+          <section className="sheet-section scenarios" aria-labelledby="mapped-scenarios-title">
+            <div className="section-heading"><h2 id="mapped-scenarios-title">Common starting scenarios</h2></div>
+            <div className="scenario-grid">
+              {guide.scenarios.map(({ title, description }) => (
+                <article key={title}><h3>{title}</h3><p>{description}</p></article>
+              ))}
+            </div>
+          </section>
+        </>
+      )}
+
       <section id="mapped-faq" className="sheet-section faq-section" aria-labelledby="mapped-faq-title">
         <div><p className="eyebrow">Frequently asked questions</p><h2 id="mapped-faq-title">Questions before you start</h2></div>
         <div>
@@ -148,6 +198,21 @@ export function NewPublishedService({ service }: { service: ServiceBrief }) {
           ))}
         </div>
       </section>
+
+      {related.length > 0 && (
+        <section className="related-services" aria-labelledby="mapped-related-title">
+          <h2 id="mapped-related-title">Related services</h2>
+          <div>
+            {related.map(({ slug, title, description }) => (
+              <Link href={`/services/${slug}`} key={slug}>
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <span>Review this service</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="closing" aria-labelledby="mapped-cta-title">
         <h2 id="mapped-cta-title">Scope the first handoff</h2>
