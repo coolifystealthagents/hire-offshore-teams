@@ -24,7 +24,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main id="main-content" tabIndex={-1}><NewPublishedService service={brief} /></main>;
+  const { slug } = await params;
+  const brief = serviceBriefs[slug];
+  if (brief && !brief.existing) return <NewPublishedService service={brief} />;
   const service = serviceBySlug(slug);
   const detail = serviceDetails[slug];
   const heroImage = serviceHeroImages[slug];

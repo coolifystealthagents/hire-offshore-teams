@@ -76,18 +76,78 @@ function ServiceWorkflow({ service }: { service: ServiceBrief }) {
 
 export function NewPublishedService({ service }: { service: ServiceBrief }) {
   return (
-    <article className="sp-service" data-service-catalog="hire">
-      <header className="sp-hero">
+    <main data-service-guide="" id="main-content" tabIndex={-1} className="service-page published-service-guide">
+      <header className="service-hero">
         <div>
-          <Link href="/services#mapped-service-catalog">All services</Link>
+          <p className="eyebrow"><Link href="/services#service-directory">All services</Link></p>
           <h1>{service.title}</h1>
-          <p>{service.deliverable}</p>
-          <Link href={contact} className="sp-action">Plan your workflow</Link>
+          <p className="hero-body">{service.deliverable}</p>
+          <Link href={contact} className="button primary">Plan your workflow</Link>
         </div>
-        <figure><Image src={service.photo} alt={service.alt} width={1000} height={700} priority /></figure>
+        <figure className="service-hero-photo">
+          <Image
+            src={service.photo}
+            alt={service.alt}
+            width={1000}
+            height={700}
+            sizes="(max-width: 980px) 90vw, 44vw"
+            loading="eager"
+          />
+        </figure>
       </header>
-      <ServiceWorkflow service={service} />
-    </article>
+
+      <section id="mapped-example" className="field-example" aria-labelledby="mapped-example-title">
+        <h2 id="mapped-example-title">A worked example</h2>
+        <div className="published-service-examples">
+          <p>{service.example}</p>
+          {service.additionalExample && <p>{service.additionalExample}</p>}
+        </div>
+      </section>
+
+      <nav className="service-jump" aria-label="On this page">
+        <a href="#mapped-scope">Scope</a>
+        <a href="#mapped-workflow">Workflow</a>
+        <a href="#mapped-example">Example</a>
+        <a href="#mapped-handoff">Handoff</a>
+        <a href="#mapped-faq">FAQ</a>
+      </nav>
+
+      <section id="mapped-scope" className="deep-band service-inputs" aria-labelledby="mapped-scope-title">
+        <h2 id="mapped-scope-title">Scope and working sequence</h2>
+        <div><p>{service.intro}</p></div>
+      </section>
+
+      <section id="mapped-workflow" className="sheet-section service-workflow" aria-labelledby="mapped-workflow-title">
+        <div className="section-heading"><h2 id="mapped-workflow-title">Workflow</h2></div>
+        <ol className="handoff-flow">
+          {service.workflow.map(({ title, description }) => (
+            <li key={title}><h3>{title}</h3><p>{description}</p></li>
+          ))}
+        </ol>
+      </section>
+
+      <section id="mapped-handoff" className="sheet-section outputs-boundaries" aria-labelledby="mapped-handoff-title">
+        <div><h2 id="mapped-handoff-title">What comes back to your team</h2><p>{service.deliverable}</p></div>
+        <div><h3>Owner review</h3><p>{service.owner}</p></div>
+      </section>
+
+      <ScopeExample id={service.title} />
+
+      <section id="mapped-faq" className="sheet-section faq-section" aria-labelledby="mapped-faq-title">
+        <div><p className="eyebrow">Frequently asked questions</p><h2 id="mapped-faq-title">Questions before you start</h2></div>
+        <div>
+          {service.questions.map(({ question, answer }) => (
+            <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+          ))}
+        </div>
+      </section>
+
+      <section className="closing" aria-labelledby="mapped-cta-title">
+        <h2 id="mapped-cta-title">Scope the first handoff</h2>
+        <p>{service.start}</p>
+        <Link href={contact} className="button primary">Discuss this service</Link>
+      </section>
+    </main>
   );
 }
 

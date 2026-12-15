@@ -197,6 +197,18 @@
       {
         "title": "Seasonal Scalability for CPA Firms",
         "description": "Prepare the completed handoff and any unresolved items together. A pay-run intake register, comparison report and accounting firm sign-off checklist."
+      },
+      {
+        "title": "Set up a checklist for each accounting firm client",
+        "description": "Start with the approved pay calendar, employee roster reference, authorized time export, and a list of client-specific review steps. Record who can approve corrections, where supporting files belong, and which items must be ready before the reviewer’s cutoff. Keep each client’s records and exception queue in its assigned workspace."
+      },
+      {
+        "title": "Compare the payroll preview with authorized inputs",
+        "description": "Check that the pay period, roster, and control totals match the accepted sources. Use a change log for revised time files or authorized adjustments, and record which version supports each change. Hold items with unclear approval or conflicting source records and show their effect on the review package without altering the accepted source."
+      },
+      {
+        "title": "Give the firm a review packet it can trace",
+        "description": "Prepare the payroll preview, source register, open exceptions, and approval history together. Identify the person responsible for each unresolved item and flag any deadline at risk. Record the authorized reviewer’s decision before updating the final checklist. The firm’s designated approver controls the release of the payroll run."
       }
     ],
     "deliverable": "A pay-run intake register, comparison report and accounting firm sign-off checklist.",
@@ -216,8 +228,17 @@
       {
         "question": "Can a corrected file enter the same run?",
         "answer": "The firm's payroll approver checks timing, supporting authorization, and the effect on the preview. The desk documents the decision before marking the correction ready for processing."
+      },
+      {
+        "question": "What belongs in a payroll exception handed to the CPA firm?",
+        "answer": "Include the client and pay-period reference, the affected source version, the difference observed, the person who can authorize a correction, and the next review deadline. Use approved references for restricted employee details."
+      },
+      {
+        "question": "How can a firm prepare for heavier payroll periods?",
+        "answer": "Review the upcoming client calendars and identify overlapping deadlines, expected source files, and reviewer availability. Agree on queue ownership and the handling of late inputs before the higher-volume period begins."
       }
-    ]
+    ],
+    "additionalExample": "Two clients submit time exports with similar filenames during the same review window. The assistant checks the client identifier and period against the approved register, sets aside the file that cannot be verified, and requests clarification from its designated owner. The other client’s review packet proceeds on its own approved timeline. The held file joins its correct packet after the reviewer confirms the source."
   },
   "24-7-customer-support-coverage": {
     "title": "24/7 Offshore Customer Support Coverage",
@@ -746,6 +767,18 @@
       {
         "title": "Offshore operations team setup and management",
         "description": "Prepare the completed handoff and any unresolved items together. A shipment exception tracker with carrier milestones and dispatch handoffs."
+      },
+      {
+        "title": "Reconcile shipment references before posting a change",
+        "description": "Use the load number and the approved carrier reference to tie the dispatch record to the bill of lading, freight bill, and delivery evidence. Where the identifiers disagree, flag the affected record and note which fields matched. Keep the prior milestone visible until the dispatch owner confirms the correction."
+      },
+      {
+        "title": "Assign ownership for each billing or documentation exception",
+        "description": "Separate a missing document from a disputed charge or delivery milestone. Give each open item a named dispatch, carrier, or billing reviewer and keep the last contact date alongside the next action. Include the supporting document references so the incoming shift can continue without reopening the same investigation."
+      },
+      {
+        "title": "Prepare a handoff that links milestones to evidence",
+        "description": "Summarize loads with verified delivery evidence, loads awaiting documents, and loads blocked by a data or charge discrepancy. Link the evidence and identify any owner-approved exception. The dispatch or finance owner reviews the queue before a disputed shipment status or charge is closed."
       }
     ],
     "deliverable": "A shipment exception tracker with carrier milestones and dispatch handoffs.",
@@ -765,8 +798,17 @@
       {
         "question": "What belongs in the exception queue?",
         "answer": "Include the shipment ID, missing field or document, carrier contact, last request time, and the next owner or review date."
+      },
+      {
+        "question": "Can the team update shipment milestones from carrier emails?",
+        "answer": "Use the sources and fields named in the dispatch procedure. If an email conflicts with an existing milestone or lacks the required evidence, record the discrepancy for the dispatch owner to review."
+      },
+      {
+        "question": "How should open freight charges be handed to the next shift?",
+        "answer": "Retain the load and invoice references, charge type, evidence reviewed, last carrier contact, and the person responsible for the next decision. Keep the original charge visible alongside the review notes."
       }
-    ]
+    ],
+    "additionalExample": "Suppose a carrier submits an accessorial charge for a stop that the dispatch record shows as rescheduled. The team links the freight bill to the stop, retrieves the appointment change and available arrival evidence, and logs the conflicting dates. The billing owner determines whether the charge is valid. The next handoff includes the source records, the assigned reviewer, and any approval still needed."
   },
   "crm-data-management-outsourcing": {
     "title": "Offshore CRM Cleanup and Database Management",
@@ -922,6 +964,18 @@
       {
         "title": "Customer Health Reporting and Escalation Handling",
         "description": "Prepare the completed handoff and any unresolved items together. An onboarding milestone tracker and customer health handoff brief."
+      },
+      {
+        "title": "Define the first outcome the customer needs to reach",
+        "description": "Use the sales handoff, implementation checklist, and customer’s stated goals to identify the first useful milestone. Record the evidence that will show completion, the customer contact responsible for a prerequisite, and the internal owner for each task. When a milestone depends on approval or access, give that dependency its own status and next review date."
+      },
+      {
+        "title": "Keep account health tied to observable signals",
+        "description": "Record the agreed signals for adoption, unresolved support issues, and account engagement. Link each observation to its source and review period. Mark information as pending when evidence is unavailable. Route changes to customer commitments, renewal terms, and product escalations through the responsible account or product owner."
+      },
+      {
+        "title": "Prepare the next conversation from the account record",
+        "description": "Bring together the last customer update, completed milestones, unresolved dependencies, and decisions due before the next check-in. Note who owns each follow-up and whether the agreed action is internal or customer-facing. After the conversation, record what the customer confirmed and the next date the owner should review it."
       }
     ],
     "deliverable": "An onboarding milestone tracker and customer health handoff brief.",
@@ -941,8 +995,17 @@
       {
         "question": "What makes an onboarding handoff actionable?",
         "answer": "Each milestone has an owner, expected evidence, live blocker status, and the next check-in. The receiving owner can see which customer commitments still need approval."
+      },
+      {
+        "question": "What counts as progress during customer onboarding?",
+        "answer": "Use the milestone evidence agreed with the account owner, such as a confirmed setup task or the customer’s first completed workflow. Keep completed activities and open dependencies visible in the same record."
+      },
+      {
+        "question": "How should an at-risk customer be handed off?",
+        "answer": "Send the account owner a dated summary of the observed issue, relevant customer messages, current impact, and the next decision or follow-up needed. Include the evidence behind the status."
       }
-    ]
+    ],
+    "additionalExample": "A customer completes training but the intended team cannot start using the product because its access owner is unavailable. The assistant records training as complete, leaves the adoption milestone open, and links the access request. The account owner receives an update with the decision needed and a suggested check-in date. Once access is confirmed, the team can check the agreed first-use evidence before closing the milestone."
   },
   "offshore-technical-support-team": {
     "title": "Offshore Technical Support Specialists for Tier 1 and Tier 2 Support",
@@ -1142,6 +1205,18 @@
       {
         "title": "Weekly Inbox Health and Response-Time Review",
         "description": "Prepare the completed handoff and any unresolved items together. A categorized inbox digest with response drafts and escalation owners."
+      },
+      {
+        "title": "Decide what each inbox label means",
+        "description": "Review a redacted sample covering routine requests, scheduling, approvals, and sensitive matters. Give each label a clear next action, such as draft a reply, follow up on a due date, or send the thread to the executive. Record who can send messages, which topics require approval, and where the assistant should leave requests awaiting a decision."
+      },
+      {
+        "title": "Build a daily digest around decisions and commitments",
+        "description": "Summarize the sender, request, deadline, and proposed next action in the approved digest. Link each item to its original thread. Keep draft replies beside their source context and identify the person who can approve them. When an item carries over, retain the original request date and note what has changed since the last digest."
+      },
+      {
+        "title": "Review recurring delays with the inbox owner",
+        "description": "Group unresolved threads by reason, such as missing context, no reply from a decision-maker, or a label that failed to route correctly. Bring a short sample to the weekly review. The executive can approve a routing change or reply template, and the assistant records when that guidance takes effect."
       }
     ],
     "deliverable": "A categorized inbox digest with response drafts and escalation owners.",
@@ -1161,8 +1236,17 @@
       {
         "question": "Can the assistant send routine replies?",
         "answer": "Agree on approved templates and topics during onboarding. New obligations, sensitive information, or exceptions go to the designated inbox owner for review."
+      },
+      {
+        "question": "What should I provide before an inbox pilot?",
+        "answer": "Share a redacted sample of routine requests, approved responses, the executive’s calendar rules, and the contact for sensitive issues. Agree which inboxes and labels are in scope before granting access."
+      },
+      {
+        "question": "How should we review whether the digest is helping?",
+        "answer": "Check whether the executive can identify decisions, deadlines, and next actions without reopening every thread. Review a few carried-over items to see whether ownership and follow-up dates are still clear."
       }
-    ]
+    ],
+    "additionalExample": "Suppose a conference organizer asks to confirm the executive as a speaker while a colleague requests the same travel dates. The assistant links the two threads in the digest, identifies the organizer’s response deadline, and prepares a neutral acknowledgment if authorized. The executive receives options with the calendar conflict visible and chooses what to confirm. The assistant then updates the reply draft, calendar hold, and outstanding follow-up together."
   },
   "outsourced-accounts-payable-services": {
     "title": "Outsourced Accounts Payable Processing for Growing Businesses",
@@ -1186,6 +1270,18 @@
       {
         "title": "Month-End AP Reconciliation and Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. An invoice intake, match, and approval queue with payment evidence."
+      },
+      {
+        "title": "Separate invoice intake from approval authority",
+        "description": "Use the authorized mailbox and vendor record to label each invoice with its source, date received, and matching status. Note missing purchase orders or receipts in the queue. Route coding questions and policy exceptions to the assigned reviewer with the invoice and supporting records attached."
+      },
+      {
+        "title": "Document aged items for the people who can clear them",
+        "description": "Break the aging list into invoices awaiting purchase or receipt evidence, invoices awaiting approval, and invoices held during a dispute. Include the original due date, current owner, and next documented follow-up. The finance owner decides which approvals or cash priorities require attention."
+      },
+      {
+        "title": "Reconcile the open queue against the finance records",
+        "description": "Compare the approval queue with the accounting record at the agreed cutoff. Flag invoices with a status or amount mismatch and retain the source reference and timestamp. Hand the reviewer both the reconciliation and an exceptions list, so any posting or payment adjustment has a clear basis."
       }
     ],
     "deliverable": "An invoice intake, match, and approval queue with payment evidence.",
@@ -1205,8 +1301,17 @@
       {
         "question": "What is useful in the weekly handoff?",
         "answer": "Include the pending invoice list, duplicate and matching exceptions, a dated approval owner for each blocked item, and links to the supporting records."
+      },
+      {
+        "question": "Who approves vendor bank-detail changes?",
+        "answer": "The designated vendor master owner applies the established verification and approval procedure. The AP team flags the request, preserves the source communication, and routes it to that owner for review."
+      },
+      {
+        "question": "What should a month-end AP handoff contain?",
+        "answer": "Include the dated queue, unmatched invoices, items still awaiting approval, and the supporting references for status or amount differences. Assign a reviewer and follow-up date to each unresolved item."
       }
-    ]
+    ],
+    "additionalExample": "Suppose an invoice arrives for a purchase that was received in two deliveries. The system shows only the first receipt as complete. The team records the invoice and available receipt references, asks the receiving owner for the second record, and leaves the item in the matching exception queue. Once the receiving record is verified, the invoice proceeds through the established approval route."
   },
   "outsourced-back-office-services": {
     "title": "Outsourced Back Office Task Inventory and SLA Schedule",
@@ -1406,6 +1511,18 @@
       {
         "title": "Accuracy Audits and Escalation Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A moderation queue with policy categories, action logs and appeal routing."
+      },
+      {
+        "title": "Build a decision guide from approved policy examples",
+        "description": "Use the current policy, channel rules, and a redacted sample of past cases to establish how categories are applied. Record the policy version, expected action, review owner, and evidence required for each category. Set aside cases where the guide leaves room for interpretation and review them with the platform policy owner before using them for training."
+      },
+      {
+        "title": "Hand off open reports with enough context for the next shift",
+        "description": "Keep the report ID, time received, current status, policy reference, and next action together in the approved queue. Identify any pending escalation or customer communication and show who has acknowledged it. Restrict access to source material according to the platform’s rules and keep sensitive content out of broad shift summaries."
+      },
+      {
+        "title": "Calibrate reviewers with a consistent sample",
+        "description": "Have reviewers compare their reasoning on the same approved cases. Record where they differed, which policy wording informed the decision, and any change the policy owner approved. Carry the agreed example into training and revisit a comparable sample to see whether the clarification is being applied consistently."
       }
     ],
     "deliverable": "A moderation queue with policy categories, action logs and appeal routing.",
@@ -1425,7 +1542,16 @@
       {
         "question": "What belongs in a moderator handoff?",
         "answer": "Record the report ID, policy version, action or hold status, and who owns escalation or appeal. Keep identifying information inside the approved moderation workspace."
+      },
+      {
+        "question": "What should we bring to a moderation calibration session?",
+        "answer": "Bring the current policy, redacted examples, and a set of decisions that reviewers interpreted differently. Include the rule cited for each decision so the policy owner can see where more guidance is needed."
+      },
+      {
+        "question": "Who owns an appeal or an ambiguous policy decision?",
+        "answer": "Use the designated platform reviewer or appeals owner. The moderation team preserves the original decision record and routes the evidence for review through the approved workflow."
       }
-    ]
+    ],
+    "additionalExample": "Suppose several reports refer to the same discussion but describe different comments in it. The moderator groups the related reports while retaining the individual references and context. An ambiguous item goes to the policy owner with the competing interpretations and relevant rule. The next shift receives the resulting disposition, the owner for any pending reply, and the exact policy version used."
   }
 }
