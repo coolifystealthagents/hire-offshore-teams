@@ -4,6 +4,18 @@ import { EditorialCard, EditorialIndex } from '@/components/EditorialIndex';
 import { blogPosts } from '@/lib/content';
 import { getBlogCategoryOptions, selectBlogCategory } from '@/lib/blog-categories';
 
+const pinnedPosts = [
+{
+  slug: 'offshore-staffing-agencies',
+  title: 'offshore staffing agencies',
+  description: 'Explore offshore staffing agencies with practical steps, examples, and checks for deciding how to apply it to your workflow.',
+  category: 'Agency selection',
+  publishedAt: '2026-12-29',
+  thumbnail: '/thumbnails/december-29/hireoffshoreteams-offshore-staffing-agencies.png',
+}
+];
+const listingPosts = [...pinnedPosts, ...blogPosts];
+
 const title = 'Blog';
 const description = 'Practical guides for distributed team design and management.';
 const hero = '/images/blog-hero-field-notes.jpg';
@@ -19,8 +31,8 @@ export const metadata: Metadata = {
 export default async function Page({ searchParams }: { searchParams: Promise<{ category?: string | string[] }> }) {
   const requestedCategory = (await searchParams).category;
   const categorySlug = Array.isArray(requestedCategory) ? requestedCategory[0] : requestedCategory;
-  const categories = getBlogCategoryOptions(blogPosts);
-  const selection = selectBlogCategory(blogPosts, categorySlug);
+  const categories = getBlogCategoryOptions(listingPosts);
+  const selection = selectBlogCategory(listingPosts, categorySlug);
   const activeCategory = categories.find((category) => category.slug === selection.activeSlug)?.name ?? 'All topics';
 
   return <main id="main-content" tabIndex={-1} className="blog-index editorial-index">
