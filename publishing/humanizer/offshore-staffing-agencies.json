@@ -1,0 +1,30 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/offshore-staffing-agencies.before.md",
+  "before_sha256": "479786105022a28299019ce06d2370734d39da6f8933844b0d2a23c3ca939e23",
+  "audit_path": "publishing/humanizer/offshore-staffing-agencies.audit.md",
+  "final_sha256": "3aa179ca4f2f6e2b46691f61b6950fa2534aa8ca8be7c79c497bea88674eef7e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "offshore staffing agencies",
+    "Overview of Offshore Staffing Agencies",
+    "Services Offered",
+    "Benefits of Partnering with Agencies",
+    "Case Example: Horizon Staffing Solutions",
+    "How to Select an Offshore Staffing Agency",
+    "Frequently asked questions",
+    "What is an offshore staffing agency?",
+    "What services do offshore staffing agencies offer?",
+    "How is an offshore staffing agency different from a local one?",
+    "How do you choose an offshore staffing agency?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
